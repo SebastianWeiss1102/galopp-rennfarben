@@ -49004,7 +49004,8 @@
    "aliase": [
     "R Griffiths, Irish Rovers, S F Racing, M B S Racing No. 2, Eugene Berry Racing, The Perfect Martini, CVT Racing Club, D Goss, N Whyte, P Curran, G Malloch, G Russo, P Vasiljevic, S Mcrobert, S Vasiljevic, S Vasiljevic, S Apperley",
     "R Griffiths, The Perfect Martini, CVT Racing Club, M B S Racing No. 2, Irish Rovers, Eugene Berry Racing, S F Racing, P Vasiljevic, D Goss, G Malloch, G Russo, S Mcrobert, S Vasiljevic, S Vasiljevic, S Apperley, N Whyte, P Curran",
-    "R Griffiths, D Goss Et Al"
+    "R Griffiths, D Goss Et Al",
+    "R Griffiths, D Goss, CVT Racing Club, G Russo, M B S Racing No. 2, S Apperley, Eugene Berry Racing, P Curran, Irish Rovers, G Malloch, S Vasiljevic, N Whyte, S Vasiljevic, P Vasiljevic, The Perfect Martini, S F Racing & S Mcrobert"
    ]
   },
   "R Griffiths, Irish Connection, Plodalong-Shocking, K N M Racing, The Mane, R W H Thoroughbreds, Resting Toucher, A Woff, T Morden, K Spillane, L Monagle, F Tavolaro, G Curran, J Collins, R Hamilton, S Griffiths, S Reddan, M Hymet, J Jacobson": {
@@ -131431,7 +131432,10 @@
    "koerper_zweit": "#ECDA00",
    "aermel_zweit": "#ECDA00",
    "beschreibung": "yellow, yellow sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "S Stafford"
+   ]
   }
  },
  "pferde": {
