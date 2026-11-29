@@ -131436,6 +131436,30 @@
    "aliase": [
     "S Stafford"
    ]
+  },
+  "Bag Racing Stables Llc And Wss Racing Llc": {
+   "koerper_grund": "#00007F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#00007F",
+   "aermel_muster": "einfarbig",
+   "koerper_zweit": "#00007F",
+   "aermel_zweit": "#00007F",
+   "beschreibung": "navy, navy sleeves",
+   "status": "DRAWN_FROM_IMAGE",
+   "bild_sha256": "e9a3bfad5dd4b3c16fb4b0b9c9c5df81733b400c747782ab5f318eb1561e459e",
+   "datum": "2026-11-29"
+  },
+  "Rancho San Roberto, Inc": {
+   "koerper_grund": "#FEE600",
+   "koerper_muster": "joch",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FEE600",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#FEE600",
+   "beschreibung": "yellow, red joch, yellow sleeves",
+   "status": "DRAWN_FROM_IMAGE",
+   "bild_sha256": "4719d68e8f68977ed657d7648cb2732ffc06fe54ece0b7a216bc7a3fc7b52b94",
+   "datum": "2026-11-29"
   }
  },
  "pferde": {
