@@ -146,7 +146,8 @@
     "ZORLU Group PTY LTD, P Marwaha, S Rammohan Shetty, S Sharma, V Monga",
     "ZORLU Group PTY LTD, S Rammohan Shetty, S Sharma, V Monga, P Marwaha",
     "ZORLU Group PTY LTD, V Monga, S Rammohan Shetty, S Sharma, P Marwaha",
-    "Yu Long Investments, Gilgai Farm"
+    "Yu Long Investments, Gilgai Farm",
+    "Clarken Bloodstock, T Needham Et Al"
    ]
   },
   "A Bain, Ponderosa, PH Racing, ABR Dubai Focus Club, Nothinlikefamily, Triple D Racing, Pay4Parking, Lavissimpson, N Rantanen Reynolds, P Dolman, P Franklyn, A Pearse, R Knight, R Warbanoff, B Smith, B Hanna, S Goldsmith, T Stribling, L Clancey, W O'malley": {
@@ -4911,7 +4912,8 @@
    "beschreibung": "scarlet, royal sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
-    "Pearce Racing, O Hubber Et Al"
+    "Pearce Racing, O Hubber Et Al",
+    "Pearce Racing, D Pearce Et Al"
    ]
   },
   "B Perks, A Clough": {
@@ -6671,7 +6673,8 @@
    "aliase": [
     "N Bennett, Against the Bias, D K M Alliance, Bennett Racing Pty Ltd, Bakerland, Mad Mates, Bennett Angel Of Mercy, Brat Racing, Trowel, A Stanley, S Mckenna, M Sheahan, C White, W Freeman",
     "N P Bennett, J Falcke, W Freeman, A Patten, S McKenna, A Stanley, Bennett Angel Of Mercy, Against the Bias, Trowel, Brat Racing, Bakerland, Barwon Boys, D K M Alliance & Mad Mates",
-    "Bennett Racing Pty Ltd, M Buckley Et Al"
+    "Bennett Racing Pty Ltd, M Buckley Et Al",
+    "Bennett Racing Pty Ltd, Punt Chat Et Al"
    ]
   },
   "Bennett Racing Pty Ltd, Bulk Bonus Bets, H D Racing, N A P Syndicate, Macedon Park Pty Ltd, Bennett Racing Femme Syndicate, Grandlodge Racing Pty Ltd, Punt Chat, D Dean, D Stanley, S Yee, J Falcke, J Bushell, G Sheldon": {
@@ -7948,7 +7951,11 @@
    "aermel_zweit": "#E69819",
    "beschreibung": "yellow, gold querstreifen, gold sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [
+    "Bridge Patrol Lodge, L Piper Et Al",
+    "R Fuller, Premium Bloodstock Services Pty Ltd Et Al",
+    "Bridge Patrol Lodge, R Fuller Et Al"
+   ]
   },
   "Bridlewood Farm": {
    "koerper_grund": "#F4F4D5",
@@ -9036,7 +9043,9 @@
     "C Morton, Get The Round In, F H R U S Racing, Grandad's Gift Syndicate, McHams, Fewnicorns, M Madaschi, R Pettigrove, R Walker, A Tottle, B Jardine, C Madaschi, A Durnin, A Hayden, J Dunning, D Pratt, G Baxter, J Byrne, P Still, L Madaschi",
     "C Morton, N Botica Et Al",
     "S Scuderi",
-    "C Morton, McHams Et Al"
+    "C Morton, McHams Et Al",
+    "C Morton, B Beament Et Al",
+    "C Morton, T Hewitt Et Al"
    ]
   },
   "C Munce, Iervese Racing, Milo Racing, More Oxygen, Kratzie Racing 2022, Kratzie Racing 3022, C Schembri, D Chivers, J Gorgogianis, L Henderson, L Thompson, C Chivers, J Chivers, M Wilde, T Chivers": {
@@ -30194,7 +30203,10 @@
    "aermel_zweit": "#FFFFFF",
    "beschreibung": "yellow, purple stern, yellow and white sterne sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [
+    "Mt Hallowell Stud, S Currie",
+    "Mt Hallowell Stud"
+   ]
   },
   "K.Aitetsu": {
    "koerper_grund": "#FFFFFF",
@@ -32554,7 +32566,8 @@
    "beschreibung": "scarlet, yellow stern, yellow sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
-    "S Petrevski, Wintime Racing, China Horse Club Racing Pty Ltd, On The Rails Racing, The Four Stooges, D Woolacott, G Jarvis, K Burston, D Kostovski, T Griffiths, W Bradnam, R Richards, K Moussa, K Trevaskis, L Petrevski"
+    "S Petrevski, Wintime Racing, China Horse Club Racing Pty Ltd, On The Rails Racing, The Four Stooges, D Woolacott, G Jarvis, K Burston, D Kostovski, T Griffiths, W Bradnam, R Richards, K Moussa, K Trevaskis, L Petrevski",
+    "S Petrevski, Wintime Racing Et Al"
    ]
   },
   "L William Heiligbrodt & Corinne Heiligbrodt": {
@@ -33521,7 +33534,8 @@
     "C Holt, Treeman, J Dunsford, H Bastone, P Randles, E Campbell, W Zantvoort, Y Shen, T Leo, D Anderson, M Moncrieff, M Ahern, L Matthews, S Palmer",
     "C Holt, Werrett Bloodstock Pty Ltd, Hirecha Racing, Phil's Dream No.3, D Sinn, T Eddy, A Willoughby, G Carmody, D Degenhardt, D Hickey, M Catalano, M Etinger, N Wilson, P Guerra, C Elkington, G Williamson, P Prendergast, P Sidwell",
     "C Smith, M Stokes, M Taylor, B Fechney, D Mclachlan, I Baylis, I Ryan, C Holt, C Rycroft, D Berry, G Griffiths",
-    "C Holt, P Steele Et Al"
+    "C Holt, P Steele Et Al",
+    "C Holt, J Acott Et Al"
    ]
   },
   "Lindsay Park Bloodstock, C Bamford, R Smith, J Jacobson, K Bamford, A Henwood, R Frew, L Frew": {
@@ -34669,7 +34683,8 @@
    "beschreibung": "royal, gold sterne, red and gold querstreifen sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
-    "M Christian, Ms S Miller, Mrs P Christian, A Ingersole, M Johnston, Porter Pelchen Bloodstock & B Christian"
+    "M Christian, Ms S Miller, Mrs P Christian, A Ingersole, M Johnston, Porter Pelchen Bloodstock & B Christian",
+    "MCS Racing, Snap & Run Racing Et Al"
    ]
   },
   "M Cox": {
@@ -35156,7 +35171,8 @@
     "Seymour Bloodstock, K C C Racing, G Lechte",
     "Seymour Bloodstock, P K & A W Racing, Murumba Racing, Grand Parkview Stud, Encore Mission, J Simmons, D Hollyman, F Welsford, P Rossdale, F Cook, S Fitzgerald, S Welsford, C Cook, G Van Ameyden, T Eddy, W Ford, W Gabbert",
     "Seymour Bloodstock, Werrett Bloodstock Pty Ltd, Hall Thoroughbred, Chasemore Farm, Busuttin Racing, M Pilkington, J Madden, M Dawson, A Branson, B Ford, C Madden",
-    "Seymour Bloodstock, Yellow Envelope, The Run, Jump, Bet And Collect, S Kardachi, S Tamke, B Castricum, B Dawson, B Lennon, M Castricum, M Dawson, M Ellery, A Geddes, A Noblet, T Mills, W Henry, D Cantone, K Sneath"
+    "Seymour Bloodstock, Yellow Envelope, The Run, Jump, Bet And Collect, S Kardachi, S Tamke, B Castricum, B Dawson, B Lennon, M Castricum, M Dawson, M Ellery, A Geddes, A Noblet, T Mills, W Henry, D Cantone, K Sneath",
+    "Seymour Bloodstock, M Pilkington Et Al"
    ]
   },
   "M Merriman, Wilawl Go Racing, Think Leica Winner, May At The 'bool, Chasing Drama, G Paolucci, D Paolucci, E Merriman, E Whitehead, R Abbey, J Downer, J Merriman, M Arceri, S Merriman, A Grant, B Abbey, G Whitehead, C Downer": {
@@ -45585,7 +45601,10 @@
    "aermel_zweit": "#DED304",
    "beschreibung": "yellow, black kreuz, yellow sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [
+    "Oakland Park Stud, A Durrant",
+    "Oakland Park Stud, A Durrant Et Al"
+   ]
   },
   "Oakland Park Stud, C Morton": {
    "koerper_grund": "#DED304",
@@ -51665,7 +51684,8 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
     "Rosemont Stud Pty Ltd, B Charman",
-    "Rosemont Stud Pty Ltd, Getintheq, Sandhurst Bloodstock Trust, B Leahy, L Davies, L Johnson, N Templeton, D Pope, E Farquharson, F Oldfield, G Hubbard, G Roebuck, M Templeton, M Grieve, J Kennedy, T Dwyer, T Hawkins, T Roberts-thomson, T Seccull, T Templeton"
+    "Rosemont Stud Pty Ltd, Getintheq, Sandhurst Bloodstock Trust, B Leahy, L Davies, L Johnson, N Templeton, D Pope, E Farquharson, F Oldfield, G Hubbard, G Roebuck, M Templeton, M Grieve, J Kennedy, T Dwyer, T Hawkins, T Roberts-thomson, T Seccull, T Templeton",
+    "Rosemont Stud Pty Ltd, V Rondla Et Al"
    ]
   },
   "Rosemont Stud Pty Ltd (Mgr: A P Mithen) & M W Young": {
@@ -54268,7 +54288,8 @@
    "status": "DRAWN_FROM_IMAGE",
    "sicher": true,
    "aliase": [
-    "Sheamus Mills Bloodstock Ladies, Newton Ladies Et Al"
+    "Sheamus Mills Bloodstock Ladies, Newton Ladies Et Al",
+    "Sheamus Mills Bloodstock P/L, Newton Thoroughbreds Racing Et Al"
    ]
   },
   "Sheamus Mills Bloodstock Ladies, Nunya Racing Et Al": {
@@ -64813,7 +64834,10 @@
    "aermel_zweit": "#E172AE",
    "beschreibung": "black, mauve kreuz, mauve sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [
+    "M Pateman, C Cowcher Et Al",
+    "M Pateman, R Logie Et Al"
+   ]
   },
   "Vorlage 111873.png": {
    "koerper_grund": "#F36FAC",
@@ -64908,7 +64932,8 @@
    "beschreibung": "royal, royal sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
-    "L Rogers, R Wilson, A Rogers, J Moran, J Whyte, K Gould, S Miller, T Sanders"
+    "L Rogers, R Wilson, A Rogers, J Moran, J Whyte, K Gould, S Miller, T Sanders",
+    "B Hunt, A Hunt Et Al"
    ]
   },
   "Vorlage 128313.png": {
@@ -65050,7 +65075,8 @@
    "beschreibung": "red, red sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
-    "Geisel Park Stud"
+    "Geisel Park Stud",
+    "Distinctive Racing, Geisel Park Stud Et Al"
    ]
   },
   "Vorlage 144584.png": {
@@ -94127,7 +94153,8 @@
    "beschreibung": "black, cerise quartiert, black sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
-    "Greenfields Lodge"
+    "Greenfields Lodge",
+    "S Miller, A Bansemer"
    ]
   },
   "Vorlage 57109.png": {
@@ -94447,7 +94474,9 @@
    "aermel_zweit": "#E179A2",
    "beschreibung": "mauve, gold naht, mauve sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [
+    "I Young, M Deboer Et Al"
+   ]
   },
   "Vorlage 88790.png": {
    "koerper_grund": "#F0991B",
@@ -100063,7 +100092,9 @@
    "aermel_zweit": "#048045",
    "beschreibung": "green, green sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [
+    "Pearce Racing, Yarradale Stud Et Al"
+   ]
   },
   "Yarraman Park Stud, Bacchus Bloodstock, A Boyd, J King": {
    "koerper_grund": "#166C9F",
@@ -131471,7 +131502,10 @@
    "aermel_muster": "einfarbig",
    "aermel_zweit": "#EFDE17",
    "beschreibung": "yellow, white punkte gross, yellow sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "B Durran, J Durran"
+   ]
   }
  },
  "pferde": {
