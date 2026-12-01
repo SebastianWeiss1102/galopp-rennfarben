@@ -131462,6 +131462,16 @@
    "status": "DRAWN_FROM_IMAGE",
    "bild_sha256": "4719d68e8f68977ed657d7648cb2732ffc06fe54ece0b7a216bc7a3fc7b52b94",
    "datum": "2026-11-29"
+  },
+  "B Durran, J Durran [racing.com 31579]": {
+   "koerper_grund": "#EFDE17",
+   "koerper_muster": "punkte_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#EFDE17",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#EFDE17",
+   "beschreibung": "yellow, white punkte gross, yellow sleeves",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
