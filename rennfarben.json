@@ -131518,6 +131518,18 @@
    "status": "DRAWN_FROM_IMAGE",
    "sicher": true,
    "aliase": []
+  },
+  "Jonathon Kirkland": {
+   "beschreibung": "Black, white disc, turquoise sleeves, black armlets",
+   "status": "DRAWN_FROM_IMAGE",
+   "koerper_grund": "#111111",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#40E0D0",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#111111",
+   "sicher": true,
+   "aliase": []
   }
  },
  "pferde": {
