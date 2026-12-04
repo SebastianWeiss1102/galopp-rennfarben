@@ -131506,6 +131506,18 @@
    "aliase": [
     "B Durran, J Durran"
    ]
+  },
+  "Koichi Yamada": {
+   "koerper_grund": "#FFE600",
+   "koerper_muster": "zackenjoch",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#FFE600",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#111111",
+   "beschreibung": "Yellow, black zigzag yoke, yellow sleeves, two black hoops",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
   }
  },
  "pferde": {
