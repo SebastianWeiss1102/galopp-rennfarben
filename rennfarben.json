@@ -101883,7 +101883,10 @@
    "aermel_muster": "oberarmband",
    "aermel_zweit": "#F80000",
    "sicher": true,
-   "aliase": []
+   "aliase": [
+    "Carrot Farm Co. Ltd. Syndicated For 1 Share: ¥115,000/ 400 Shares",
+    "Carrot Farm Co. Ltd. Syndicated For 1 Share: ¥125,000/ 400 Shares"
+   ]
   },
   "Silk Racing Co. Ltd. Syndicated For 1 Share: ¥160,000/ 500 Shares": {
    "beschreibung": "Light blue, red spots, light blue sleeves, red armlets",
@@ -131531,6 +131534,20 @@
    "aermel_zweit": "#111111",
    "sicher": true,
    "aliase": []
+  },
+  "Taihei B.": {
+   "beschreibung": "Crimson, crimson and white striped sleeves",
+   "status": "DRAWN_FROM_IMAGE",
+   "koerper_grund": "#B01040",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#B01040",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#FFFFFF",
+   "sicher": true,
+   "aliase": [
+    "Taihei Bokujo",
+    "タイヘイ牧場"
+   ]
   }
  },
  "pferde": {
