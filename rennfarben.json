@@ -7793,7 +7793,8 @@
    "aliase": [
     "Brant,Magnier,Tabor,Smith,Westerberg",
     "Brant/magnier/tabor/smith",
-    "Brant/magnier/tabor/smith/westerberg"
+    "Brant/magnier/tabor/smith/westerberg",
+    "Brant, Magnier, Tabor, Smith & Westerberg"
    ],
    "herkunft_alias": "31.10.2026: Schreibweisen der Ergebnisquellen. Die Langform 'Westerberg, Brant, Peter M , Magnier, ...' bleibt eigener Eintrag (lief 2025 auch in Magnier-Farben); Benvenuto Cellini wird ueber die Renntag-Vorlage (rennfarben_quellen) zugeordnet."
   },
@@ -131548,6 +131549,94 @@
     "Taihei Bokujo",
     "タイヘイ牧場"
    ]
+  },
+  "Sir Owen Glenn (Go Bloodstock) & Waterhouse/Bott Syndicate": {
+   "beschreibung": "Yellow, white diamond sash, yellow and white check sleeves and cap",
+   "koerper_grund": "#F5C400",
+   "koerper_muster": "rauten_schraeg",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F5C400",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FFFFFF",
+   "kappe_grund": "#F5C400",
+   "kappe_muster": "karo",
+   "kappe_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
+  },
+  "Charlie's Angels Syndicate": {
+   "beschreibung": "Silver, blue lightning bolt, white sleeves, blue hoops, silver cap, blue spots",
+   "koerper_grund": "#C8C8C8",
+   "koerper_muster": "blitz_historisch",
+   "koerper_zweit": "#1F4FA0",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#1F4FA0",
+   "kappe_grund": "#C8C8C8",
+   "kappe_muster": "punkte",
+   "kappe_zweit": "#1F4FA0",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
+  },
+  "Zhao Guoming & Xiao Bing": {
+   "beschreibung": "White, lime V, grey sleeves, lime armlets, lilac and white hooped cap",
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#8CC63F",
+   "aermel_grund": "#7F7F7F",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#8CC63F",
+   "kappe_grund": "#FFFFFF",
+   "kappe_muster": "querstreifen",
+   "kappe_zweit": "#C9A6DC",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
+  },
+  "Laurence Holder": {
+   "beschreibung": "Light blue, maroon spots, maroon and light blue halved sleeves, maroon cap, light blue spots",
+   "koerper_grund": "#8ED3E6",
+   "koerper_muster": "punkte",
+   "koerper_zweit": "#7A2238",
+   "aermel_grund": "#7A2238",
+   "aermel_muster": "quer_gespalten",
+   "aermel_zweit": "#8ED3E6",
+   "kappe_grund": "#7A2238",
+   "kappe_muster": "punkte",
+   "kappe_zweit": "#8ED3E6",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
+  },
+  "Beauty And The Best Syndicate": {
+   "beschreibung": "Red, white star, yellow sleeves, purple spots, purple and yellow hooped cap",
+   "koerper_grund": "#E3121B",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F5E000",
+   "aermel_muster": "punkte",
+   "aermel_zweit": "#5B2C8F",
+   "kappe_grund": "#5B2C8F",
+   "kappe_muster": "querstreifen",
+   "kappe_zweit": "#F5E000",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
+  },
+  "Pompey Ventures 5": {
+   "beschreibung": "Black, royal blue and black halved sleeves, navy cap",
+   "koerper_grund": "#000000",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1560E0",
+   "aermel_muster": "quer_gespalten",
+   "aermel_zweit": "#000000",
+   "kappe_grund": "#0B2A55",
+   "kappe_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
   }
  },
  "pferde": {
