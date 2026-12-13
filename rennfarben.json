@@ -131637,6 +131637,20 @@
    "status": "DRAWN_FROM_IMAGE",
    "sicher": true,
    "aliase": []
+  },
+  "Deep Japan": {
+   "beschreibung": "Yellow and red check, red sleeves, two green armlets",
+   "status": "DRAWN_FROM_IMAGE",
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#00B33C",
+   "sicher": true,
+   "aliase": [
+    "ディープジャパン"
+   ]
   }
  },
  "pferde": {
