@@ -131651,6 +131651,21 @@
    "aliase": [
     "ディープジャパン"
    ]
+  },
+  "Ko Kam Piu": {
+   "beschreibung": "Lilac, yellow star, lilac sleeves, yellow stars, lilac cap, yellow band",
+   "koerper_grund": "#C19CD1",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFD03B",
+   "aermel_grund": "#C19CD1",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#FFD03B",
+   "kappe_grund": "#C19CD1",
+   "kappe_muster": "querstreifen",
+   "kappe_zweit": "#FFD03B",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": []
   }
  },
  "pferde": {
