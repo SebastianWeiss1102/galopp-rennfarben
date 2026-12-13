@@ -1318,7 +1318,10 @@
    "beschreibung": "grün-weiß gestreift, grüne Ärmel, weiße Aufschläge, grüne Kappe",
    "farben_offiziell": "grün-weiß gestreift, grüne Ärmel, weiße Aufschläge, grüne Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-a-m-verschueren-belgien.svg"
+   "svg_override": "zeichnungen/koeln-20261011-a-m-verschueren-belgien.svg",
+   "dg_ids": [
+    "1802049"
+   ]
   },
   "Aanhangwagens Cabriolet Belgium Bvba": {
    "beschreibung": "Royal blue, white two stripes",
@@ -1432,7 +1435,10 @@
    "beschreibung": "rot, schwarzer Streifen, grüne Ärmel, rote Kappe",
    "farben_offiziell": "rot, schwarzer Streifen, grüne Ärmel, rote Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-abduladim-a-a-elyousfi.svg"
+   "svg_override": "zeichnungen/koeln-20261011-abduladim-a-a-elyousfi.svg",
+   "dg_ids": [
+    "37636811"
+   ]
   },
   "Abdulla Al Khalifa": {
    "koerper_grund": "#ADD7E6",
@@ -1629,7 +1635,10 @@
    "beschreibung": "weiß, rote Schultern, rot-weiß geringelte Ärmel, weiße Kappe, roter Stern",
    "farben_offiziell": "weiß, rote Schultern, rot-weiß geringelte Ärmel, weiße Kappe, roter Stern",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-achim-merkel.svg"
+   "svg_override": "zeichnungen/baden-20261016-achim-merkel.svg",
+   "dg_ids": [
+    "34291760"
+   ]
   },
   "Ad Spence": {
    "koerper_grund": "#FA0017",
@@ -2603,7 +2612,10 @@
    "beschreibung": "hellblau, schwarze Ärmel, hbl. Armbinden, hbl. Kappe, schw. Streifen",
    "farben_offiziell": "hellblau, schwarze Ärmel, hbl. Armbinden, hbl. Kappe, schw. Streifen",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-albert-reiss-u-a.svg"
+   "svg_override": "zeichnungen/baden-20261016-albert-reiss-u-a.svg",
+   "dg_ids": [
+    "35664843"
+   ]
   },
   "Aldabbagh, Omar And Ganje, Jeff": {
    "koerper_grund": "#111111",
@@ -3509,7 +3521,10 @@
    "beschreibung": "hellblau, weißer Punkt, hellblaue Ärmel, hbl.-weiß gestreifte Kappe",
    "farben_offiziell": "hellblau, weißer Punkt, hellblaue Ärmel, hbl.-weiß gestreifte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-andrea-d-mayer.svg"
+   "svg_override": "zeichnungen/baden-20261016-andrea-d-mayer.svg",
+   "dg_ids": [
+    "26914219"
+   ]
   },
   "Andrea Lippert": {
    "beschreibung": "Grey, grey sleeves, red hoops",
@@ -3712,7 +3727,10 @@
    "beschreibung": "blau, weiße Ärmel, blaue Kappe",
    "farben_offiziell": "blau, weiße Ärmel, blaue Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-annette-bolte-u-dr-hubertus-diers.svg"
+   "svg_override": "zeichnungen/baden-20261016-annette-bolte-u-dr-hubertus-diers.svg",
+   "dg_ids": [
+    "36847970"
+   ]
   },
   "Annus Mirabilis Syndicate": {
    "koerper_grund": "#ADD7E6",
@@ -6965,7 +6983,10 @@
    "beschreibung": "dunkelgrün, drei weiße Schrägstreifen u. Ärmel, schwarze Kappe",
    "farben_offiziell": "dunkelgrün, drei weiße Schrägstreifen u. Ärmel, schwarze Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-birgit-wagner.svg"
+   "svg_override": "zeichnungen/koeln-20261011-birgit-wagner.svg",
+   "dg_ids": [
+    "21752452"
+   ]
   },
   "Birkje C.Hoorens v.Heyningen/NL": {
    "koerper_grund": "#FAEC1A",
@@ -6976,7 +6997,10 @@
    "koerper_zweit": "#2A86E8",
    "beschreibung": "gelb, blaue Raute, gelbe Ärmel, drei blaue Rauten, blaue Kappe",
    "farben_offiziell": "gelb, blaue Raute, gelbe Ärmel, drei blaue Rauten, blaue Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "4350945"
+   ]
   },
   "Bishop, Chester A , Hinkson, Anthony, Rampaul, Alvin, Biggs, Patrick And Stanford, Donovan": {
    "koerper_grund": "#FEFE00",
@@ -10081,7 +10105,10 @@
    "beschreibung": "dunkelblau, goldene Schnüre u. Armbinden, goldene Kappe",
    "farben_offiziell": "dunkelblau, goldene Schnüre u. Armbinden, goldene Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-catsracing-cologne.svg"
+   "svg_override": "zeichnungen/koeln-20261011-catsracing-cologne.svg",
+   "dg_ids": [
+    "30339717"
+   ]
   },
   "Cayton Park Stud": {
    "koerper_grund": "#B7D6E3",
@@ -11745,7 +11772,10 @@
    "aermel_muster": "querstreifen",
    "beschreibung": "gelb-lila quer gestreift, gelb-lila geringelte Ärmel, lila Kappe",
    "farben_offiziell": "gelb-lila quer gestreift, gelb-lila geringelte Ärmel, lila Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "2653401"
+   ]
   },
   "Cornthrop Bloodstock Limited": {
    "koerper_grund": "#ADD7E6",
@@ -13834,7 +13864,10 @@
    "beschreibung": "dunkelblau, rosa K, diagonal gev. Ärmel, dbl. Kappe, rosa Streifen",
    "farben_offiziell": "dunkelblau, rosa K, diagonal gev. Ärmel, dbl. Kappe, rosa Streifen",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-declan-kearns.svg"
+   "svg_override": "zeichnungen/baden-20261016-declan-kearns.svg",
+   "dg_ids": [
+    "37114370"
+   ]
   },
   "Deegan Racing Syndicate": {
    "koerper_grund": "#032642",
@@ -14469,7 +14502,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "schwarz, weiße Schärpen über Kreuz, rote Kappe",
    "farben_offiziell": "schwarz, weiße Schärpen über Kreuz, rote Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "1591354"
+   ]
   },
   "Dorrington Farm": {
    "koerper_grund": "#FFFFFF",
@@ -14809,7 +14845,10 @@
    "koerper_zweit": "#F78CD8",
    "beschreibung": "blau, rosa Schultern, rosa-blau-rosa Armbinden, geringelte Kappe",
    "farben_offiziell": "blau, rosa Schultern, rosa-blau-rosa Armbinden, geringelte Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "31374496"
+   ]
   },
   "Drager, Craig W , Johnson, Rick And Parga, Jose": {
    "koerper_grund": "#ADD7E6",
@@ -20957,7 +20996,10 @@
    "beschreibung": "weiß, hellblaue Nähte, blau-weiß diag. gev. Ärmel, w. K., dbl. Streifen",
    "farben_offiziell": "weiß, hellblaue Nähte, blau-weiß diag. gev. Ärmel, w. K., dbl. Streifen",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-georg-sch-fer.svg"
+   "svg_override": "zeichnungen/koeln-20261011-georg-sch-fer.svg",
+   "dg_ids": [
+    "37684194"
+   ]
   },
   "George E. Hall & SportBLX Thoroughbreds Crop.": {
    "koerper_grund": "#FD6611",
@@ -21734,7 +21776,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern",
    "farben_offiziell": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "34436769"
+   ]
   },
   "Gilbert, Julie And Sones, Aaron": {
    "koerper_grund": "#FFFFFF",
@@ -23081,7 +23126,10 @@
    "beschreibung": "blau, gelbe Ärmel, rote Kappe, weißes Kreuz",
    "farben_offiziell": "blau, gelbe Ärmel, rote Kappe, weißes Kreuz",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-gunther-schneider.svg"
+   "svg_override": "zeichnungen/baden-20261016-gunther-schneider.svg",
+   "dg_ids": [
+    "38340960"
+   ]
   },
   "Gunther, John D And Eurowest Bloodstock Services": {
    "koerper_grund": "#7F0000",
@@ -24706,7 +24754,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "bordeauxrot, hellblauer Stern, hbl. Kappe, bordeauxrote Sterne",
    "farben_offiziell": "bordeauxrot, hellblauer Stern, hbl. Kappe, bordeauxrote Sterne",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "1828816"
+   ]
   },
   "Herbert Nirschl": {
    "koerper_grund": "#FFFFFF",
@@ -24719,7 +24770,10 @@
    "beschreibung": "weiß, roter Gürtel, SN in Schwarz, rote Ärmel, rot-weiß gev. Kappe",
    "farben_offiziell": "weiß, roter Gürtel, SN in Schwarz, rote Ärmel, rot-weiß gev. Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-herbert-nirschl.svg"
+   "svg_override": "zeichnungen/baden-20261016-herbert-nirschl.svg",
+   "dg_ids": [
+    "1897880"
+   ]
   },
   "Hermann Schröer-Dreesmann": {
    "beschreibung": "Grey, grey sleeves, red hoops",
@@ -29816,7 +29870,10 @@
    "aermel_zweit": "#2A86E8",
    "beschreibung": "blau-weiß gerautet, weiße Ärmel, blaue Sterne, weiße K., blaue Sterne",
    "farben_offiziell": "blau-weiß gerautet, weiße Ärmel, blaue Sterne, weiße K., blaue Sterne",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "28625231"
+   ]
   },
   "Jürgen Sartori": {
    "beschreibung": "Emerald green, yellow spots, green sleeves",
@@ -30240,7 +30297,10 @@
    "beschreibung": "weiß, blau-gelb quer geteilte Ärmel, blau-gelb-weiß geteilte Kappe",
    "farben_offiziell": "weiß, blau-gelb quer geteilte Ärmel, blau-gelb-weiß geteilte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-k-k-jedinstvo-bihac.svg"
+   "svg_override": "zeichnungen/baden-20261016-k-k-jedinstvo-bihac.svg",
+   "dg_ids": [
+    "36209080"
+   ]
   },
   "K.Kyoei": {
    "koerper_grund": "#FFFF00",
@@ -36921,7 +36981,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "blau, zwei rote Querstreifen, weiße Ärmel u. Kappe",
    "farben_offiziell": "blau, zwei rote Querstreifen, weiße Ärmel u. Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "36253946"
+   ]
   },
   "Marco Klöpper": {
    "koerper_grund": "#FFFFFF",
@@ -37055,7 +37118,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "gelb, schwarze Punkte, gelbe Kappe, schwarze Punkte",
    "farben_offiziell": "gelb, schwarze Punkte, gelbe Kappe, schwarze Punkte",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "8483110"
+   ]
   },
   "Mariko Yano": {
    "koerper_grund": "#111111",
@@ -40638,7 +40704,10 @@
    "beschreibung": "lila, grüne Schärpe u. Armbinden, grün-lila gevierteilte Kappe",
    "farben_offiziell": "lila, grüne Schärpe u. Armbinden, grün-lila gevierteilte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-monika-just-u-a.svg"
+   "svg_override": "zeichnungen/baden-20261016-monika-just-u-a.svg",
+   "dg_ids": [
+    "38681510"
+   ]
   },
   "Moon Han": {
    "koerper_grund": "#280070",
@@ -44041,7 +44110,10 @@
    "beschreibung": "weiß, graues Hufeisen, türkis Ärmel, w.-türkis-w. Armbinden, türkis K., w. Streifen",
    "farben_offiziell": "weiß, graues Hufeisen, türkis Ärmel, w.-türkis-w. Armbinden, türkis K., w. Streifen",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-nadine-hoffmann-mehl.svg"
+   "svg_override": "zeichnungen/koeln-20261011-nadine-hoffmann-mehl.svg",
+   "dg_ids": [
+    "37605763"
+   ]
   },
   "Nadine Weißmeier": {
    "beschreibung": "Black, cerise seams, black sleeves, cerise cuffs",
@@ -44299,7 +44371,10 @@
    "beschreibung": "hellblau, dbl. Sterne, dbl.-weiß geringelte Ärmel, weiße K., dbl. Stern",
    "farben_offiziell": "hellblau, dbl. Sterne, dbl.-weiß geringelte Ärmel, weiße K., dbl. Stern",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-natascha-grewe.svg"
+   "svg_override": "zeichnungen/koeln-20261011-natascha-grewe.svg",
+   "dg_ids": [
+    "1900988"
+   ]
   },
   "Nathan Hayden": {
    "koerper_grund": "#FD6611",
@@ -47104,7 +47179,10 @@
    "beschreibung": "blau, drei orange Schrägstreifen, orange Ärmel, blaue Kappe",
    "farben_offiziell": "blau, drei orange Schrägstreifen, orange Ärmel, blaue Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-patrik-kohl.svg"
+   "svg_override": "zeichnungen/baden-20261016-patrik-kohl.svg",
+   "dg_ids": [
+    "29086430"
+   ]
   },
   "Patryk Gorczyca": {
    "beschreibung": "Grey, pink large spots, pink sleeves, grey spots",
@@ -47247,7 +47325,10 @@
    "beschreibung": "dunkelgrün, dunkelgrün-schwarz gevierteilte Kappe",
    "farben_offiziell": "dunkelgrün, dunkelgrün-schwarz gevierteilte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-pauline-apitz.svg"
+   "svg_override": "zeichnungen/baden-20261016-pauline-apitz.svg",
+   "dg_ids": [
+    "1923623"
+   ]
   },
   "Payson Stud, Inc": {
    "koerper_grund": "#FFFFFF",
@@ -47727,7 +47808,10 @@
    "beschreibung": "schwarz, weiße Ärmel, schwarze Armbinden, gevierteilte Kappe",
    "farben_offiziell": "schwarz, weiße Ärmel, schwarze Armbinden, gevierteilte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-philipp-k-hnken.svg"
+   "svg_override": "zeichnungen/koeln-20261011-philipp-k-hnken.svg",
+   "dg_ids": [
+    "36504959"
+   ]
   },
   "Philippe Allaire, Haras D'etreham & Lnj Foxwoods Sc": {
    "koerper_grund": "#832E2F",
@@ -49717,7 +49801,10 @@
    "beschreibung": "blau, grüner Stern, grüne Ärmel u.Kappe",
    "farben_offiziell": "blau, grüner Stern, grüne Ärmel u.Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-rainer-h-kellner.svg"
+   "svg_override": "zeichnungen/baden-20261016-rainer-h-kellner.svg",
+   "dg_ids": [
+    "25709961"
+   ]
   },
   "Ralf Kredel": {
    "beschreibung": "Beige, green sash, dark green sleeves",
@@ -51378,7 +51465,10 @@
    "koerper_zweit": "#F0C818",
    "beschreibung": "rot, goldene Schnüre u. Ärmel, rote Aufschläge, goldene Kappe",
    "farben_offiziell": "rot, goldene Schnüre u. Ärmel, rote Aufschläge, goldene Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "37496439"
+   ]
   },
   "Robison, J Kirk And Judy": {
    "koerper_grund": "#084E86",
@@ -51794,7 +51884,10 @@
    "beschreibung": "gelb, rotes V u. Armringe, gelbe Kappe",
    "farben_offiziell": "gelb, rotes V u. Armringe, gelbe Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-roy-van-eck-niederlande.svg"
+   "svg_override": "zeichnungen/koeln-20261011-roy-van-eck-niederlande.svg",
+   "dg_ids": [
+    "24487730"
+   ]
   },
   "Royal Cavalry Oman": {
    "koerper_grund": "#FEE600",
@@ -52712,7 +52805,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "rot, gelbe Schärpe u. Ärmel, gelbe Kappe",
    "farben_offiziell": "rot, gelbe Schärpe u. Ärmel, gelbe Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "37419425"
+   ]
   },
   "Sabine Schmitz": {
    "beschreibung": "Maroon, black drei_schraeg_r, black sleeves, maroon armlet",
@@ -52734,7 +52830,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "rot, gelbe Winkel, blaue Ärmel, rote Kappe",
    "farben_offiziell": "rot, gelbe Winkel, blaue Ärmel, rote Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "35990473"
+   ]
   },
   "Sachiaki Kobayashi": {
    "koerper_grund": "#FEFE00",
@@ -55162,7 +55261,10 @@
    "beschreibung": "gelb-violett schräg gestreift, violette Ärmel, gelbe Kappe",
    "farben_offiziell": "gelb-violett schräg gestreift, violette Ärmel, gelbe Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-slr-racing.svg"
+   "svg_override": "zeichnungen/baden-20261016-slr-racing.svg",
+   "dg_ids": [
+    "3040184"
+   ]
   },
   "Smith, Derrick, Magnier, Mrs John And Tabor, Michael": {
    "koerper_grund": "#280070",
@@ -55915,7 +56017,10 @@
    "beschreibung": "rot, gelbe Armbinden u. Kappe",
    "farben_offiziell": "rot, gelbe Armbinden u. Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-stalbek-jamangulov.svg"
+   "svg_override": "zeichnungen/baden-20261016-stalbek-jamangulov.svg",
+   "dg_ids": [
+    "7687470"
+   ]
   },
   "Stall 100 Galoppsportfreu": {
    "koerper_grund": "#7EFED3",
@@ -56213,7 +56318,10 @@
    "beschreibung": "grün, rote Schultern, schwarze Ärmel, rote Kappe",
    "farben_offiziell": "grün, rote Schultern, schwarze Ärmel, rote Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-stall-brabant-niederlande.svg"
+   "svg_override": "zeichnungen/koeln-20261011-stall-brabant-niederlande.svg",
+   "dg_ids": [
+    "8483105"
+   ]
   },
   "Stall Burg": {
    "beschreibung": "Dark green, orange sleeves, white hoops",
@@ -56371,7 +56479,10 @@
    "beschreibung": "gelb-schwarz kariert, gelb-schw. diagonal gevierteilte Ärmel, gelb-schw. karierte Kappe",
    "farben_offiziell": "gelb-schwarz kariert, gelb-schw. diagonal gevierteilte Ärmel, gelb-schw. karierte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-stall-contina-p.svg"
+   "svg_override": "zeichnungen/baden-20261016-stall-contina-p.svg",
+   "dg_ids": [
+    "34469267"
+   ]
   },
   "Stall Corleone": {
    "beschreibung": "Red, yellow diamond, grey sleeves, red diamonds",
@@ -56588,7 +56699,10 @@
    "beschreibung": "hellbraun, weißes Hufeisen, schwarze Ärmel, weiße Kappe",
    "farben_offiziell": "hellbraun, weißes Hufeisen, schwarze Ärmel, weiße Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-stall-esto87.svg"
+   "svg_override": "zeichnungen/koeln-20261011-stall-esto87.svg",
+   "dg_ids": [
+    "25553063"
+   ]
   },
   "Stall Felix": {
    "beschreibung": "Yellow, red heart, red sleeves, red hoops",
@@ -57050,7 +57164,10 @@
    "beschreibung": "gelb, hellblauer Stern, dbl. Ärmel, gelbe Sterne, gelbe K., hbl. Sterne",
    "farben_offiziell": "gelb, hellblauer Stern, dbl. Ärmel, gelbe Sterne, gelbe K., hbl. Sterne",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-stall-leipziger-turffreunde.svg"
+   "svg_override": "zeichnungen/baden-20261016-stall-leipziger-turffreunde.svg",
+   "dg_ids": [
+    "5728175"
+   ]
   },
   "Stall Leon": {
    "beschreibung": "Black, dark blue halved horizontally",
@@ -57129,7 +57246,10 @@
    "koerper_zweit": "#FF7A1E",
    "beschreibung": "lila, orange Gürtel u. Armbinden, orange Kappe",
    "farben_offiziell": "lila, orange Gürtel u. Armbinden, orange Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "26000704"
+   ]
   },
   "Stall Lilofee": {
    "beschreibung": "Black, black sleeves, red hoops",
@@ -57202,7 +57322,10 @@
    "beschreibung": "grün-weiß kariert, schwarze Ärmel, grün-schwarz gevierteilte Kappe",
    "farben_offiziell": "grün-weiß kariert, schwarze Ärmel, grün-schwarz gevierteilte Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-stall-maja.svg"
+   "svg_override": "zeichnungen/koeln-20261011-stall-maja.svg",
+   "dg_ids": [
+    "35425919"
+   ]
   },
   "Stall Mandarin": {
    "beschreibung": "blue and red quartered, red sleeves",
@@ -57574,7 +57697,10 @@
    "beschreibung": "schwarz, rote Schärpen über Kreuz, gelbe Kappe",
    "farben_offiziell": "schwarz, rote Schärpen über Kreuz, gelbe Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-stall-pink-panther-belgien.svg"
+   "svg_override": "zeichnungen/koeln-20261011-stall-pink-panther-belgien.svg",
+   "dg_ids": [
+    "2480027"
+   ]
   },
   "Stall Plavac Sp.z.o.o.": {
    "beschreibung": "Royal blue, grey stripe, royal blue sleeves, grey armlet",
@@ -57654,7 +57780,10 @@
    "beschreibung": "dunkelblau, gelbe Schnüre, dunkelblaue Ärmel u. Kappe",
    "farben_offiziell": "dunkelblau, gelbe Schnüre, dunkelblaue Ärmel u. Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-stall-rennbahnfieber.svg"
+   "svg_override": "zeichnungen/koeln-20261011-stall-rennbahnfieber.svg",
+   "dg_ids": [
+    "35014139"
+   ]
   },
   "Stall Riesling Racing": {
    "beschreibung": "Royal blue, yellow grapes, yellow sleeves",
@@ -58524,7 +58653,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "weiß, grau-rot-grauer Streifen, rote Ärmel, graue K., rote Quaste",
    "farben_offiziell": "weiß, grau-rot-grauer Streifen, rote Ärmel, graue K., rote Quaste",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "6772976"
+   ]
   },
   "Stefan Schöndorf": {
    "koerper_grund": "#1A2FB8",
@@ -58535,7 +58667,10 @@
    "beschreibung": "dunkelblau-hellblau gestreift, rote Ärmel und Kappe",
    "farben_offiziell": "dunkelblau-hellblau gestreift, rote Ärmel und Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-stefan-sch-ndorf.svg"
+   "svg_override": "zeichnungen/baden-20261016-stefan-sch-ndorf.svg",
+   "dg_ids": [
+    "1894167"
+   ]
   },
   "Steffen Molks, Danny Rosport et al": {
    "beschreibung": "White, royal blue inverted triangle, white sleeves, royal blue armlet",
@@ -58581,7 +58716,10 @@
    "koerper_zweit": "#FAEC1A",
    "beschreibung": "blau, gelbe Sterne, gelb-rot-gelbe Armbinden, blaue Kappe, gelber Streifen",
    "farben_offiziell": "blau, gelbe Sterne, gelb-rot-gelbe Armbinden, blaue Kappe, gelber Streifen",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "17474187"
+   ]
   },
   "Stephanie Seymour Brant": {
    "koerper_grund": "#014529",
@@ -59795,7 +59933,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "hellblau-türkis gestreift, hellblaue Kappe",
    "farben_offiziell": "hellblau-türkis gestreift, hellblaue Kappe",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "dg_ids": [
+    "34315877"
+   ]
   },
   "Tabor, Michael B , Magnier, Mrs John, And Smith, Derrick": {
    "koerper_grund": "#280070",
@@ -62804,7 +62945,10 @@
    "beschreibung": "orange, braune Ärmel und Kappe",
    "farben_offiziell": "orange, braune Ärmel und Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-ursula-rosendahl.svg"
+   "svg_override": "zeichnungen/baden-20261016-ursula-rosendahl.svg",
+   "dg_ids": [
+    "1594259"
+   ]
   },
   "Ursula u.Jürgen Meyer": {
    "koerper_grund": "#111111",
@@ -62815,7 +62959,10 @@
    "beschreibung": "schwarz, rote Schärpen über Kreuz, gelbe Ärmel, schwarze Kappe",
    "farben_offiziell": "schwarz, rote Schärpen über Kreuz, gelbe Ärmel, schwarze Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-ursula-u-j-rgen-meyer.svg"
+   "svg_override": "zeichnungen/koeln-20261011-ursula-u-j-rgen-meyer.svg",
+   "dg_ids": [
+    "15148780"
+   ]
   },
   "Ute u. Thomas Schlueter": {
    "beschreibung": "Royal blue, black hoops, royal blue sleeves, white armlets",
@@ -62851,7 +62998,10 @@
    "beschreibung": "schwarz, WM in Rot, weiße Kappe",
    "farben_offiziell": "schwarz, WM in Rot, weiße Kappe",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/baden-20261016-uwe-schwinn-u-robert-wego.svg"
+   "svg_override": "zeichnungen/baden-20261016-uwe-schwinn-u-robert-wego.svg",
+   "dg_ids": [
+    "37553640"
+   ]
   },
   "V Bukhtoyarov": {
    "koerper_grund": "#FFFFFF",
@@ -63257,7 +63407,10 @@
    "beschreibung": "dunkelblau, zwei silb.Streifen m.Querstr., silb.Rauten, dkbl. Ärmel, silbergr.Aufschläge, dkbl. Kappe, silbergr.Streifen",
    "farben_offiziell": "dunkelblau, zwei silb.Streifen m.Querstr., silb.Rauten, dkbl. Ärmel, silbergr.Aufschläge, dkbl. Kappe, silbergr.Streifen",
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
-   "svg_override": "zeichnungen/koeln-20261011-victory-racing-velsen.svg"
+   "svg_override": "zeichnungen/koeln-20261011-victory-racing-velsen.svg",
+   "dg_ids": [
+    "32581879"
+   ]
   },
   "Vieira Racing, R Vieira, T Vieira, C Vieira-choy, H Vieira, J Choy, S Vieira": {
    "koerper_grund": "#111111",
@@ -101227,7 +101380,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "grün, MM in Rot, rote Ärmel, grüne Kappe, roter Streifen",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "37748309"
+   ]
   },
   "Andrea Schröder": {
    "koerper_grund": "#0F4A23",
@@ -101267,7 +101423,10 @@
    "koerper_muster": "einfarbig",
    "beschreibung": "rosa, dunkelblau-rosa gestreifte Ärmel, dunkelblaue Kappe, rosa Quaste",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "19415722"
+   ]
   },
   "Karoly Kerekes": {
    "koerper_grund": "#FAEC1A",
@@ -101277,7 +101436,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "gelb-rot gevierteilt, grüne Ärmel, gelb-grün gevierteilte Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "10637821"
+   ]
   },
   "Christian Keller": {
    "koerper_grund": "#1A2FB8",
@@ -101300,7 +101462,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "gold, schwarzer Stern u. Ärmel, schwarze Kappe, goldener Stern",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "25414275"
+   ]
   },
   "Marissa Potters": {
    "koerper_grund": "#2A86E8",
@@ -101310,7 +101475,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "blau-schwarz gevierteilt, rote Ärmel und Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "1685617"
+   ]
   },
   "Stall Rakovic": {
    "koerper_grund": "#F0C818",
@@ -101319,7 +101487,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "gold, weiße Ärmel, goldene Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "33779380"
+   ]
   },
   "Stall Night Flowers": {
    "koerper_grund": "#FAEC1A",
@@ -101329,7 +101500,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "gelb, rosa Sterne u. Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "1593203"
+   ]
   },
   "Ecurie des amis du cheval": {
    "koerper_grund": "#33D8B4",
@@ -101352,7 +101526,10 @@
    "koerper_zweit": "#B4B4B4",
    "beschreibung": "rosa, silbergraue Raute, schwarzes Z, rosa Ärmel, sgr. Armbinden, rosa K.",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "38455998"
+   ]
   },
   "Birgit Roesch": {
    "koerper_grund": "#36B94A",
@@ -101380,7 +101557,10 @@
    "koerper_muster": "einfarbig",
    "beschreibung": "gold, weiße Ärmel, goldene Sterne u. Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "36831880"
+   ]
   },
   "R.Schulze u.T.Tönnies": {
    "koerper_grund": "#FFFFFF",
@@ -101411,7 +101591,10 @@
    "koerper_zweit": "#F0C818",
    "beschreibung": "schwarz, goldener Stern, grün-gold-grüne Armb., schw. K., gold. Stern",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "37153214"
+   ]
   },
   "Stall Plume Noire": {
    "koerper_grund": "#B4B4B4",
@@ -101440,7 +101623,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "orange, goldene Sterne, orange Kappe, goldener Stern",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "14917359"
+   ]
   },
   "Stall Hibiskus": {
    "koerper_grund": "#C8C8C8",
@@ -101476,7 +101662,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "rosa, weißer Streifen, weiße Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "1592128"
+   ]
   },
   "Stall Brückwiese": {
    "koerper_grund": "#888888",
@@ -101497,7 +101686,10 @@
    "koerper_muster": "einfarbig",
    "beschreibung": "schwarz, gelb-schwarz gerautete Ärmel, gelbe Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "38495046"
+   ]
   },
   "Rennstall Blue Magic": {
    "koerper_grund": "#FFFFFF",
@@ -101508,7 +101700,10 @@
    "koerper_zweit": "#2A86E8",
    "beschreibung": "weiß, blaue Schultern, blaue Ärmel, weiße Sterne, blaue Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "31872912"
+   ]
   },
   "Ulrike Höhndorf": {
    "koerper_grund": "#FF7A1E",
@@ -101542,7 +101737,10 @@
    "koerper_muster": "einfarbig",
    "beschreibung": "blau, HVG in Weiß, blau-rot geringelte Ärmel und Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "1592615"
+   ]
   },
   "Stall Carlsberg/Tschechien": {
    "koerper_grund": "#FAEC1A",
@@ -101552,7 +101750,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "gelb-schwarz längs geteilt, schwarze Ärmel u. Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "26272215"
+   ]
   },
   "Swen Straßmeier": {
    "koerper_grund": "#111111",
@@ -101563,7 +101764,10 @@
    "koerper_zweit": "#F0C818",
    "beschreibung": "schwarz, goldene Nähte, schw. Ärmel, goldene Aufschläge, schwarze K.",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "25466616"
+   ]
   },
   "Stall Viktoria": {
    "koerper_grund": "#111111",
@@ -101572,7 +101776,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "schwarz, weiße Ärmel, schwarze Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "34679974"
+   ]
   },
   "Stall Am Wildpark": {
    "koerper_grund": "#111111",
@@ -101593,7 +101800,10 @@
    "aermel_muster": "einfarbig",
    "beschreibung": "schwarz, TS in Weinrote, weinrote Ärmel u. Kappe",
    "status": "DRAWN_FROM_DESCRIPTION",
-   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026"
+   "herkunft": "Mac-Ordner Rennfarben (Fantasy Galopp / Renntag-Importe), übernommen 23.10.2026",
+   "dg_ids": [
+    "37404444"
+   ]
   },
   "Stall Surfin Bird": {
    "koerper_grund": "#2EC4EE",
@@ -131666,6 +131876,924 @@
    "status": "DRAWN_FROM_IMAGE",
    "sicher": true,
    "aliase": []
+  },
+  "Hedwig Schwinn": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#36B94A",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, weißes V, grüne Armbinden, grüne Kappe, weißer Stern",
+   "aliase": [],
+   "dg_ids": [
+    "4306652"
+   ],
+   "farben_offiziell": "rot, weißes V, grüne Armbinden, grüne Kappe, weißer Stern"
+  },
+  "Ninetysix Racing": {
+   "koerper_grund": "#0E7A2C",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelgrün-schwarz längs geteilt, weiße Ärmel, dunkelgrüne Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "37049820"
+   ],
+   "farben_offiziell": "dunkelgrün-schwarz längs geteilt, weiße Ärmel, dunkelgrüne Kappe"
+  },
+  "Merle Busse": {
+   "koerper_grund": "#888888",
+   "aermel_grund": "#888888",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#EE1C25",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grau, rote Armbinden und Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "1591860"
+   ],
+   "farben_offiziell": "grau, rote Armbinden und Kappe"
+  },
+  "Pavel Hanus - Land Trans/Tschechien": {
+   "koerper_grund": "#A87DF0",
+   "aermel_grund": "#111111",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "lila, schwarze Ärmel, lila Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "8953942"
+   ],
+   "farben_offiziell": "lila, schwarze Ärmel, lila Kappe"
+  },
+  "Sebastian Wenz": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#111111",
+   "koerper_muster": "band",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, schwarzer Gürtel u. Aufschläge, schwarze Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "25747022"
+   ],
+   "farben_offiziell": "rot, schwarzer Gürtel u. Aufschläge, schwarze Kappe"
+  },
+  "Stall Faithfull followers": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FF7A1E",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, orange Stern u. Ärmel, orange K., dunkelblaue Sterne",
+   "aliase": [],
+   "dg_ids": [
+    "18110292"
+   ],
+   "farben_offiziell": "dunkelblau, orange Stern u. Ärmel, orange K., dunkelblaue Sterne"
+  },
+  "Stall Bergman's Horses/Tschechien": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "karo",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "Blau, weiße Schultern, blau-weiß karierte Ärmel, weiße Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "35968757"
+   ],
+   "farben_offiziell": "Blau, weiße Schultern, blau-weiß karierte Ärmel, weiße Kappe"
+  },
+  "Jeanine u.Uwe Gindner": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#1A2FB8",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#1A2FB8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, dunkelblaue Raute u. Armbinden, hellblaue Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "4361915"
+   ],
+   "farben_offiziell": "hellblau, dunkelblaue Raute u. Armbinden, hellblaue Kappe"
+  },
+  "Stall Grün(er) Leben": {
+   "koerper_grund": "#B4F07A",
+   "text": "FH",
+   "text_farbe": "#0E7A2C",
+   "aermel_grund": "#0E7A2C",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellgrün, FH in Dunkelgrün, dunkelgrüne Ärmel, hellgrüne Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "24894344"
+   ],
+   "farben_offiziell": "hellgrün, FH in Dunkelgrün, dunkelgrüne Ärmel, hellgrüne Kappe"
+  },
+  "Stall Müglitztal": {
+   "koerper_grund": "#EE1C25",
+   "aermel_muster": "band_gesaeumt",
+   "aermel_zweit": "#111111",
+   "aermel_dritt": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, schwarze Sterne, schwarz-rot-schw. Armbinden, rote Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "37153231"
+   ],
+   "farben_offiziell": "rot, schwarze Sterne, schwarz-rot-schw. Armbinden, rote Kappe"
+  },
+  "Heinz Baltus u.Volkmar Brettmeier": {
+   "koerper_grund": "#0E7A2C",
+   "koerper_muster": "quer_gespalten",
+   "koerper_zweit": "#EE1C25",
+   "text": "W",
+   "text_farbe": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelgrün-rot quer geteilt, schwarzes W, rote Ärmel, schwarze K.",
+   "aliase": [],
+   "dg_ids": [
+    "37322671"
+   ],
+   "farben_offiziell": "dunkelgrün-rot quer geteilt, schwarzes W, rote Ärmel, schwarze K."
+  },
+  "Zpa Ekoreg/Tschechien": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#36B94A",
+   "koerper_muster": "spitzen",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grüne Winkel u. Ärmel, grüne Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38288280"
+   ],
+   "farben_offiziell": "weiß, grüne Winkel u. Ärmel, grüne Kappe"
+  },
+  "Sandra Hallstein": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#E83CA0",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, pinke Sterne, grüne Kappe, pinker Stern",
+   "aliase": [],
+   "dg_ids": [
+    "33270817"
+   ],
+   "farben_offiziell": "grün, pinke Sterne, grüne Kappe, pinker Stern"
+  },
+  "Csucso Racing/Ungarn": {
+   "koerper_grund": "#E8C79A",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#E8C79A",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "beige-rot gevierteilt, beige Ärmel, rote Sterne, rote Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "34608950"
+   ],
+   "farben_offiziell": "beige-rot gevierteilt, beige Ärmel, rote Sterne, rote Kappe"
+  },
+  "Ronny Heimburger": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#EE1C25",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, roter Punkt, weiße Ärmel, rote Armbinden, blau-rot gev. K.",
+   "aliase": [],
+   "dg_ids": [
+    "1593060"
+   ],
+   "farben_offiziell": "blau, roter Punkt, weiße Ärmel, rote Armbinden, blau-rot gev. K."
+  },
+  "Sztankov Racing/Ungarn": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#A8DAF8",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, hellblaue Sterne, schwarze K., hellblaue Sterne",
+   "aliase": [],
+   "dg_ids": [
+    "36392102"
+   ],
+   "farben_offiziell": "schwarz, hellblaue Sterne, schwarze K., hellblaue Sterne"
+  },
+  "Jaqueline Nützl": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, goldener Stern u. Aufschläge",
+   "aliase": [],
+   "dg_ids": [
+    "33256002"
+   ],
+   "farben_offiziell": "schwarz, goldener Stern u. Aufschläge"
+  },
+  "G.Vick/Tschechien": {
+   "koerper_grund": "#FF7A1E",
+   "aermel_grund": "#36B94A",
+   "aermel_zweit": "#FF7A1E",
+   "aermel_muster": "laengsstreifen",
+   "koerper_muster": "v",
+   "koerper_zweit": "#36B94A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "orange, grünes V, grün-orange gestreifte Ärmel, grün-orange gev. K.",
+   "aliase": [],
+   "dg_ids": [
+    "25458743"
+   ],
+   "farben_offiziell": "orange, grünes V, grün-orange gestreifte Ärmel, grün-orange gev. K."
+  },
+  "Ralph Siegert": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "karo",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün-weiß kariert, grüne Ärmel, weiße Aufschläge, grüne Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "11621263"
+   ],
+   "farben_offiziell": "grün-weiß kariert, grüne Ärmel, weiße Aufschläge, grüne Kappe"
+  },
+  "Stall Viviane": {
+   "koerper_grund": "#B4B4B4",
+   "koerper_muster": "diagonalstreifen",
+   "koerper_zweit": "#0E7A2C",
+   "aermel_grund": "#0E7A2C",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "silbergrau-dunkelgrün schräg gestreift, dunkelgrüne Ärmel, gevierteilte K.",
+   "aliase": [],
+   "dg_ids": [
+    "36997025"
+   ],
+   "farben_offiziell": "silbergrau-dunkelgrün schräg gestreift, dunkelgrüne Ärmel, gevierteilte K."
+  },
+  "Iris Hoffmann": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#7A4AE0",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, violett-weiß geringelte Ärmel, weiße Kappe, violetter Stern",
+   "aliase": [],
+   "dg_ids": [
+    "1897971"
+   ],
+   "farben_offiziell": "weiß, violett-weiß geringelte Ärmel, weiße Kappe, violetter Stern"
+  },
+  "Stephanie Suarez": {
+   "koerper_grund": "#A0103E",
+   "aermel_grund": "#111111",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#A0103E",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "bordeauxrot, schwarze Schultern u. Ärmel, bordeauxr. Aufschl. u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "35497976"
+   ],
+   "farben_offiziell": "bordeauxrot, schwarze Schultern u. Ärmel, bordeauxr. Aufschl. u. Kappe"
+  },
+  "Thomas Gries": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, goldene Schärpe und Armbinden, blau-gold gevierteilte Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "1592470"
+   ],
+   "farben_offiziell": "blau, goldene Schärpe und Armbinden, blau-gold gevierteilte Kappe"
+  },
+  "Stall Dein-Rennpferd.de": {
+   "koerper_grund": "#F0C818",
+   "aermel_grund": "#F0C818",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#0E7A2C",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#0E7A2C",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gold, dunkelgrüne Schultern u. Armbinden, goldene Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "24318572"
+   ],
+   "farben_offiziell": "gold, dunkelgrüne Schultern u. Armbinden, goldene Kappe"
+  },
+  "Stall Once in a Lifetime": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A01040",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#A8DAF8",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, weinrote Ärmel, hellblaue Aufschläge, hbl. Kappe, weinrote Punkte",
+   "aliase": [],
+   "dg_ids": [
+    "37636819"
+   ],
+   "farben_offiziell": "hellblau, weinrote Ärmel, hellblaue Aufschläge, hbl. Kappe, weinrote Punkte"
+  },
+  "Alida Blume u.Rennstall Engelbert": {
+   "koerper_grund": "#FFFFFF",
+   "text": "P",
+   "text_farbe": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, gelbes P u. Ärmel, weiße Armbinden, schwarze Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "31184884"
+   ],
+   "farben_offiziell": "weiß, gelbes P u. Ärmel, weiße Armbinden, schwarze Kappe"
+  },
+  "Ekols Skalica s.r.o./Slowakei": {
+   "koerper_grund": "#36B94A",
+   "aermel_grund": "#111111",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#36B94A",
+   "koerper_muster": "litzen",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, schwarze Schnüre u.  Ärmel, grüne Armbinden, schwarze Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "36238845"
+   ],
+   "farben_offiziell": "grün, schwarze Schnüre u.  Ärmel, grüne Armbinden, schwarze Kappe"
+  },
+  "Dr.Jens Borchers u.a.": {
+   "koerper_grund": "#36B94A",
+   "aermel_grund": "#111111",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, zwei schwarze Streifen, schwarze Ärmel u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "33424007"
+   ],
+   "farben_offiziell": "grün, zwei schwarze Streifen, schwarze Ärmel u. Kappe"
+  },
+  "Ferdinand C.Verkaart/Niederlande": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_zweit": "#F0C818",
+   "aermel_muster": "karo",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, goldene Sterne, karierte Ärmel, schwarze K., goldene Sterne",
+   "aliase": [],
+   "dg_ids": [
+    "36980024"
+   ],
+   "farben_offiziell": "schwarz, goldene Sterne, karierte Ärmel, schwarze K., goldene Sterne"
+  },
+  "Rosen Naskov": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FAEC1A",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, gelbe Schultern, blau-gelb geringelte Ärmel, gelbe Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "17982053"
+   ],
+   "farben_offiziell": "blau, gelbe Schultern, blau-gelb geringelte Ärmel, gelbe Kappe"
+  },
+  "Ruitershop Boxmeer Race Horses/Niederlande": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FF7A1E",
+   "aermel_muster": "spitzen",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FF7A1E",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, orange V, gewinkelt geringelte Ärmel, orange Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "25440329"
+   ],
+   "farben_offiziell": "blau, orange V, gewinkelt geringelte Ärmel, orange Kappe"
+  },
+  "Eva Adamusova/Tschechien": {
+   "koerper_grund": "#A87DF0",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#A87DF0",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "lila, gelbe Sterne, gelbe Ärmel, lila Sterne, gelbe Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "37088089"
+   ],
+   "farben_offiziell": "lila, gelbe Sterne, gelbe Ärmel, lila Sterne, gelbe Kappe"
+  },
+  "Jens Sidow": {
+   "koerper_grund": "#0E7A2C",
+   "aermel_grund": "#0E7A2C",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#B4B4B4",
+   "koerper_muster": "band",
+   "koerper_zweit": "#B4B4B4",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelgrün, silbergrauer Gürtel u. Armbinden, karierte Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "7357408"
+   ],
+   "farben_offiziell": "dunkelgrün, silbergrauer Gürtel u. Armbinden, karierte Kappe"
+  },
+  "Rennstall Passendorfer Wiesen": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "sanduhr",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#36B94A",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "harlekin",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot-weiß diagonal gevierteilt, grün-weiß gerautete Ärmel, rote K., weißer Stern",
+   "aliase": [],
+   "dg_ids": [
+    "36913136"
+   ],
+   "farben_offiziell": "rot-weiß diagonal gevierteilt, grün-weiß gerautete Ärmel, rote K., weißer Stern"
+  },
+  "Hibernia Stables": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grüner Streifen, weiße Ärmel u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "17756793"
+   ],
+   "farben_offiziell": "weiß, grüner Streifen, weiße Ärmel u. Kappe"
+  },
+  "Bettina Mühlbauer": {
+   "koerper_grund": "#FFFFFF",
+   "text": "M",
+   "text_farbe": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, gelbes M u. Ärmel, weiße Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "20057215"
+   ],
+   "farben_offiziell": "weiß, gelbes M u. Ärmel, weiße Kappe"
+  },
+  "Roberto Almonacid": {
+   "koerper_grund": "#33D8B4",
+   "text": "RTM",
+   "text_farbe": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "türkis, RTM in Weiß, weiße Ärmel u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38606521"
+   ],
+   "farben_offiziell": "türkis, RTM in Weiß, weiße Ärmel u. Kappe"
+  },
+  "Irene Neu": {
+   "koerper_grund": "#F78CD8",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F78CD8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa-weiß gestreift, geringelte Ärmel, gevierteilte Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "36126867"
+   ],
+   "farben_offiziell": "rosa-weiß gestreift, geringelte Ärmel, gevierteilte Kappe"
+  },
+  "Andersfälts förvaltning AB": {
+   "koerper_grund": "#2A86E8",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau-rot gestreift, rote Ärmel, blau-rot gevierteilte Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38681317"
+   ],
+   "farben_offiziell": "blau-rot gestreift, rote Ärmel, blau-rot gevierteilte Kappe"
+  },
+  "Stall Hermans/Niederlande": {
+   "koerper_grund": "#7A4214",
+   "aermel_grund": "#E8C79A",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#7A4214",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#E8C79A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "braun, beige Punkt u. Ärmel, braune Aufschläge u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "18877909"
+   ],
+   "farben_offiziell": "braun, beige Punkt u. Ärmel, braune Aufschläge u. Kappe"
+  },
+  "Stall Turfparty": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "kreuzband_r2",
+   "koerper_zweit": "#F0C818",
+   "koerper_dritt": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, gold-schwarze Schärpe, weiße Ärmel, gold-schw. Streifen, goldene K.",
+   "aliase": [],
+   "dg_ids": [
+    "24823438"
+   ],
+   "farben_offiziell": "weiß, gold-schwarze Schärpe, weiße Ärmel, gold-schw. Streifen, goldene K."
+  },
+  "Birgit Marschall": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, roter Stern, gelbe Ärmel, gelbe Kappe, roter Stern",
+   "aliase": [],
+   "dg_ids": [
+    "19595849"
+   ],
+   "farben_offiziell": "blau, roter Stern, gelbe Ärmel, gelbe Kappe, roter Stern"
+  },
+  "Christoph Masser": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#888888",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#888888",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, graue Sterne u. Ärmel, graue Kappe, blaue Sterne",
+   "aliase": [],
+   "dg_ids": [
+    "32124043"
+   ],
+   "farben_offiziell": "blau, graue Sterne u. Ärmel, graue Kappe, blaue Sterne"
+  },
+  "Roland Mozola": {
+   "koerper_grund": "#888888",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grau, orange Ärmel u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "19344036"
+   ],
+   "farben_offiziell": "grau, orange Ärmel u. Kappe"
+  },
+  "Bronislava Hellier/Tschechien": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "naht",
+   "koerper_zweit": "#A87DF0",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, lila Nähte, weiße Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38780573"
+   ],
+   "farben_offiziell": "weiß, lila Nähte, weiße Kappe"
+  },
+  "Turfclub Bavaria": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "harlekin",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, weiße Raute, gerautete Ärmel, weiße Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "36975045"
+   ],
+   "farben_offiziell": "blau, weiße Raute, gerautete Ärmel, weiße Kappe"
+  },
+  "Stall Perla/Ungarn": {
+   "koerper_grund": "#888888",
+   "koerper_muster": "harlekin",
+   "koerper_zweit": "#A01040",
+   "aermel_grund": "#A01040",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grau-weinrot gerautet, weinrote Ärmel u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38802089"
+   ],
+   "farben_offiziell": "grau-weinrot gerautet, weinrote Ärmel u. Kappe"
+  },
+  "Stall Immergrün": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "kleeblatt",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grünes Kleeblatt, orange Ärmel, grüne Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "1912913"
+   ],
+   "farben_offiziell": "weiß, grünes Kleeblatt, orange Ärmel, grüne Kappe"
+  },
+  "Stall Roza/Tschechien": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#F78CD8",
+   "koerper_muster": "punkte",
+   "koerper_zweit": "#F78CD8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, rosa Punkte u. Ärmel, rosa Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "36183936"
+   ],
+   "farben_offiziell": "weiß, rosa Punkte u. Ärmel, rosa Kappe"
+  },
+  "Florin Nadrag/Rumänien": {
+   "koerper_grund": "#EE1C25",
+   "koerper_muster": "querstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot-weiß quer gestreift, geringelte Ärmel, rote Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38654294"
+   ],
+   "farben_offiziell": "rot-weiß quer gestreift, geringelte Ärmel, rote Kappe"
+  },
+  "Stall Elpeto/Tschechien": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#7A4AE0",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb, violette Schultern, gelbe Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "37396074"
+   ],
+   "farben_offiziell": "gelb, violette Schultern, gelbe Kappe"
+  },
+  "Ulrike Grabler": {
+   "koerper_grund": "#A8DAF8",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#0E7A2C",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, dunkelgrüner Stern u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38755698"
+   ],
+   "farben_offiziell": "hellblau, dunkelgrüner Stern u. Kappe"
+  },
+  "Stall Hradec/Tschechien": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#111111",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, zwei schwarze Streifen u. Ärmel, rote Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "28168173"
+   ],
+   "farben_offiziell": "rot, zwei schwarze Streifen u. Ärmel, rote Kappe"
+  },
+  "Stall New Hair/Tschechien": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#FFFFFF",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, weißes V, hellblaue Ärmel, weiße Sterne, hellblaue Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "38954176"
+   ],
+   "farben_offiziell": "hellblau, weißes V, hellblaue Ärmel, weiße Sterne, hellblaue Kappe"
+  },
+  "Lutz Thomas": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#111111",
+   "aermel_muster": "laengsstreifen",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, rote Raute, rot-schwarz gestreifte Ärmel, schwarze Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "1592660"
+   ],
+   "farben_offiziell": "schwarz, rote Raute, rot-schwarz gestreifte Ärmel, schwarze Kappe"
+  },
+  "Sandra Heine": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#2A86E8",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, blaue Raute, weiße Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "2656726"
+   ],
+   "farben_offiziell": "weiß, blaue Raute, weiße Kappe"
+  },
+  "Stall Mäusefänger": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#F0C818",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#F0C818",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, goldene Schultern u. Ärmel, goldene Kappe u. Quaste",
+   "aliase": [],
+   "dg_ids": [
+    "13369199"
+   ],
+   "farben_offiziell": "dunkelblau, goldene Schultern u. Ärmel, goldene Kappe u. Quaste"
+  },
+  "Quatre Huit Stables/Belgien": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#0E7A2C",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, dunkelgrüne Ärmel u. Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "24997594"
+   ],
+   "farben_offiziell": "weiß, dunkelgrüne Ärmel u. Kappe"
+  },
+  "Stall Syndikat-Pejskova/Tschechien": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "spitzen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, rot-weiß gewinkelt geringelte Ärmel",
+   "aliase": [],
+   "dg_ids": [
+    "33969156"
+   ],
+   "farben_offiziell": "rot, rot-weiß gewinkelt geringelte Ärmel"
+  },
+  "Emil Emilov": {
+   "koerper_grund": "#F78CD8",
+   "aermel_grund": "#F78CD8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#B4F07A",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#B4F07A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa, hellgrüner Streifen u. Armbinden, hellgrüne Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "35824264"
+   ],
+   "farben_offiziell": "rosa, hellgrüner Streifen u. Armbinden, hellgrüne Kappe"
+  },
+  "Kai Tietjen": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#A01040",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#1A2FB8",
+   "koerper_muster": "winkel_oben",
+   "koerper_zweit": "#A01040",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, weinroter Winkel u. Ärmel, dbl. Aufschläge u. K., weinroter Stern",
+   "aliase": [],
+   "dg_ids": [
+    "38541244"
+   ],
+   "farben_offiziell": "dunkelblau, weinroter Winkel u. Ärmel, dbl. Aufschläge u. K., weinroter Stern"
+  },
+  "Stall Fortuna II/Ungarn": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#FAEC1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, gelber Stern, hellblaue Ärmel, gelber Streifen, geringelte Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "39011295"
+   ],
+   "farben_offiziell": "hellblau, gelber Stern, hellblaue Ärmel, gelber Streifen, geringelte Kappe"
+  },
+  "Heinz J.Populoh": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#36B94A",
+   "aermel_grund": "#2A86E8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb-grün gevierteilt, blaue Ärmel, blau-gelb karierte Kappe",
+   "aliase": [],
+   "dg_ids": [
+    "4145505"
+   ],
+   "farben_offiziell": "gelb-grün gevierteilt, blaue Ärmel, blau-gelb karierte Kappe"
   }
  },
  "pferde": {
