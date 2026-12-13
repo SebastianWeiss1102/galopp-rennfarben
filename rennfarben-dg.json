@@ -39624,6 +39624,1415 @@
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "blau, drei weiße Querstreifen, blaue Ärmel, weiß-blau-w. Armb., blaue K.",
    "geprueft": "2026-11-08: amtliche DG-Vorlage 38802112 (Herzog von Ratibor-Rennen 14.11.2026, Bostonmasachusets) verglichen"
+  },
+  "31444214": {
+   "koerper_grund": "#111111",
+   "text": "M",
+   "text_farbe": "#F0C818",
+   "aermel_grund": "#F0C818",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#111111",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, M in Gold, goldene Ärmel, schw. Streifen, schw. K., g. Streifen"
+  },
+  "25553063": {
+   "koerper_grund": "#C96B19",
+   "aermel_grund": "#111111",
+   "koerper_muster": "hufeisen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-stall-esto87.svg",
+   "beschreibung_de": "hellbraun, weißes Hufeisen, schwarze Ärmel, weiße Kappe"
+  },
+  "4306652": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#36B94A",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, weißes V, grüne Armbinden, grüne Kappe, weißer Stern"
+  },
+  "6772976": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#EE1C25",
+   "koerper_muster": "streifen_gesaeumt",
+   "koerper_zweit": "#888888",
+   "koerper_dritt": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grau-rot-grauer Streifen, rote Ärmel, graue K., rote Quaste"
+  },
+  "1685617": {
+   "koerper_grund": "#2A86E8",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau-schwarz gevierteilt, rote Ärmel und Kappe"
+  },
+  "38340960": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-gunther-schneider.svg",
+   "beschreibung_de": "blau, gelbe Ärmel, rote Kappe, weißes Kreuz"
+  },
+  "37049820": {
+   "koerper_grund": "#0E7A2C",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelgrün-schwarz längs geteilt, weiße Ärmel, dunkelgrüne Kappe"
+  },
+  "1591860": {
+   "koerper_grund": "#888888",
+   "aermel_grund": "#888888",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#EE1C25",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grau, rote Armbinden und Kappe"
+  },
+  "1593203": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#F78CD8",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb, rosa Sterne u. Kappe"
+  },
+  "34679974": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, weiße Ärmel, schwarze Kappe"
+  },
+  "26000704": {
+   "koerper_grund": "#A87DF0",
+   "aermel_grund": "#A87DF0",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#FF7A1E",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FF7A1E",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "lila, orange Gürtel u. Armbinden, orange Kappe"
+  },
+  "26914219": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-andrea-d-mayer.svg",
+   "beschreibung_de": "hellblau, weißer Punkt, hellblaue Ärmel, hbl.-weiß gestreifte Kappe"
+  },
+  "8953942": {
+   "koerper_grund": "#A87DF0",
+   "aermel_grund": "#111111",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "lila, schwarze Ärmel, lila Kappe"
+  },
+  "25747022": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#111111",
+   "koerper_muster": "band",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, schwarzer Gürtel u. Aufschläge, schwarze Kappe"
+  },
+  "1897880": {
+   "koerper_grund": "#FFFFFF",
+   "text": "SN",
+   "text_farbe": "#111111",
+   "aermel_grund": "#EE1C25",
+   "koerper_muster": "band",
+   "koerper_zweit": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-herbert-nirschl.svg",
+   "beschreibung_de": "weiß, roter Gürtel, SN in Schwarz, rote Ärmel, rot-weiß gev. Kappe"
+  },
+  "18110292": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FF7A1E",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, orange Stern u. Ärmel, orange K., dunkelblaue Sterne"
+  },
+  "35968757": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "karo",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "Blau, weiße Schultern, blau-weiß karierte Ärmel, weiße Kappe"
+  },
+  "4361915": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#1A2FB8",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#1A2FB8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, dunkelblaue Raute u. Armbinden, hellblaue Kappe"
+  },
+  "37114370": {
+   "koerper_grund": "#1A2FB8",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1A2FB8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-declan-kearns.svg",
+   "beschreibung_de": "dunkelblau, rosa K, diagonal gev. Ärmel, dbl. Kappe, rosa Streifen"
+  },
+  "25466616": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "naht",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, goldene Nähte, schw. Ärmel, goldene Aufschläge, schwarze K."
+  },
+  "33779380": {
+   "koerper_grund": "#F0C818",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gold, weiße Ärmel, goldene Kappe"
+  },
+  "5311080": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, weiße Sterne, gelbe Ärmel u. Kappe"
+  },
+  "24894344": {
+   "koerper_grund": "#B4F07A",
+   "text": "FH",
+   "text_farbe": "#0E7A2C",
+   "aermel_grund": "#0E7A2C",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellgrün, FH in Dunkelgrün, dunkelgrüne Ärmel, hellgrüne Kappe"
+  },
+  "37153231": {
+   "koerper_grund": "#EE1C25",
+   "aermel_muster": "band_gesaeumt",
+   "aermel_zweit": "#111111",
+   "aermel_dritt": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, schwarze Sterne, schwarz-rot-schw. Armbinden, rote Kappe"
+  },
+  "37322671": {
+   "koerper_grund": "#0E7A2C",
+   "koerper_muster": "quer_gespalten",
+   "koerper_zweit": "#EE1C25",
+   "text": "W",
+   "text_farbe": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelgrün-rot quer geteilt, schwarzes W, rote Ärmel, schwarze K."
+  },
+  "38288280": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#36B94A",
+   "koerper_muster": "spitzen",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grüne Winkel u. Ärmel, grüne Kappe"
+  },
+  "33270817": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#E83CA0",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, pinke Sterne, grüne Kappe, pinker Stern"
+  },
+  "34608950": {
+   "koerper_grund": "#E8C79A",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#E8C79A",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "beige-rot gevierteilt, beige Ärmel, rote Sterne, rote Kappe"
+  },
+  "34011680": {
+   "koerper_grund": "#1A2FB8",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1A2FB8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, dunkelblaue Kappe"
+  },
+  "1593060": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#EE1C25",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, roter Punkt, weiße Ärmel, rote Armbinden, blau-rot gev. K."
+  },
+  "16502989": {
+   "koerper_grund": "#111111",
+   "text": "CS",
+   "text_farbe": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, CS in Weiß, schwarze Kappe"
+  },
+  "36392102": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#A8DAF8",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, hellblaue Sterne, schwarze K., hellblaue Sterne"
+  },
+  "33256002": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, goldener Stern u. Aufschläge"
+  },
+  "25458743": {
+   "koerper_grund": "#FF7A1E",
+   "aermel_grund": "#36B94A",
+   "aermel_zweit": "#FF7A1E",
+   "aermel_muster": "laengsstreifen",
+   "koerper_muster": "v",
+   "koerper_zweit": "#36B94A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "orange, grünes V, grün-orange gestreifte Ärmel, grün-orange gev. K."
+  },
+  "11621263": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "karo",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün-weiß kariert, grüne Ärmel, weiße Aufschläge, grüne Kappe"
+  },
+  "36997025": {
+   "koerper_grund": "#B4B4B4",
+   "koerper_muster": "diagonalstreifen",
+   "koerper_zweit": "#0E7A2C",
+   "aermel_grund": "#0E7A2C",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "silbergrau-dunkelgrün schräg gestreift, dunkelgrüne Ärmel, gevierteilte K."
+  },
+  "26272215": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb-schwarz längs geteilt, schwarze Ärmel u. Kappe"
+  },
+  "1897971": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#7A4AE0",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, violett-weiß geringelte Ärmel, weiße Kappe, violetter Stern"
+  },
+  "1923623": {
+   "koerper_grund": "#0E7A2C",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#0E7A2C",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-pauline-apitz.svg",
+   "beschreibung_de": "dunkelgrün, dunkelgrün-schwarz gevierteilte Kappe"
+  },
+  "5728175": {
+   "koerper_grund": "#FAEC1A",
+   "aermel_grund": "#1A2FB8",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#FAEC1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#A8DAF8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-stall-leipziger-turffreunde.svg",
+   "beschreibung_de": "gelb, hellblauer Stern, dbl. Ärmel, gelbe Sterne, gelbe K., hbl. Sterne"
+  },
+  "31872912": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#2A86E8",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#FFFFFF",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#2A86E8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, blaue Schultern, blaue Ärmel, weiße Sterne, blaue Kappe"
+  },
+  "38235240": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#111111",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, rot-schwarz geringelte Ärmel, rote Kappe"
+  },
+  "25709961": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#36B94A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-rainer-h-kellner.svg",
+   "beschreibung_de": "blau, grüner Stern, grüne Ärmel u.Kappe"
+  },
+  "35014139": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#1A2FB8",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-stall-rennbahnfieber.svg",
+   "beschreibung_de": "dunkelblau, gelbe Schnüre, dunkelblaue Ärmel u. Kappe"
+  },
+  "37153214": {
+   "koerper_grund": "#111111",
+   "aermel_muster": "band_gesaeumt",
+   "aermel_zweit": "#36B94A",
+   "aermel_dritt": "#F0C818",
+   "aermel_grund": "#111111",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, goldener Stern, grün-gold-grüne Armb., schw. K., gold. Stern"
+  },
+  "35497976": {
+   "koerper_grund": "#A0103E",
+   "aermel_grund": "#111111",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#A0103E",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "bordeauxrot, schwarze Schultern u. Ärmel, bordeauxr. Aufschl. u. Kappe"
+  },
+  "1592470": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, goldene Schärpe und Armbinden, blau-gold gevierteilte Kappe"
+  },
+  "34291760": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-achim-merkel.svg",
+   "beschreibung_de": "weiß, rote Schultern, rot-weiß geringelte Ärmel, weiße Kappe, roter Stern"
+  },
+  "28625231": {
+   "koerper_grund": "#2A86E8",
+   "koerper_muster": "harlekin",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#2A86E8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau-weiß gerautet, weiße Ärmel, blaue Sterne, weiße K., blaue Sterne"
+  },
+  "24318572": {
+   "koerper_grund": "#F0C818",
+   "aermel_grund": "#F0C818",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#0E7A2C",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#0E7A2C",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gold, dunkelgrüne Schultern u. Armbinden, goldene Kappe"
+  },
+  "38455998": {
+   "koerper_grund": "#F78CD8",
+   "text": "Z",
+   "text_farbe": "#111111",
+   "aermel_grund": "#F78CD8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#B4B4B4",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#B4B4B4",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa, silbergraue Raute, schwarzes Z, rosa Ärmel, sgr. Armbinden,  rosa K."
+  },
+  "37636811": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#36B94A",
+   "koerper_muster": "streifen",
+   "koerper_zweit": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-abduladim-a-a-elyousfi.svg",
+   "beschreibung_de": "rot, schwarzer Streifen, grüne Ärmel, rote Kappe"
+  },
+  "38062563": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "sanduhr",
+   "koerper_zweit": "#A87DF0",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "lila-schwarz diagonal gevierteilt, schwarze Ärmel, lila Kappe"
+  },
+  "3040184": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "diagonalstreifen",
+   "koerper_zweit": "#7A4AE0",
+   "aermel_grund": "#7A4AE0",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-slr-racing.svg",
+   "beschreibung_de": "gelb-violett schräg gestreift, violette Ärmel, gelbe Kappe"
+  },
+  "37450664": {
+   "koerper_grund": "#B00010",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#B00010",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelrot, hellblaue Ärmel, dunkelrote Aufschläge, goldene K., hbl. Quaste"
+  },
+  "34315877": {
+   "koerper_grund": "#A8DAF8",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#33D8B4",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau-türkis gestreift, hellblaue Kappe"
+  },
+  "37553640": {
+   "koerper_grund": "#111111",
+   "text": "WM",
+   "text_farbe": "#EE1C25",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-uwe-schwinn-u-robert-wego.svg",
+   "beschreibung_de": "schwarz, WM in Rot, weiße Kappe"
+  },
+  "37496439": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#F0C818",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#EE1C25",
+   "koerper_muster": "litzen",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, goldene Schnüre u. Ärmel, rote Aufschläge, goldene Kappe"
+  },
+  "35425919": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "karo",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-stall-maja.svg",
+   "beschreibung_de": "grün-weiß kariert, schwarze Ärmel, grün-schwarz gevierteilte Kappe"
+  },
+  "37636819": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A01040",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#A8DAF8",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, weinrote Ärmel, hellblaue Aufschläge, hbl. Kappe, weinrote Punkte"
+  },
+  "31184884": {
+   "koerper_grund": "#FFFFFF",
+   "text": "P",
+   "text_farbe": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, gelbes P u. Ärmel, weiße Armbinden, schwarze Kappe"
+  },
+  "19415722": {
+   "koerper_grund": "#F78CD8",
+   "aermel_grund": "#1A2FB8",
+   "aermel_zweit": "#F78CD8",
+   "aermel_muster": "laengsstreifen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa, dunkelblau-rosa gestreifte Ärmel, dunkelblaue Kappe, rosa Quaste"
+  },
+  "1594259": {
+   "koerper_grund": "#FF7A1E",
+   "aermel_grund": "#7A4214",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-ursula-rosendahl.svg",
+   "beschreibung_de": "orange, braune Ärmel und Kappe"
+  },
+  "2480027": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "kreuzbaender",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-stall-pink-panther-belgien.svg",
+   "beschreibung_de": "schwarz, rote Schärpen über Kreuz, gelbe Kappe"
+  },
+  "36238845": {
+   "koerper_grund": "#36B94A",
+   "aermel_grund": "#111111",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#36B94A",
+   "koerper_muster": "litzen",
+   "koerper_zweit": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, schwarze Schnüre u.  Ärmel, grüne Armbinden, schwarze Kappe"
+  },
+  "33424007": {
+   "koerper_grund": "#36B94A",
+   "aermel_grund": "#111111",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, zwei schwarze Streifen, schwarze Ärmel u. Kappe"
+  },
+  "25414275": {
+   "koerper_grund": "#F0C818",
+   "aermel_grund": "#111111",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gold, schwarzer Stern u. Ärmel, schwarze Kappe, goldener Stern"
+  },
+  "37684194": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "diagonal_quartiert_historisch",
+   "koerper_muster": "naht",
+   "koerper_zweit": "#A8DAF8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-georg-sch-fer.svg",
+   "beschreibung_de": "weiß, hellblaue Nähte, blau-weiß diag. gev. Ärmel, w. K., dbl. Streifen"
+  },
+  "1591807": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "drei_querstreifen",
+   "koerper_zweit": "#FAEC1A",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, drei gelbe Querstreifen, gelbe Kappe"
+  },
+  "24487730": {
+   "koerper_grund": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#EE1C25",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-roy-van-eck-niederlande.svg",
+   "beschreibung_de": "gelb, rotes V u. Armringe, gelbe Kappe"
+  },
+  "37605763": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#33D8B4",
+   "aermel_muster": "band_gesaeumt",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_dritt": "#33D8B4",
+   "koerper_muster": "hufeisen",
+   "koerper_zweit": "#888888",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-nadine-hoffmann-mehl.svg",
+   "beschreibung_de": "weiß, graues Hufeisen, türkis Ärmel, w.-türkis-w. Armbinden, türkis K., w. Streifen"
+  },
+  "13390664": {
+   "koerper_grund": "#36B94A",
+   "text": "M",
+   "text_farbe": "#7A4214",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#7A4214",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, braunes M u. Armringe, grüne Kappe"
+  },
+  "36980024": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_zweit": "#F0C818",
+   "aermel_muster": "karo",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, goldene Sterne, karierte Ärmel, schwarze K., goldene Sterne"
+  },
+  "17982053": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FAEC1A",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, gelbe Schultern, blau-gelb geringelte Ärmel, gelbe Kappe"
+  },
+  "34436769": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#1A2FB8",
+   "koerper_muster": "spitzen",
+   "koerper_zweit": "#E8C79A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern"
+  },
+  "25440329": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FF7A1E",
+   "aermel_muster": "spitzen",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FF7A1E",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, orange V, gewinkelt geringelte Ärmel, orange Kappe"
+  },
+  "1900988": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#1A2FB8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#1A2FB8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-natascha-grewe.svg",
+   "beschreibung_de": "hellblau, dbl. Sterne, dbl.-weiß geringelte Ärmel, weiße K., dbl. Stern"
+  },
+  "37088089": {
+   "koerper_grund": "#A87DF0",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#A87DF0",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "lila, gelbe Sterne, gelbe Ärmel, lila Sterne, gelbe Kappe"
+  },
+  "7357408": {
+   "koerper_grund": "#0E7A2C",
+   "aermel_grund": "#0E7A2C",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#B4B4B4",
+   "koerper_muster": "band",
+   "koerper_zweit": "#B4B4B4",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelgrün, silbergrauer Gürtel u. Armbinden, karierte Kappe"
+  },
+  "36913136": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "sanduhr",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#36B94A",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "harlekin",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot-weiß diagonal gevierteilt, grün-weiß gerautete Ärmel, rote K., weißer Stern"
+  },
+  "17756793": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grüner Streifen, weiße Ärmel u. Kappe"
+  },
+  "20057215": {
+   "koerper_grund": "#FFFFFF",
+   "text": "M",
+   "text_farbe": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, gelbes M u. Ärmel, weiße Kappe"
+  },
+  "38606521": {
+   "koerper_grund": "#33D8B4",
+   "text": "RTM",
+   "text_farbe": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "türkis, RTM in Weiß, weiße Ärmel u. Kappe"
+  },
+  "33937191": {
+   "koerper_grund": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#A87DF0",
+   "koerper_muster": "band",
+   "koerper_zweit": "#A87DF0",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb, lila Querstreifen, gelbe Ärmel, lila Armringe, lila Kappe, gelber Kleeblattring"
+  },
+  "2653401": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "querstreifen",
+   "koerper_zweit": "#A87DF0",
+   "aermel_grund": "#FAEC1A",
+   "aermel_zweit": "#A87DF0",
+   "aermel_muster": "querstreifen",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb-lila quer gestreift, gelb-lila geringelte Ärmel, lila Kappe"
+  },
+  "14917359": {
+   "koerper_grund": "#FF7A1E",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#F0C818",
+   "aermel_grund": "#FF7A1E",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "orange, goldene Sterne, orange Kappe, goldener Stern"
+  },
+  "36126867": {
+   "koerper_grund": "#F78CD8",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F78CD8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa-weiß gestreift, geringelte Ärmel, gevierteilte Kappe"
+  },
+  "35990473": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#2A86E8",
+   "koerper_muster": "spitzen",
+   "koerper_zweit": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, gelbe Winkel, blaue Ärmel, rote Kappe"
+  },
+  "38681317": {
+   "koerper_grund": "#2A86E8",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau-rot gestreift, rote Ärmel, blau-rot gevierteilte Kappe"
+  },
+  "37404444": {
+   "koerper_grund": "#111111",
+   "text": "TS",
+   "text_farbe": "#A01040",
+   "aermel_grund": "#A01040",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, TS in Weinrote, weinrote Ärmel u. Kappe"
+  },
+  "38681510": {
+   "koerper_grund": "#A87DF0",
+   "aermel_grund": "#A87DF0",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#36B94A",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#36B94A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-monika-just-u-a.svg",
+   "beschreibung_de": "lila, grüne Schärpe u. Armbinden, grün-lila gevierteilte Kappe"
+  },
+  "10637821": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb-rot gevierteilt, grüne Ärmel, gelb-grün gevierteilte Kappe"
+  },
+  "15148780": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "kreuzbaender",
+   "koerper_zweit": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-ursula-u-j-rgen-meyer.svg",
+   "beschreibung_de": "schwarz, rote Schärpen über Kreuz, gelbe Ärmel, schwarze Kappe"
+  },
+  "18877909": {
+   "koerper_grund": "#7A4214",
+   "aermel_grund": "#E8C79A",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#7A4214",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#E8C79A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "braun, beige Punkt u. Ärmel, braune Aufschläge u. Kappe"
+  },
+  "36253946": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "zwei_baender",
+   "koerper_zweit": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, zwei rote Querstreifen, weiße Ärmel u. Kappe"
+  },
+  "1802049": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-a-m-verschueren-belgien.svg",
+   "beschreibung_de": "grün-weiß gestreift, grüne Ärmel, weiße Aufschläge, grüne Kappe"
+  },
+  "24823438": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "kreuzband_r2",
+   "koerper_zweit": "#F0C818",
+   "koerper_dritt": "#111111",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, gold-schwarze Schärpe, weiße Ärmel, gold-schw. Streifen, goldene K."
+  },
+  "19595849": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, roter Stern, gelbe Ärmel, gelbe Kappe, roter Stern"
+  },
+  "32124043": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#888888",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#888888",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, graue Sterne u. Ärmel, graue Kappe, blaue Sterne"
+  },
+  "19344036": {
+   "koerper_grund": "#888888",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grau, orange Ärmel u. Kappe"
+  },
+  "1894167": {
+   "koerper_grund": "#1A2FB8",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#A8DAF8",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-stefan-sch-ndorf.svg",
+   "beschreibung_de": "dunkelblau-hellblau gestreift, rote Ärmel und Kappe"
+  },
+  "8483110": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "punkte",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb, schwarze Punkte, gelbe Kappe, schwarze Punkte"
+  },
+  "4350945": {
+   "koerper_grund": "#FAEC1A",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "rauten",
+   "aermel_zweit": "#2A86E8",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#2A86E8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb, blaue Raute, gelbe Ärmel, drei blaue Rauten, blaue Kappe"
+  },
+  "31374496": {
+   "koerper_grund": "#2A86E8",
+   "aermel_muster": "band_gesaeumt",
+   "aermel_zweit": "#F78CD8",
+   "aermel_dritt": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#F78CD8",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, rosa Schultern, rosa-blau-rosa Armbinden, geringelte Kappe"
+  },
+  "36504959": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#111111",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-philipp-k-hnken.svg",
+   "beschreibung_de": "schwarz, weiße Ärmel, schwarze Armbinden, gevierteilte Kappe"
+  },
+  "36209080": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FAEC1A",
+   "aermel_muster": "manschetten",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-k-k-jedinstvo-bihac.svg",
+   "beschreibung_de": "weiß, blau-gelb quer geteilte Ärmel, blau-gelb-weiß geteilte Kappe"
+  },
+  "7687470": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#FAEC1A",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-stalbek-jamangulov.svg",
+   "beschreibung_de": "rot, gelbe Armbinden u. Kappe"
+  },
+  "35664843": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#111111",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#A8DAF8",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-albert-reiss-u-a.svg",
+   "beschreibung_de": "hellblau, schwarze Ärmel, hbl. Armbinden, hbl. Kappe, schw. Streifen"
+  },
+  "36847970": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-annette-bolte-u-dr-hubertus-diers.svg",
+   "beschreibung_de": "blau, weiße Ärmel, blaue Kappe"
+  },
+  "29086430": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#FF7A1E",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-patrik-kohl.svg",
+   "beschreibung_de": "blau, drei orange Schrägstreifen, orange Ärmel, blaue Kappe"
+  },
+  "1592128": {
+   "koerper_grund": "#F78CD8",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F78CD8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa, weißer Streifen, weiße Kappe"
+  },
+  "37748309": {
+   "koerper_grund": "#36B94A",
+   "text": "MM",
+   "text_farbe": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grün, MM in Rot, rote Ärmel, grüne Kappe, roter Streifen"
+  },
+  "36831880": {
+   "koerper_grund": "#F0C818",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gold, weiße Ärmel, goldene Sterne u. Kappe"
+  },
+  "38780573": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "naht",
+   "koerper_zweit": "#A87DF0",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, lila Nähte, weiße Kappe"
+  },
+  "36975045": {
+   "koerper_grund": "#2A86E8",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "harlekin",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, weiße Raute, gerautete Ärmel, weiße Kappe"
+  },
+  "38802089": {
+   "koerper_grund": "#888888",
+   "koerper_muster": "harlekin",
+   "koerper_zweit": "#A01040",
+   "aermel_grund": "#A01040",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "grau-weinrot gerautet, weinrote Ärmel u. Kappe"
+  },
+  "1912913": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#FF7A1E",
+   "koerper_muster": "kleeblatt",
+   "koerper_zweit": "#36B94A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, grünes Kleeblatt, orange Ärmel, grüne Kappe"
+  },
+  "36183936": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#F78CD8",
+   "koerper_muster": "punkte",
+   "koerper_zweit": "#F78CD8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, rosa Punkte u. Ärmel, rosa Kappe"
+  },
+  "37419425": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#FAEC1A",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, gelbe Schärpe u. Ärmel, gelbe Kappe"
+  },
+  "38654294": {
+   "koerper_grund": "#EE1C25",
+   "koerper_muster": "querstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot-weiß quer gestreift, geringelte Ärmel, rote Kappe"
+  },
+  "33246721": {
+   "koerper_grund": "#A8DAF8",
+   "koerper_muster": "litzen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, weiße Schnüre, rote Kappe"
+  },
+  "37396074": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#7A4AE0",
+   "aermel_grund": "#FAEC1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb, violette Schultern, gelbe Kappe"
+  },
+  "38755698": {
+   "koerper_grund": "#A8DAF8",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#0E7A2C",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, dunkelgrüner Stern u. Kappe"
+  },
+  "28168173": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#111111",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, zwei schwarze Streifen u. Ärmel, rote Kappe"
+  },
+  "38954176": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#FFFFFF",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, weißes V, hellblaue Ärmel, weiße Sterne, hellblaue Kappe"
+  },
+  "1592660": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#111111",
+   "aermel_muster": "laengsstreifen",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, rote Raute, rot-schwarz gestreifte Ärmel, schwarze Kappe"
+  },
+  "2656726": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#2A86E8",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, blaue Raute, weiße Kappe"
+  },
+  "13023653": {
+   "koerper_grund": "#EE1C25",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot-schwarz gestreift, silbergraue Kappe, rote Quaste"
+  },
+  "13369199": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#F0C818",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#F0C818",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, goldene Schultern u. Ärmel, goldene Kappe u. Quaste"
+  },
+  "1591354": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "kreuzbaender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#111111",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, weiße Schärpen über Kreuz, rote Kappe"
+  },
+  "1592615": {
+   "koerper_grund": "#2A86E8",
+   "text": "HVG",
+   "text_farbe": "#FFFFFF",
+   "aermel_grund": "#2A86E8",
+   "aermel_zweit": "#EE1C25",
+   "aermel_muster": "querstreifen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, HVG in Weiß, blau-rot geringelte Ärmel und Kappe"
+  },
+  "17474187": {
+   "koerper_grund": "#2A86E8",
+   "aermel_muster": "band_gesaeumt",
+   "aermel_zweit": "#FAEC1A",
+   "aermel_dritt": "#EE1C25",
+   "aermel_grund": "#2A86E8",
+   "koerper_muster": "sterne",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "blau, gelbe Sterne, gelb-rot-gelbe Armbinden, blaue Kappe, gelber Streifen"
+  },
+  "1828816": {
+   "koerper_grund": "#A0103E",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#A8DAF8",
+   "aermel_grund": "#A0103E",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "bordeauxrot, hellblauer Stern, hbl. Kappe, bordeauxrote Sterne"
+  },
+  "21752452": {
+   "koerper_grund": "#0E7A2C",
+   "aermel_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-birgit-wagner.svg",
+   "beschreibung_de": "dunkelgrün, drei weiße Schrägstreifen u. Ärmel, schwarze Kappe"
+  },
+  "24997594": {
+   "koerper_grund": "#FFFFFF",
+   "aermel_grund": "#0E7A2C",
+   "koerper_muster": "einfarbig",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "weiß, dunkelgrüne Ärmel u. Kappe"
+  },
+  "30339717": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#1A2FB8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#F0C818",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#F0C818",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-catsracing-cologne.svg",
+   "beschreibung_de": "dunkelblau, goldene Schnüre u. Armbinden, goldene Kappe"
+  },
+  "32581879": {
+   "koerper_grund": "#1A2FB8",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1A2FB8",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#B4B4B4",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-victory-racing-velsen.svg",
+   "beschreibung_de": "dunkelblau, zwei silb.Streifen m.Querstr., silb.Rauten, dkbl. Ärmel, silbergr.Aufschläge, dkbl. Kappe, silbergr.Streifen"
+  },
+  "33969156": {
+   "koerper_grund": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_zweit": "#FFFFFF",
+   "aermel_muster": "spitzen",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rot, rot-weiß gewinkelt geringelte Ärmel"
+  },
+  "34469267": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "karo",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#FAEC1A",
+   "aermel_zweit": "#111111",
+   "aermel_muster": "manschetten",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/baden-20261016-stall-contina-p.svg",
+   "beschreibung_de": "gelb-schwarz kariert, gelb-schw. diagonal gevierteilte Ärmel, gelb-schw. karierte Kappe"
+  },
+  "35824264": {
+   "koerper_grund": "#F78CD8",
+   "aermel_grund": "#F78CD8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#B4F07A",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#B4F07A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "rosa, hellgrüner Streifen u. Armbinden, hellgrüne Kappe"
+  },
+  "38495046": {
+   "koerper_grund": "#111111",
+   "aermel_grund": "#FAEC1A",
+   "aermel_zweit": "#111111",
+   "aermel_muster": "harlekin",
+   "koerper_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "schwarz, gelb-schwarz gerautete Ärmel, gelbe Kappe"
+  },
+  "38541244": {
+   "koerper_grund": "#1A2FB8",
+   "aermel_grund": "#A01040",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#1A2FB8",
+   "koerper_muster": "winkel_oben",
+   "koerper_zweit": "#A01040",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "dunkelblau, weinroter Winkel u. Ärmel, dbl. Aufschläge u. K., weinroter Stern"
+  },
+  "39011295": {
+   "koerper_grund": "#A8DAF8",
+   "aermel_grund": "#A8DAF8",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#FAEC1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "hellblau, gelber Stern, hellblaue Ärmel, gelber Streifen, geringelte Kappe"
+  },
+  "4145505": {
+   "koerper_grund": "#FAEC1A",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#36B94A",
+   "aermel_grund": "#2A86E8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "beschreibung_de": "gelb-grün gevierteilt, blaue Ärmel, blau-gelb karierte Kappe"
+  },
+  "8483105": {
+   "koerper_grund": "#41E432",
+   "aermel_grund": "#111111",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/koeln-20261011-stall-brabant-niederlande.svg",
+   "beschreibung_de": "grün, rote Schultern, schwarze Ärmel, rote Kappe"
   }
  }
 }
