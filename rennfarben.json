@@ -21490,7 +21490,10 @@
    "aermel_muster": "armbinde",
    "aermel_zweit": "#BD1118",
    "beschreibung": "White, red stripe, white sleeves, red armband",
-   "status": "DRAWN_FROM_IMAGE"
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "Gestüt Hof Ittlingen"
+   ]
   },
   "Gestüt Ittlingen u.S.J.Weiss": {
    "koerper_grund": "#BFBFBF",
