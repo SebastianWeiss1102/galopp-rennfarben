@@ -1,5 +1,5 @@
 {
- "_stand": "2026-11-08",
+ "_stand": "2026-12-14",
  "_hinweis": "Die eine Trikot-Datenbank aller Galopp-Projekte. Je Besitzer die Zeichenangaben fuer trikot.py. Nichts von Hand ausserhalb dieses Repos pflegen.",
  "besitzer": {
   "22/23 David Hall Trainer Syndicate": {
@@ -132794,6 +132794,902 @@
     "4145505"
    ],
    "farben_offiziell": "gelb-grün gevierteilt, blaue Ärmel, blau-gelb karierte Kappe"
+  },
+  "A & Mrs F J van Vuuren": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za-a-mrs-f-j-van-vuuren.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "A Greyvensteyn & J Sarkis": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-a-greyvensteyn-j-sarkis.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "A L A Crabbia": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za-a-l-a-crabbia.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Alistair Cunningham & Bruce Marsh": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nz0-hail-cunningham-marsh.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "André de Ganay / Baillet": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu2-style-vendome-de-ganay.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Andy Chiu Koon Ming": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-hk3-thunder-fantasy-andy-chiu.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Anthony Cummings T'breds P/L Synd., Bangaloe Stud Synd., J Cuvelier, Ms S Wong & H Dyball": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au3-fiveandahalfstar-cummings-bangaloe.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Arrowfield Group Pty Ltd": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-miss-finland-arrowfield.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B H Perks, T J Robertson et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-rebel-raider-perks.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B L Cummings, Hobartville Stud, S Springett, R Portaro, C Battese, B Battese, T Battese, S Bennett, J Jakobsson & Mansion Rd Synd": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-shadows-in-the-sun-cummings.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B Perks et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-rebel-raider-perks.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Bell View Park Stud Syndicate, Dato Tan Chin Nam &": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-dariana-bell-view.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Calder Bloodstock Ltd, G L Currie, Bruce Honeybone & Deborah Martin, M L Gibson, P B C Sipos & T W Archer Trust": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-q4-la-diosa-calder-currie-archer.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "D Humphries et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-arapaho-miss-humphries.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "D P & Mrs K C Fleming": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-q4-savaria-d-p-k-c-fleming.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "D R Fleming": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-republic-lass-fleming.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Dato Tan Chin Nam, Dr A T Jackson & Mrs C M Jackson": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-faint-perfume-tan-jackson.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "E. P. Taylor": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-e-p-taylor.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Fabio Antonini": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-fabio-antonini.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "G Kolivos & Mrs D Kolivos": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au3-pierro-kolivos.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "G R J Coghlan, Mrs P R Coghlan & Ms S L Coghlan": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au3-streama-coghlan.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "G Rogerson et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-polar-success-rogerson.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Heffer / Roy / Instance": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu2-canford-cliffs-heffer.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Hood / Geffen": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu2-arctic-cosmos-hood-geffen.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "I F M van Schalkwyk, G L Blank & I V Shore": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-van-schalkwyk-blank-shore.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "J Alexander et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-pantani-alexander.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "J D Botha": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-j-d-botha.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "J G Sargent, Mrs G L Reily Et Al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au3-kirramosa-sargent-reily.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "K A Haug": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-k-a-haug.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "K King, T Lyndon Et Al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-set-square-king.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Kalarikkal & Vilasini Jayaraman": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nahk0-summer-bird-jayaraman.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "L D P Iafrate & G J Perry & Mrs J Brown": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-blue-murder-iafrate.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "M G Price, C G Lawler, M Jurie, J G Bebedellis, C Price, G Bebedellis, J J McNicholas, G Alas, J P Bergin, R A & J E Ferguson Partnership Syndicate": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-tarzino-price.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "M J Bradley, M C Fenwick et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-sangster-bradley-fenwick.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "M J McDonald et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-clangalang-mcdonald.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "M Podgornik et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-bulla-borghese-podgornik.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "M Stitt, Mrs D Hughes, D Barber et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-heavenly-glow-stitt.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Maine Chance Farms (Pty) Ltd (Nom: Dr W A & Mrs N Jacobs)": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za-maine-chance-farms-jacobs.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Maine Chance Farms (Pty) Ltd (Nom: Dr W A & Mrs N Jacobs), Mrs John Magnier & Mrs Paul Shanahan": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za-maine-chance-farms-jacobs.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Malone Thoroughbred Ltd & S F Ritchie": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-malone-thoroughbred-ltd-s-f-ritchie.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Marcel Boussac": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-marcel-boussac.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Marguerite Weld": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu0-nightime-marguerite-weld.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Markdel Racing Syndicate et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-benicio-markdel.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Martin and Lee Taylor": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu2-dancing-rain-taylor.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Matteo Belluscio": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-matteo-belluscio.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Meadow Stable": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-meadow-stable.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Messrs R Bisnath & Asogan Pillay": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-r-bisnath-asogan-pillay.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Miss R A Allen, Mrs J C Monk et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au3-escado-allen-monk.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Monovale Holdings Ltd": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-q4-puccini-monovale.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mr J Hazzisevastos, Mr S Mekertichian, Ms M A Butler, Mr J S Mcdonnell, Mrs M A Mcdonnell, Mrs D A Dunphy, Mr B Leonard, Mr J Screnci, Mrs W J Mullens": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-sebring-hazzisevastos.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mr L J van der Vyver": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-l-j-van-der-vyver.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mr M E Leaf": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-m-e-leaf.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mr N D Moloi": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-n-d-moloi.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mr P A Willetts, Mr G J Johnson": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-willetts-johnson.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mr W J C Mitchell, Drakenstein Stud (Nom: Mrs G A Rupert) & Newbury Racing (Pty) Ltd (Nom: Mr D E Evans)": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-newbury-racing.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mrs J Harvey, E Galante, Mrs J Galante": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-plastered-harvey-galante.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mrs J I Harvey, E A Galante & Mrs J A Galante": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-plastered-harvey-galante.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mrs L C A Bouwer": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-l-c-a-bouwer.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Murray Livestock, J O'Brien, J & R Standford & J Wilson": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nz0-coniston-bluebird-murray-livestock.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "N Moraitis": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-fiumicino-moraitis.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "N Morgan, Mrs K F Ackland, Et Al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-kushadasi-morgan-ackland.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "O P & Mrs K H Tait": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-wild-iris-tait.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P G de Beyer": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-p-g-de-beyer.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P G de Beyer, Ms G A Jaffee, M H Jaffee, R C Jaffee, L H Jaffee & Maine Chance Farms (Pty) Ltd (Nom: Dr W A & Mrs N Jacobs)": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-de-beyer-jaffee-maine-chance.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P S & Miss S E Sly et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-aus-mosheen-sly.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P. Silvestro": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nz0-redoutes-dancer-silvestro.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "PC Alexandre Mrs C A & M H Arnott, G I Barnett, D F Emerson, W A Pellett, G G Peterson, Mrs A P Ritchie, Miss C M Webster & M G Wills": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nz0-magic-cape-alexandre-arnott.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Prince Aly Khan": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-prince-aly-khan.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "R Brennan et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-calaway-gal-brennan.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "R W J Croghan": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-samantha-miss-croghan.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "RBC Racing": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-q4-miss-mossman-rbc-racing.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Redgum Racing Syndicate, Dogs Breakfast Syndicate": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-hollow-bullet-redgum.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Rembrandts Racing Syndicate Et Al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-phelan-ready-rembrandts.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Roy Moodley, P. Georgiou, Mr & Mrs D. J. Steyn, M. M. Bilro & A. Bilro": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-roy-moodley-georgiou-steyn-bilro.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "S Brown, L de Souza, T Hartley, J Lark, D Painter, J Robertson & P Vawdrey": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nz3-turn-me-loose-brown-de-souza.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "S T Dick, S C Withington et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-riva-san-dick-withington.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "SL Bell & Mrs PT Bell, RD Pitcher, PJ Gibbons, Ms DA Mutton, JE O'Brien, MC Jobling, CB McKenna & A Makiv": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au3-chartreux-bell-pitcher.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Sly / Davies / Sly": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu0-speciosa-sly-davies.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Steven Lo": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-q4-military-move-steven-lo.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Stuart Stuckey": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-eu2-contredanse-stuckey.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "T Young & G V Woodruff": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-t-young-g-v-woodruff.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Te Akau Stud": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-nz0-darci-brahma-te-akau.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Terry Fok Kwong Hang": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-hk3-luger-terry-fok.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "The Fire Racing Trust (Nom : Alesh Naidoo), Jason Moodley & Ms L Salsone": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-fire-racing-trust-moodley-salsone.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Tony Phillips & Wood Hall Stud Limited": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-za2-tony-phillips-wood-hall-stud.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "W R A & Mrs R N Wyllie": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-magical-miss-wyllie.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "William St Syndicate": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-au0-de-gaulle-lane-william-st.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Windfields Farm": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-neu-windfields-farm.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "A J A Bosma, Sir P J Vela et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-maisonlouis-2025.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Aquis Farm, Phoenix Thoroughbred": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-farnan-2020.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B Danaher, T Danaher et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-dunkel-2023.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B J Lindsay MNZM, Mrs J E A Lindsay et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-pinarello-2022.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Balmerino Racing Partnership, C Mathieson et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-elpatroness-2022.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Brookdale Racing, Mark Edwards, Judy B. Hicks and Magdalena Racing (Sherri McPeek)": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-thorpedoanna-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Colin & Helen Litt": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-orchestral-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Coolmore, Wynaus, Westerberg, Mr J Poulin, Sir P J Vela, Chris Waller Racing, Lynque, Woppitt Bloodstock, Peachester Lodge Pty Ltd, Mr K J Pooley, Mrs J L Pooley, Rockingham Thoroughbreds, Mr R McClure": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-shinzo-2023.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Emirates Park Syndicate": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-marhoona-2025.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Lance Gasaway, 4 G Racing (Brent Gasaway), Daniel Hamby III, Valley View Farm": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-mystikdan-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Laurel Oak Bloodstock Syndicate, R M Gunston et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-fireburn-2022.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mrs M N Annetts, M J Chittick et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-majorbeel-2023.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Nader Alaali, Mark Edwards, Judy B. Hicks & Magdalena Racing": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-thorpedoanna-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Newgate Farm et al.": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-stayinside-2021.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "O T I Racing, Aralet Syndicate et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-femminile-2025.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "OTI Racing, D Honiss, JA & A Boyd, Cross Tasman, L & M Webb, D McKeown, Mr J JF & MG Gleeson, PK Goodwin, Centsless, Mrs DC & JM Gurrieri, CL Hall, R Koch, J Williams, Maverick Racing, Sibling Rivalry, JP Spence": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-quickthinker-2020.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Oti Racing, Balmerino Racing Partnership et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-warmonger-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Sportsmen Stable, Parkland Thoroughbreds, Photo Finishes LLC, Corms Racing Stable & Jorge R. Abreu": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-scottishlassie-2025.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "T W Jarvis": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-cocosun-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "The Galloping Wekas Jazweka Syndicate": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-pennyweka-2023.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "West Paces Racing, et al.": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-dornoch-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Wylie Dalziel Roy Higgins Racing, J Robinson et al": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-autumnangel-2024.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B & C B Turner": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-b-c-b-turner.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "B. K. Y. Stable": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-b-k-y-stable.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "C. J. Jackson": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-c-j-jackson.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "D & H Stable": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-d-h-stable.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "F. Allen": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-f-allen.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "G & B White": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g-b-white.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "G L Robertson": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-g-l-robertson.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "H. Joseph Allen": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-h-joseph-allen.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "I W Allen": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-i-w-allen.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Lady M Stable": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-lady-m-stable.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Mrs B P & J B Harvey": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-mrs-b-p-j-b-harvey.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P A & Mrs P A Payne": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-p-a-mrs-p-a-payne.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P J & P M Vela Ltd": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-p-j-p-m-vela-ltd.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "P J Walker": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-p-j-walker.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "R. M. C. Stable": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-r-m-c-stable.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Robert B. Lewis & Beverly Lewis": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-robert-b-lewis-beverly-lewis.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Gestüt Mydlinghoven": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-gf-09085d0d5e.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
+  },
+  "Stall Ittlingen": {
+   "beschreibung": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/trikots-gf-a925f81da2.svg",
+   "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
   }
  },
  "pferde": {
