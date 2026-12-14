@@ -1,5 +1,5 @@
 {
- "_stand": "2026-12-14",
+ "_stand": "2026-12-15",
  "_hinweis": "Die eine Trikot-Datenbank aller Galopp-Projekte. Je Besitzer die Zeichenangaben fuer trikot.py. Nichts von Hand ausserhalb dieses Repos pflegen.",
  "besitzer": {
   "22/23 David Hall Trainer Syndicate": {
@@ -134197,6 +134197,30 @@
    "aliase": [],
    "svg_override": "zeichnungen/classicwinners/trikots-g1s-g1s-rombauer-2021.svg",
    "herkunft": "ClassicWinners 14.12.2026: Farben am Renntag (Preakness Stakes 2021), Zeichnung nach Rennbild"
+  },
+  "R S Eckstein": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#A80350",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#FEFE00",
+   "beschreibung": "yellow, cerise diamond, yellow sleeves and cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "ClassicWinners 15.12.2026: Cape Derby 2011 (Top Seller), Trikotbild der Rennkarte vom Renntag (eine offizielle Renntagsquelle reicht, Regel 15.12.2026)"
+  },
+  "Lady Lilford": {
+   "koerper_grund": "#F9A6AF",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#F9A6AF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#084E86",
+   "beschreibung": "pink, royal blue sleeves, pink cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "ClassicWinners 15.12.2026: South African Classic 2011 (English Garden), Trikotbild des Ergebnisses vom Renntag (eine offizielle Renntagsquelle reicht, Regel 15.12.2026)"
   }
  },
  "pferde": {
