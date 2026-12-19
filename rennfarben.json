@@ -134223,6 +134223,21 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "ClassicWinners 15.12.2026: South African Classic 2011 (English Garden), Trikotbild des Ergebnisses vom Renntag (eine offizielle Renntagsquelle reicht, Regel 15.12.2026)"
+  },
+  "My Stallion": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "zackenjoch",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#111111",
+   "aermel_muster": "band",
+   "aermel_zweit": "#E60012",
+   "beschreibung": "black, white zigzag yoke, black sleeves, red hoop (JRA-Besitzer (株)マイスタリオン)",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "My Stallion Co. Ltd.",
+    "My Stallion Co Ltd"
+   ],
+   "herkunft": "G1Stars Ergebnis-Waechter 19.12.2026: Asahi Hai Futurity Stakes 2026 (Tifosi), Trikotbild der offiziellen JRA-Starterliste (netkeiba 403)"
   }
  },
  "pferde": {
