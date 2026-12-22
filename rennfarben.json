@@ -21732,8 +21732,10 @@
    "aermel_muster": "einfarbig",
    "koerper_zweit": "#96CFF3",
    "aermel_zweit": "#96CFF3",
-   "beschreibung": "lightblue, lightblue sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "beschreibung": "lightblue, white W, lightblue sleeves",
+   "status": "DRAWN_FROM_IMAGE",
+   "text": "W",
+   "text_farbe": "#FFFFFF"
   },
   "Gestüt Zoppenbroich": {
    "beschreibung": "Turquoise",
