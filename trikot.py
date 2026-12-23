@@ -104,7 +104,28 @@ def muster(art, teil, grund, zweit, dritt=None):
     aus = [_rect(x, y, b, h, grund)]
     if art in ("einfarbig", "", None):
         return "".join(aus)
-    if art == "querstreifen":                      # hoops
+    if art == "sternbesatz_gross":
+        if arm:
+            for yy in (39,66,90):
+                xx=21-(yy-18)*.14
+                aus.append(_stern(xx if teil=="arm_l" else 101-xx,yy,6.6,z))
+        else:
+            for i,yy in enumerate([20,38,56,74,92]):
+                for xx in ([34,67] if i%2==0 else [50.5]):
+                    aus.append(_stern(xx,yy,10.6,z))
+    elif art == "aermelstreifen_paar":
+        for xx in [17.6,24.3]:
+            coords=[(xx-1.6,16),(xx+1.6,16),(xx-10,104),(xx-13.2,104)]
+            aus.append(_poly([(101-x0 if teil=="arm_r" else x0,y0) for x0,y0 in coords],z))
+    elif art == "keile_sechs":
+        for mirror in (False, True):
+            for start, end in [(23,35),(29,41),(36,48)]:
+                points=[(start,10),(start+6,10),(end,104)]
+                aus.append(_poly([(101-xx if mirror else xx,yy) for xx,yy in points],z))
+    elif art == "traeger_schmal_zulaufend":
+        for points in [[(29,10),(39,10),(45,103),(36,103)],[(62,10),(72,10),(65,103),(56,103)]]:
+            aus.append(_poly(points,z))
+    elif art == "querstreifen":                      # hoops
         n = 6 if teil == "koerper" else 7
         s = h / (n * 2.0)
         for i in range(n):

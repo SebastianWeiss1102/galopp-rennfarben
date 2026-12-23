@@ -4026,6 +4026,90 @@
    ],
    "svg_override": "zeichnungen/vorlagen/efd4beec51.svg",
    "datei_galoppfacts": "/assets/trikots/efd4beec51.svg"
+  },
+  "18c8903e9f99977e4580c8643e8d2ec8": {
+   "besitzer": [
+    "Galoppklub Leipzig"
+   ],
+   "svg_override": "zeichnungen/vorlagen/18c8903e9f99.svg",
+   "zeichnung": {
+    "koerper_grund": "#002CED",
+    "koerper_muster": "keile_sechs",
+    "koerper_zweit": "#FFFFFF",
+    "aermel_grund": "#002CED",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#002CED"
+   }
+  },
+  "d0d8f4c7f8b5dc7c4643603edc74f61a": {
+   "besitzer": [
+    "N. Steinmann"
+   ],
+   "svg_override": "zeichnungen/vorlagen/d0d8f4c7f8b5.svg",
+   "zeichnung": {
+    "koerper_grund": "#000083",
+    "koerper_muster": "sternbesatz_gross",
+    "koerper_zweit": "#FFFF00",
+    "aermel_grund": "#FFFF00",
+    "aermel_muster": "armbinde",
+    "aermel_zweit": "#000083"
+   }
+  },
+  "8ac18e6d986b3094d6487594dcf5cf8f": {
+   "besitzer": [
+    "Walter Philippe Sas"
+   ],
+   "svg_override": "zeichnungen/vorlagen/8ac18e6d986b.svg",
+   "zeichnung": {
+    "koerper_grund": "#9BD92D",
+    "koerper_muster": "epauletten",
+    "koerper_zweit": "#FF0000",
+    "aermel_grund": "#9BD92D",
+    "aermel_muster": "armbinde",
+    "aermel_zweit": "#FF0000"
+   }
+  },
+  "049a5cc539a45422eb5853a35704cb35": {
+   "besitzer": [
+    "T. Kreutzberger"
+   ],
+   "svg_override": "zeichnungen/vorlagen/049a5cc539a4.svg",
+   "zeichnung": {
+    "koerper_grund": "#FFFF00",
+    "koerper_muster": "einfarbig",
+    "koerper_zweit": "#FFFF00",
+    "aermel_grund": "#9BD92D",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#9BD92D"
+   }
+  },
+  "48ccb967a2296af2b5f1ffd23b065960": {
+   "besitzer": [
+    "Stall Allegra Racing Club"
+   ],
+   "svg_override": "zeichnungen/vorlagen/48ccb967a229.svg",
+   "zeichnung": {
+    "koerper_grund": "#8B3030",
+    "koerper_muster": "traeger_schmal_zulaufend",
+    "koerper_zweit": "#9ACEFF",
+    "aermel_grund": "#8B3030",
+    "aermel_muster": "aermelstreifen_paar",
+    "aermel_zweit": "#9ACEFF"
+   }
+  },
+  "e2af3022442b3945f266c80c67399b68": {
+   "besitzer": [
+    "M. Lehmann"
+   ],
+   "svg_override": "zeichnungen/vorlagen/e2af3022442b.svg",
+   "zeichnung": {
+    "koerper_grund": "#FFA4FF",
+    "koerper_muster": "sternbesatz_gross",
+    "koerper_zweit": "#710088",
+    "aermel_grund": "#FFA4FF",
+    "aermel_muster": "sternbesatz_gross",
+    "aermel_zweit": "#710088"
+   }
   }
  }
 }
