@@ -4380,13 +4380,13 @@
    "aliase": []
   },
   "Australian Bloodstock": {
-   "koerper_grund": "#A7CDEB",
-   "koerper_muster": "oval",
+   "koerper_grund": "#2D62E9",
+   "koerper_muster": "buchstabe_U",
    "koerper_zweit": "#FFFFFF",
    "aermel_grund": "#111111",
    "aermel_muster": "karo",
    "aermel_zweit": "#FFFFFF",
-   "beschreibung": "lightblue, white oval, black and white karo sleeves",
+   "beschreibung": "Royal blue, white 'U', black sleeves, white check",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": []
   },
@@ -21094,11 +21094,13 @@
    "koerper_grund": "#FFFFFF",
    "koerper_muster": "einfarbig",
    "aermel_grund": "#FFFFFF",
-   "aermel_muster": "einfarbig",
+   "aermel_muster": "armringe",
    "koerper_zweit": "#FFFFFF",
-   "aermel_zweit": "#FFFFFF",
-   "beschreibung": "white, white sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "aermel_zweit": "#8AC8F0",
+   "beschreibung": "white, light blue VTS, white sleeves, light blue armlets",
+   "status": "DRAWN_FROM_IMAGE",
+   "text": "VTS",
+   "text_farbe": "#8AC8F0"
   },
   "Gerard Augustin-Normand & Ecurie Antonio Caro": {
    "koerper_grund": "#FFFFFF",
@@ -50502,9 +50504,11 @@
    "aermel_muster": "einfarbig",
    "koerper_zweit": "#6F3D00",
    "aermel_zweit": "#E58505",
-   "beschreibung": "brown, orange sleeves",
+   "beschreibung": "brown, orange D, orange sleeves",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [],
+   "text": "D",
+   "text_farbe": "#F47B20"
   },
   "Rennstall Gebr.Barth": {
    "koerper_grund": "#2C55C2",
