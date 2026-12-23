@@ -134394,6 +134394,15 @@
    "quelle_bild": "https://racing.hkjc.com/racing/content/Images/RaceColor/L284.gif",
    "quelle_rennen": "https://racing.hkjc.com/en-us/local/information/localresults?racedate=2012/03/18&Racecourse=ST&RaceNo=8",
    "herkunft": "ClassicWinners 23.12.2026: amtliches HKJC-Trikotbild (Brand L284) des Siegers Fay Fay, nach dem Bild gezeichnet"
+  },
+  "Stall tmb (Mythico 2021)": {
+   "beschreibung": "light green, red 'tmb', light green and red check sleeves (red cap)",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "svg_override": "zeichnungen/classicwinners/dg-stall-tmb-mythico-2021.svg",
+   "quelle_bild": "https://www.deutscher-galopp.de/gr-wAssets/img/rennfarben/weblication/wThumbnails/2749518-c50ea1c43419bfbg9b15b42db4bb5cc7.png",
+   "quelle_rennen": "https://www.deutscher-galopp.de/gr/renntage/rennen.php?id=1326038&d=20210524&s=R",
+   "herkunft": "ClassicWinners 23.12.2026: amtliches DG-Rennfarbenbild aus dem Ergebnis Mehl-Mülhens-Rennen 24.05.2021 (Sieger Mythico), nach dem Bild gezeichnet"
   }
  },
  "pferde": {
