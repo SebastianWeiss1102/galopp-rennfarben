@@ -122731,7 +122731,10 @@
    "aermel_muster": "armbinde",
    "aermel_zweit": "#176FC1",
    "beschreibung": "pink, blue zickzackband, pink and blue armbinde sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "Hidenori Yamaji"
+   ]
   },
   "Eugene & Laura Melnyk": {
    "koerper_grund": "#083C67",
@@ -128311,7 +128314,10 @@
    "aermel_muster": "armbinde",
    "aermel_zweit": "#ED1639",
    "beschreibung": "emerald, white kreuzband r, emerald and red armbinde sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "Symboli Bokujo"
+   ]
   },
   "L & T Leatherman": {
    "koerper_grund": "#59C251",
@@ -134403,6 +134409,100 @@
    "quelle_bild": "https://www.deutscher-galopp.de/gr-wAssets/img/rennfarben/weblication/wThumbnails/2749518-c50ea1c43419bfbg9b15b42db4bb5cc7.png",
    "quelle_rennen": "https://www.deutscher-galopp.de/gr/renntage/rennen.php?id=1326038&d=20210524&s=R",
    "herkunft": "ClassicWinners 23.12.2026: amtliches DG-Rennfarbenbild aus dem Ergebnis Mehl-Mülhens-Rennen 24.05.2021 (Sieger Mythico), nach dem Bild gezeichnet"
+  },
+  "King George VI": {
+   "beschreibung": "Purple, gold braid, scarlet sleeves, black velvet cap with gold fringe (royal colours)",
+   "koerper_grund": "#4B1F6F",
+   "koerper_muster": "naht",
+   "koerper_zweit": "#D4AF37",
+   "aermel_grund": "#D0102B",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "",
+   "kappe_grund": "#111111",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "",
+   "status": "DRAWN_FROM_WORDING",
+   "sicher": true,
+   "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger, Belegregel Sebastian 24.12. (eingetragene Besitzerfarben aus zeitgenoessischen/institutionellen Quellen)"
+  },
+  "Charles Engelhard": {
+   "beschreibung": "Green, scarlet sash, yellow sleeves, green cap",
+   "koerper_grund": "#007A3D",
+   "koerper_muster": "kreuzband",
+   "koerper_zweit": "#D0102B",
+   "aermel_grund": "#FFD200",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "",
+   "kappe_grund": "#007A3D",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "",
+   "status": "DRAWN_FROM_WORDING",
+   "sicher": true,
+   "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger, Belegregel Sebastian 24.12. (eingetragene Besitzerfarben aus zeitgenoessischen/institutionellen Quellen)"
+  },
+  "Fannie Hertz": {
+   "beschreibung": "Yellow, black circle on sleeves, yellow cap",
+   "koerper_grund": "#FFD200",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "",
+   "aermel_grund": "#FFD200",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#111111",
+   "kappe_grund": "#FFD200",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "",
+   "status": "DRAWN_FROM_WORDING",
+   "sicher": true,
+   "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger, Belegregel Sebastian 24.12. (eingetragene Besitzerfarben aus zeitgenoessischen/institutionellen Quellen)"
+  },
+  "Glen Riddle Farms": {
+   "beschreibung": "Black, yellow sash, yellow bars on sleeves, black cap",
+   "koerper_grund": "#111111",
+   "koerper_muster": "kreuzband",
+   "koerper_zweit": "#FFD200",
+   "aermel_grund": "#111111",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#FFD200",
+   "kappe_grund": "#111111",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "",
+   "status": "DRAWN_FROM_WORDING",
+   "sicher": true,
+   "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger, Belegregel Sebastian 24.12. (eingetragene Besitzerfarben aus zeitgenoessischen/institutionellen Quellen)"
+  },
+  "Karen Taylor": {
+   "beschreibung": "Black, yellow yoke, yellow hoops on sleeves, yellow cap, black pompom",
+   "koerper_grund": "#111111",
+   "koerper_muster": "joch",
+   "koerper_zweit": "#FFD200",
+   "aermel_grund": "#111111",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#FFD200",
+   "kappe_grund": "#FFD200",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "",
+   "status": "DRAWN_FROM_WORDING",
+   "sicher": true,
+   "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger, Belegregel Sebastian 24.12. (eingetragene Besitzerfarben aus zeitgenoessischen/institutionellen Quellen)"
+  },
+  "Chigira Bokujo": {
+   "beschreibung": "Green, yellow zigzag hoop, white sleeves",
+   "koerper_grund": "#2E9E4F",
+   "koerper_muster": "zickzackband",
+   "koerper_zweit": "#FFD200",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "",
+   "kappe_grund": "#FFD200",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "",
+   "status": "DRAWN_FROM_IMAGE",
+   "sicher": true,
+   "aliase": [
+    "Chigira Farm",
+    "千明牧場"
+   ],
+   "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger"
   }
  },
  "pferde": {
