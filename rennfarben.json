@@ -120,10 +120,13 @@
    "aermel_grund": "#1C40B4",
    "aermel_muster": "karo",
    "aermel_zweit": "#FFFFFF",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
-   "emblem_pruefen": true,
+   "status": "PHOTO_CHECKED",
+   "emblem_pruefen": false,
    "svg_override": "zeichnungen/gn163-15.svg",
-   "bildabgleich": "Woodbine, TEC Racing – handschriftliches L nach Familienvorlage. US-Farben und Ärmelblöcke laut Rennkarte, US-Foto offen."
+   "bildabgleich": "Blau mit weißem Schreibschrift-L bei Crosstown Shootout. Weiße Variante mit rotem L bei Takemetothebeach und El Magnifico.",
+   "weitere_zeichnungen": {
+    "weiss": "zeichnungen/gn166-tec-weiss.svg"
+   }
   },
   "Rivera Racing Stables LLC": {
    "koerper_grund": "#EA1C21",
@@ -188,10 +191,10 @@
    "aermel_grund": "#FFFFFF",
    "aermel_muster": "drei_aermelrauten",
    "aermel_zweit": "#143FB4",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
-   "emblem_pruefen": true,
+   "status": "PHOTO_CHECKED",
+   "emblem_pruefen": false,
    "svg_override": "zeichnungen/gn163-35.svg",
-   "bildabgleich": "Caroline St. Beat, Kentucky Downs 05.09.2026 – durchgehende Rauten auf weißen Ärmeln. SB laut Rennkarte, im Foto verdeckt."
+   "bildabgleich": "Caroline St. Beat, Kentucky Downs 05.09.2026 – S links oben, B rechts unten im Hufeisen, große Ärmelrauten."
   },
   "Runnymoore Racing LLC": {
    "koerper_grund": "#F5C22A",
@@ -244,21 +247,22 @@
    "aermel_grund": "#1E4FBD",
    "aermel_muster": "drei_querstreifen",
    "aermel_zweit": "#FFFFFF",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
+   "status": "PHOTO_PARTIAL",
    "emblem_pruefen": true,
    "svg_override": "zeichnungen/gn163-14.svg",
-   "bildabgleich": "Bold Endeavor, Parx 20.05.2026 – horizontales Brustschild. Grün laut Rennkarte, Schrift im Foto nicht lesbar."
+   "bildabgleich": "Jungle Glow, Colonial Downs 16.07.2026 – hellgrünes Schild und breite weiße Ringe. Schrift noch unsicher."
   },
   "Amaty Racing Stables": {
    "koerper_grund": "#FFFFFF",
-   "koerper_muster": "einfarbig",
-   "koerper_zweit": "#FFFFFF",
+   "koerper_muster": "chevron",
+   "koerper_zweit": "#121212",
    "aermel_grund": "#FFFFFF",
    "aermel_muster": "chevrons",
    "aermel_zweit": "#121212",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
-   "emblem_pruefen": true,
-   "svg_override": "zeichnungen/gn163-16.svg"
+   "status": "PHOTO_CHECKED",
+   "emblem_pruefen": false,
+   "svg_override": "zeichnungen/gn163-16.svg",
+   "bildabgleich": "Schwarzer Winkel mit weißem A und drei Ärmelwinkeln. Jokes Up, Self Taught und Battle Call."
   },
   "Ritter, Charles W. and Becker, Scott": {
    "koerper_grund": "#EC1927",
@@ -267,9 +271,10 @@
    "aermel_grund": "#111111",
    "aermel_muster": "drei_aermelrauten",
    "aermel_zweit": "#EC1927",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
-   "emblem_pruefen": true,
-   "svg_override": "zeichnungen/gn163-19.svg"
+   "status": "PHOTO_CHECKED",
+   "emblem_pruefen": false,
+   "svg_override": "zeichnungen/gn163-19.svg",
+   "bildabgleich": "Seitliche B/R-Raute, mittiges Rautenband, Ärmelrauten über zwei Ringen. Ship It, Valiantly Discreet und Eternally Grateful."
   },
   "Les Blake": {
    "koerper_grund": "#00868D",
