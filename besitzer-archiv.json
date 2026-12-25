@@ -64,7 +64,22 @@
  },
  "1914375": {
   "name": "Darley Stud Management SNC/England",
-  "status": "Farbbeleg offen"
+  "status": "1997 offen",
+  "saisons": {
+   "2001": {
+    "zeichnung": "Sh Ahmed bin Rashid Al Maktoum",
+    "rennen": [
+     "1184038"
+    ],
+    "pferd": "Morshdi",
+    "belege": [
+     "https://www.deutscher-galopp.de/gr/renntage/rennen.php?id=1184038",
+     "https://galopponline.de/international/saddadds-besitzer-sheikh-ahmed-bin-rashid-al-maktoum-stirbt-mit-76/",
+     "https://www.sportinglife.com/racing/news/a-big-year-for-sheikh-ahmed/234203",
+     "https://support.racingadmin.co.uk/opencms/export/sites/weatherbys/racing-admin-support/.galleries/racing-admin-downloads/Colours-Registered-as-of-1st-July-2019.pdf#page=61"
+    ]
+   }
+  }
  },
  "1203804": {
   "name": "Dieter Joswich",
