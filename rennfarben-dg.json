@@ -8265,11 +8265,12 @@
   },
   "1592823": {
    "koerper_grund": "#FFFFFF",
-   "koerper_muster": "dreieck_unten",
+   "koerper_muster": "band_zweifarbig",
    "koerper_zweit": "#EE1C25",
+   "koerper_dritt": "#111111",
    "aermel_grund": "#FFFFFF",
    "aermel_muster": "einfarbig",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "weiß, rot-schwarzer keilförmiger Gürtel, schwarze Kappe",
    "svg_override": "zeichnungen/dg/1592823.svg"
   },
@@ -12414,10 +12415,11 @@
   },
   "1594728": {
    "koerper_grund": "#7A4214",
+   "koerper_muster": "oval",
+   "koerper_zweit": "#FF7A1E",
    "aermel_grund": "#FF7A1E",
-   "koerper_muster": "einfarbig",
    "aermel_muster": "einfarbig",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "braun, orange-braunes Emblem, orange Ärmel, gevierteilte Kappe",
    "svg_override": "zeichnungen/dg/1594728.svg"
   },
@@ -16276,12 +16278,12 @@
   },
   "1866596": {
    "koerper_grund": "#EE1C25",
+   "koerper_muster": "malteserkreuz",
+   "koerper_zweit": "#111111",
    "aermel_grund": "#111111",
    "aermel_muster": "armringe",
    "aermel_zweit": "#FFFFFF",
-   "koerper_muster": "kreuz",
-   "koerper_zweit": "#111111",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "rot, schwarzes Malteserkreuz, schw. Ärmel, zwei weiße Armb., schw.-weiß gev. K.",
    "svg_override": "zeichnungen/dg/1866596.svg"
   },
@@ -25291,10 +25293,12 @@
   },
   "26190081": {
    "koerper_grund": "#1A2FB8",
-   "koerper_muster": "einfarbig",
+   "koerper_muster": "pferdekopf",
+   "koerper_zweit": "#FFFFFF",
+   "koerper_dritt": "#4AA6F5",
    "aermel_grund": "#1A2FB8",
    "aermel_muster": "einfarbig",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "dunkelblau, weiß-blauer Pferdekopf, weiße Kappe",
    "svg_override": "zeichnungen/dg/26190081.svg"
   },
@@ -30930,11 +30934,12 @@
   },
   "33074853": {
    "koerper_grund": "#EE1C25",
-   "aermel_grund": "#36B94A",
    "koerper_muster": "raute",
    "koerper_zweit": "#FAEC1A",
-   "aermel_muster": "einfarbig",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "aermel_grund": "#888888",
+   "aermel_muster": "punkte",
+   "aermel_zweit": "#EE1C25",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "rot, gelbe Raute, gr. Ärmel, rote Embleme, gr. Kappe",
    "svg_override": "zeichnungen/dg/33074853.svg"
   },
@@ -38730,12 +38735,12 @@
   },
   "8765568": {
    "koerper_grund": "#FAEC1A",
+   "koerper_muster": "halbmond",
+   "koerper_zweit": "#2A86E8",
    "aermel_grund": "#2A86E8",
    "aermel_muster": "naht",
    "aermel_zweit": "#FAEC1A",
-   "koerper_muster": "halbmond",
-   "koerper_zweit": "#2A86E8",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "beschreibung_de": "gelb, blauer Halbmond, blaue Ärmel, gelbe Nähte, blaue K., gelbe Quaste",
    "svg_override": "zeichnungen/dg/8765568.svg"
   },
@@ -40350,13 +40355,14 @@
    "beschreibung_de": "blau, gelbe Schultern, blau-gelb geringelte Ärmel, gelbe Kappe"
   },
   "34436769": {
-   "koerper_grund": "#1A2FB8",
-   "aermel_grund": "#1A2FB8",
-   "koerper_muster": "spitzen",
+   "koerper_grund": "#16284F",
+   "koerper_muster": "chevrons_oben",
    "koerper_zweit": "#E8C79A",
+   "aermel_grund": "#16284F",
    "aermel_muster": "einfarbig",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
-   "beschreibung_de": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern"
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "beschreibung_de": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern",
+   "svg_override": "zeichnungen/dg/34436769.svg"
   },
   "25440329": {
    "koerper_grund": "#2A86E8",

@@ -21776,17 +21776,18 @@
    "aliase": []
   },
   "Gijs Snijders/Niederlande": {
-   "koerper_grund": "#1A2FB8",
-   "aermel_grund": "#1A2FB8",
-   "koerper_muster": "spitzen",
+   "koerper_grund": "#16284F",
+   "aermel_grund": "#16284F",
+   "koerper_muster": "chevrons_oben",
    "koerper_zweit": "#E8C79A",
    "aermel_muster": "einfarbig",
    "beschreibung": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern",
    "farben_offiziell": "dunkelblau, beige Winkel, dkl.bl. Ärmel, dkl.bl. Kappe, beiger Stern",
-   "status": "DRAWN_FROM_OFFICIAL_WORDING",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "dg_ids": [
     "34436769"
-   ]
+   ],
+   "svg_override": "zeichnungen/dg/34436769.svg"
   },
   "Gilbert, Julie And Sones, Aaron": {
    "koerper_grund": "#FFFFFF",
