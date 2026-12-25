@@ -2,7 +2,7 @@
  "_stand": "2026-12-15",
  "_hinweis": "Die eine Trikot-Datenbank aller Galopp-Projekte. Je Besitzer die Zeichenangaben fuer trikot.py. Nichts von Hand ausserhalb dieses Repos pflegen.",
  "besitzer": {
- "Ms Julie White": {
+  "Ms Julie White": {
    "koerper_grund": "#001549",
    "koerper_muster": "quartiert",
    "koerper_zweit": "#F9A4CB",
@@ -136586,6 +136586,21 @@
    "dg_person_archiv": "1209686",
    "historisch": true,
    "bildabgleich": "Life’s Luck, German 1000 Guineas 1994, Düsseldorfer Reiter- und Rennverein. https://www.duesseldorf-galopp.de/con-rennbahn/german_1000_guineas.php · https://www.duesseldorf-galopp.de/bt-upload/erfolge/105/stall_marcassargues.png"
+  },
+  "L'Ormarins & Friends (Rain In France 2026)": {
+   "koerper_grund": "#1C2A4A",
+   "koerper_muster": "quadrat_rahmen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#1C2A4A",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#1C2A4A",
+   "kappe_grund": "#FFFFFF",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#FFFFFF",
+   "beschreibung": "navy, white hollow box, navy sleeves, white cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Sporting Life Ergebnis Hollywoodbets Cape Guineas, Kenilworth 16.12.2026 (Rain In France, L'Ormarins & Friends (Nom: Mrs G A Rupert)), Seidenbild vom Renntag https://www.sportinglife.com/images/silks/20261216ken144011.png; Zielfoto Sporting Post (Chase Liebenberg) zeigt dieselben Farben (25.12.2026)"
   }
  },
  "pferde": {
