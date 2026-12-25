@@ -134503,6 +134503,33 @@
     "千明牧場"
    ],
    "herkunft": "ClassicWinners 24.12.2026 Triple-Crown-Sieger"
+  },
+  "Eiichi Nakayama": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FF96FF",
+   "aermel_grund": "#FF96FF",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#84D6FF",
+   "beschreibung": "black, pink hoop, pink and light blue hooped sleeves (JRA-Besitzer 中山 栄一)",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "Nakayama Eiichi"
+   ],
+   "herkunft": "G1Stars Ergebnis-Waechter 25.12.2026: Hopeful Stakes 2026 (Alatus), Trikotbild der offiziellen JRA-Starterliste (netkeiba 403)"
+  },
+  "Osamu Sato": {
+   "koerper_grund": "#823C00",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FF0000",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#823C00",
+   "beschreibung": "brown, red and brown striped sleeves (JRA-Besitzer 佐藤 理)",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "Sato Osamu"
+   ],
+   "herkunft": "G1Stars Ergebnis-Waechter 25.12.2026: Hopeful Stakes 2026 (Idomu), Trikotbild der offiziellen JRA-Starterliste (netkeiba 403)"
   }
  },
  "pferde": {
