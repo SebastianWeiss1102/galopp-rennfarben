@@ -4110,6 +4110,42 @@
     "aermel_muster": "sternbesatz_gross",
     "aermel_zweit": "#710088"
    }
+  },
+  "bc254e496ee412c71c7348c4ae99d1a5": {
+   "besitzer": [
+    "L. Bongen"
+   ],
+   "svg_override": "zeichnungen/vorlagen/bc254e496ee4.svg",
+   "quelle": "https://assets.racingdata.pmu.fr/silks/20261226/CHA/1/20261226-CHA-1-6.png",
+   "pw_owner_id": "3279489",
+   "pferd": "Szechuan"
+  },
+  "8a7642d5733b51e89072ac37114cb0f2": {
+   "besitzer": [
+    "D. Moser/A. Moser-Rapp"
+   ],
+   "svg_override": "zeichnungen/vorlagen/8a7642d5733b.svg",
+   "quelle": "https://assets.racingdata.pmu.fr/silks/20261226/CHA/2/20261226-CHA-2-2.png",
+   "pw_owner_id": "4333649",
+   "pferd": "Serie"
+  },
+  "9e2386be0f7adbab7ee3138df7525c3b": {
+   "besitzer": [
+    "Stall Margaux"
+   ],
+   "svg_override": "zeichnungen/vorlagen/9e2386be0f7a.svg",
+   "quelle": "https://assets.racingdata.pmu.fr/silks/20261226/CHA/2/20261226-CHA-2-7.png",
+   "pw_owner_id": "454987",
+   "pferd": "Charengo"
+  },
+  "ff38c570a3a6ccf1243ac5c31916d9f4": {
+   "besitzer": [
+    "K. Kerekes"
+   ],
+   "svg_override": "zeichnungen/vorlagen/ff38c570a3a6.svg",
+   "quelle": "https://assets.racingdata.pmu.fr/silks/20261226/CHA/6/20261226-CHA-6-1.png",
+   "pw_owner_id": "2916039",
+   "pferd": "Mr Riem"
   }
  }
 }
