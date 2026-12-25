@@ -64,7 +64,7 @@
  },
  "1914375": {
   "name": "Darley Stud Management SNC/England",
-  "status": "1997 offen",
+  "status": "Saisonbezogen · 1997 stellvertretend für Luso, 2001 Morshdi",
   "saisons": {
    "2001": {
     "zeichnung": "Sh Ahmed bin Rashid Al Maktoum",
@@ -77,6 +77,23 @@
      "https://galopponline.de/international/saddadds-besitzer-sheikh-ahmed-bin-rashid-al-maktoum-stirbt-mit-76/",
      "https://www.sportinglife.com/racing/news/a-big-year-for-sheikh-ahmed/234203",
      "https://support.racingadmin.co.uk/opencms/export/sites/weatherbys/racing-admin-support/.galleries/racing-admin-downloads/Colours-Registered-as-of-1st-July-2019.pdf#page=61"
+    ]
+   },
+   "1997": {
+    "zeichnung": "Saeed Manana",
+    "rennen": [
+     "1146312",
+     "1149483",
+     "1146118",
+     "1148245"
+    ],
+    "pferd": "Luso",
+    "hinweis": "Rennfarben von Luso (Saeed Manana) · 4 von 7 Starts für Darley 1997. Predappio lief für Sheikh Mohammed.",
+    "belege": [
+     "https://www.irishracing.com/hong-kong-raceresults/Sun-7th-Sep-1997/Baden-Baden/1545",
+     "https://racing.hkjc.com/en-us/local/information/otherhorse?horseid=HK_1996_P401",
+     "https://www.proxibid.com/lotinformation/38852393/a-set-of-raceworn-silks-in-the-colours-of-saeed-manana-owner-of-warrsan-n",
+     "https://support.racingadmin.co.uk/opencms/export/sites/weatherbys/racing-admin-support/.galleries/Colours-Registered-as-of-1st-July-2020.pdf#page=72"
     ]
    }
   }
