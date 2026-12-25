@@ -2,6 +2,378 @@
  "_stand": "2026-10-23",
  "_hinweis": "Zeichnungen je amtlicher Rennfarben-ID von Deutscher Galopp (dg_silk). svg_override = die geprüfte, fertige Zeichnung (gilt vor den Farbangaben).",
  "dg": {
+ "34542304": {
+   "svg_override": "zeichnungen/dg/34542304.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "36624931": {
+   "svg_override": "zeichnungen/dg/36624931.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "17034631": {
+   "svg_override": "zeichnungen/dg/17034631.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "33657407": {
+   "svg_override": "zeichnungen/dg/33657407.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37124354": {
+   "svg_override": "zeichnungen/dg/37124354.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37628828": {
+   "svg_override": "zeichnungen/dg/37628828.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38416465": {
+   "svg_override": "zeichnungen/dg/38416465.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "14980130": {
+   "svg_override": "zeichnungen/dg/14980130.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "6738705": {
+   "svg_override": "zeichnungen/dg/6738705.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "13754049": {
+   "svg_override": "zeichnungen/dg/13754049.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37684184": {
+   "svg_override": "zeichnungen/dg/37684184.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "33685366": {
+   "svg_override": "zeichnungen/dg/33685366.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "33168523": {
+   "svg_override": "zeichnungen/dg/33168523.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34161202": {
+   "svg_override": "zeichnungen/dg/34161202.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "12857862": {
+   "svg_override": "zeichnungen/dg/12857862.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "29265325": {
+   "svg_override": "zeichnungen/dg/29265325.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "32199310": {
+   "svg_override": "zeichnungen/dg/32199310.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "32684304": {
+   "svg_override": "zeichnungen/dg/32684304.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34011437": {
+   "svg_override": "zeichnungen/dg/34011437.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "35615273": {
+   "svg_override": "zeichnungen/dg/35615273.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37926022": {
+   "svg_override": "zeichnungen/dg/37926022.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "36540767": {
+   "svg_override": "zeichnungen/dg/36540767.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "28735670": {
+   "svg_override": "zeichnungen/dg/28735670.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "19485157": {
+   "svg_override": "zeichnungen/dg/19485157.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "27460764": {
+   "svg_override": "zeichnungen/dg/27460764.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "16921017": {
+   "svg_override": "zeichnungen/dg/16921017.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "18580032": {
+   "svg_override": "zeichnungen/dg/18580032.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "26150694": {
+   "svg_override": "zeichnungen/dg/26150694.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34650584": {
+   "svg_override": "zeichnungen/dg/34650584.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "35728918": {
+   "svg_override": "zeichnungen/dg/35728918.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34502796": {
+   "svg_override": "zeichnungen/dg/34502796.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "2891557": {
+   "svg_override": "zeichnungen/dg/2891557.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "13109877": {
+   "svg_override": "zeichnungen/dg/13109877.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38701936": {
+   "svg_override": "zeichnungen/dg/38701936.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38399564": {
+   "svg_override": "zeichnungen/dg/38399564.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34529345": {
+   "svg_override": "zeichnungen/dg/34529345.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38593847": {
+   "svg_override": "zeichnungen/dg/38593847.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37345561": {
+   "svg_override": "zeichnungen/dg/37345561.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37419598": {
+   "svg_override": "zeichnungen/dg/37419598.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37492619": {
+   "svg_override": "zeichnungen/dg/37492619.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37194362": {
+   "svg_override": "zeichnungen/dg/37194362.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "11407224": {
+   "svg_override": "zeichnungen/dg/11407224.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "8141526": {
+   "svg_override": "zeichnungen/dg/8141526.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "22650057": {
+   "svg_override": "zeichnungen/dg/22650057.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "2378281": {
+   "svg_override": "zeichnungen/dg/2378281.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "28404359": {
+   "svg_override": "zeichnungen/dg/28404359.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "16883503": {
+   "svg_override": "zeichnungen/dg/16883503.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "19864922": {
+   "svg_override": "zeichnungen/dg/19864922.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "25466364": {
+   "svg_override": "zeichnungen/dg/25466364.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "28686532": {
+   "svg_override": "zeichnungen/dg/28686532.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34466423": {
+   "svg_override": "zeichnungen/dg/34466423.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38888836": {
+   "svg_override": "zeichnungen/dg/38888836.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "20206369": {
+   "svg_override": "zeichnungen/dg/20206369.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "31502015": {
+   "svg_override": "zeichnungen/dg/31502015.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "33008364": {
+   "svg_override": "zeichnungen/dg/33008364.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "25649223": {
+   "svg_override": "zeichnungen/dg/25649223.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "35495718": {
+   "svg_override": "zeichnungen/dg/35495718.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "15401002": {
+   "svg_override": "zeichnungen/dg/15401002.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37044284": {
+   "svg_override": "zeichnungen/dg/37044284.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "33506374": {
+   "svg_override": "zeichnungen/dg/33506374.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37347459": {
+   "svg_override": "zeichnungen/dg/37347459.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "9818631": {
+   "svg_override": "zeichnungen/dg/9818631.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "32675415": {
+   "svg_override": "zeichnungen/dg/32675415.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "24440032": {
+   "svg_override": "zeichnungen/dg/24440032.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "27732131": {
+   "svg_override": "zeichnungen/dg/27732131.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "30968305": {
+   "svg_override": "zeichnungen/dg/30968305.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38654194": {
+   "svg_override": "zeichnungen/dg/38654194.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "2607128": {
+   "svg_override": "zeichnungen/dg/2607128.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "5305589": {
+   "svg_override": "zeichnungen/dg/5305589.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "1592238": {
+   "svg_override": "zeichnungen/dg/1592238.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "31898902": {
+   "svg_override": "zeichnungen/dg/31898902.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "30491132": {
+   "svg_override": "zeichnungen/dg/30491132.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37264960": {
+   "svg_override": "zeichnungen/dg/37264960.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "8456399": {
+   "svg_override": "zeichnungen/dg/8456399.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "31142047": {
+   "svg_override": "zeichnungen/dg/31142047.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37379218": {
+   "svg_override": "zeichnungen/dg/37379218.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38342381": {
+   "svg_override": "zeichnungen/dg/38342381.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38733943": {
+   "svg_override": "zeichnungen/dg/38733943.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "32662184": {
+   "svg_override": "zeichnungen/dg/32662184.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38730543": {
+   "svg_override": "zeichnungen/dg/38730543.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34294439": {
+   "svg_override": "zeichnungen/dg/34294439.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "13106623": {
+   "svg_override": "zeichnungen/dg/13106623.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "28506641": {
+   "svg_override": "zeichnungen/dg/28506641.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37124343": {
+   "svg_override": "zeichnungen/dg/37124343.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "8875951": {
+   "svg_override": "zeichnungen/dg/8875951.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "29446824": {
+   "svg_override": "zeichnungen/dg/29446824.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "34783301": {
+   "svg_override": "zeichnungen/dg/34783301.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "33046021": {
+   "svg_override": "zeichnungen/dg/33046021.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "7078814": {
+   "svg_override": "zeichnungen/dg/7078814.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37347464": {
+   "svg_override": "zeichnungen/dg/37347464.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "39036255": {
+   "svg_override": "zeichnungen/dg/39036255.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "37499890": {
+   "svg_override": "zeichnungen/dg/37499890.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
+  "38618372": {
+   "svg_override": "zeichnungen/dg/38618372.svg",
+   "status": "GALOPPNEWS_DG_RACE_ID_MATCH"
+  },
   "10063646": {
    "koerper_grund": "#9B1B4E",
    "aermel_grund": "#FFFFFF",

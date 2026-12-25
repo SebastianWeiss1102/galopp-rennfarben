@@ -4146,6 +4146,237 @@
    "quelle": "https://assets.racingdata.pmu.fr/silks/20261226/CHA/6/20261226-CHA-6-1.png",
    "pw_owner_id": "2916039",
    "pferd": "Mr Riem"
+  },
+  "6e997d060d922293b86c424574c41208": {
+   "besitzer": [
+    "Stall Hexenberg"
+   ],
+   "pferd": "Cogolin",
+   "svg_override": "zeichnungen/vorlagen/6e997d060d92.svg",
+   "zeichnung": {
+    "koerper_grund": "#FFFF03",
+    "koerper_muster": "drei_querstreifen",
+    "koerper_zweit": "#FFAAFF",
+    "aermel_grund": "#FFFF03",
+    "aermel_muster": "drei_querstreifen",
+    "aermel_zweit": "#FFAAFF"
+   },
+   "pw_owner_id": "795925"
+  },
+  "d3c83ec4d37037520388c0a085132108": {
+   "besitzer": [
+    "H. Toennies-Fischer"
+   ],
+   "pferd": "Lorcan",
+   "svg_override": "zeichnungen/vorlagen/d3c83ec4d370.svg",
+   "zeichnung": {
+    "koerper_grund": "#FF030A",
+    "koerper_muster": "kreuzbaender",
+    "koerper_zweit": "#0000FF",
+    "aermel_grund": "#FF030A",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#FF030A"
+   },
+   "pw_owner_id": "3940794"
+  },
+  "2b531103f08ca7547224e9e18099656a": {
+   "besitzer": [
+    "E. Sauren"
+   ],
+   "pferd": "Sign of Stars",
+   "svg_override": "zeichnungen/vorlagen/2b531103f08c.svg",
+   "zeichnung": {
+    "koerper_grund": "#000080",
+    "koerper_muster": "grosse_zacken_unten",
+    "koerper_zweit": "#FF030A",
+    "aermel_grund": "#000080",
+    "aermel_muster": "manschetten",
+    "aermel_zweit": "#FF030A",
+    "kragen_grund": "#FF030A"
+   },
+   "pw_owner_id": "3874376"
+  },
+  "40d0c194fffd863a7517b5dc91318a74": {
+   "besitzer": [
+    "M. Kaiser"
+   ],
+   "pferd": "Canet de Salars",
+   "svg_override": "zeichnungen/vorlagen/40d0c194fffd.svg",
+   "zeichnung": {
+    "koerper_grund": "#309239",
+    "koerper_muster": "quartiert",
+    "koerper_zweit": "#1B1B1A",
+    "aermel_grund": "#309239",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#309239"
+   },
+   "pw_owner_id": "225763"
+  },
+  "37754d5f763a38ea46768ecf1c2dc94a": {
+   "besitzer": [
+    "P. Wulk"
+   ],
+   "pferd": "Alyaqut",
+   "svg_override": "zeichnungen/vorlagen/37754d5f763a.svg",
+   "pw_owner_id": "2997565"
+  },
+  "ef2b8d76a0c0e6b70b8a71fd3c258bae": {
+   "besitzer": [
+    "S. Wald"
+   ],
+   "pferd": "Zelker",
+   "svg_override": "zeichnungen/vorlagen/ef2b8d76a0c0.svg",
+   "zeichnung": {
+    "koerper_grund": "#FAFAFA",
+    "koerper_muster": "scheibe",
+    "koerper_zweit": "#FF030A",
+    "aermel_grund": "#FAFAFA",
+    "aermel_muster": "aermelstreifen_paar",
+    "aermel_zweit": "#FF030A"
+   },
+   "pw_owner_id": "3805365"
+  },
+  "67f09481b1cef9d88dc08adb15eea264": {
+   "besitzer": [
+    "H. Pacini/Ec B. Milliere"
+   ],
+   "pferd": "I Am Paradou",
+   "svg_override": "zeichnungen/vorlagen/67f09481b1ce.svg",
+   "zeichnung": {
+    "koerper_grund": "#FFFF03",
+    "koerper_muster": "epauletten",
+    "koerper_zweit": "#FF030A",
+    "aermel_grund": "#FF030A",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#FF030A"
+   },
+   "pw_owner_id": "4479058"
+  },
+  "0c188823900ef1b6e73b1dfc89450f11": {
+   "besitzer": [
+    "W. Heitz"
+   ],
+   "pferd": "Midnight Magic",
+   "svg_override": "zeichnungen/vorlagen/0c188823900e.svg",
+   "zeichnung": {
+    "koerper_grund": "#000080",
+    "koerper_muster": "lothringerkreuz",
+    "koerper_zweit": "#9ADC38",
+    "aermel_grund": "#000080",
+    "aermel_muster": "armbinde",
+    "aermel_zweit": "#9ADC38"
+   },
+   "pw_owner_id": "4141323"
+  },
+  "ef612e489aba1b5222a88850a94947f9": {
+   "besitzer": [
+    "Stall Donna"
+   ],
+   "pferd": "Pegasus D'azur",
+   "svg_override": "zeichnungen/vorlagen/ef612e489aba.svg",
+   "pw_owner_id": "49879"
+  },
+  "cdefbc7f20d83a84cd5b6f7ccb122dc6": {
+   "besitzer": [
+    "Ges Gestut Wittekindshof"
+   ],
+   "pferd": "Nina's Victoria",
+   "svg_override": "zeichnungen/vorlagen/cdefbc7f20d8.svg",
+   "pw_owner_id": "4298619"
+  },
+  "076cae906a05e715a33f4df9ca8dde13": {
+   "besitzer": [
+    "Stall 13"
+   ],
+   "pferd": "Divo Two Times",
+   "svg_override": "zeichnungen/vorlagen/076cae906a05.svg",
+   "zeichnung": {
+    "koerper_grund": "#FF030A",
+    "koerper_muster": "drei_querstreifen",
+    "koerper_zweit": "#FAFAFA",
+    "aermel_grund": "#FF030A",
+    "aermel_muster": "drei_querstreifen",
+    "aermel_zweit": "#FAFAFA"
+   },
+   "pw_owner_id": "4260460"
+  },
+  "9bbb95ae4f069c6e8ae0e09cafe2ffd9": {
+   "besitzer": [
+    "C. Metz"
+   ],
+   "pferd": "Fantastic Fighter",
+   "svg_override": "zeichnungen/vorlagen/9bbb95ae4f06.svg",
+   "zeichnung": {
+    "koerper_grund": "#6D071A",
+    "koerper_muster": "raute",
+    "koerper_zweit": "#FAFAFA",
+    "aermel_grund": "#6D071A",
+    "aermel_muster": "quer_gespalten",
+    "aermel_zweit": "#FAFAFA"
+   },
+   "pw_owner_id": "288141"
+  },
+  "5c4c78e433f74bde64917507734195e4": {
+   "besitzer": [
+    "N. Weissmeier"
+   ],
+   "pferd": "Emaar",
+   "svg_override": "zeichnungen/vorlagen/5c4c78e433f7.svg",
+   "pw_owner_id": "1981731"
+  },
+  "08457b7a974e676682657a88df7ab217": {
+   "besitzer": [
+    "Rennstall Gestut Hachtsee"
+   ],
+   "pferd": "Late Night",
+   "svg_override": "zeichnungen/vorlagen/08457b7a974e.svg",
+   "zeichnung": {
+    "koerper_grund": "#8A3030",
+    "koerper_muster": "einfarbig",
+    "koerper_zweit": "#8A3030",
+    "aermel_grund": "#8A3030",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#8A3030"
+   },
+   "pw_owner_id": "3886373"
+  },
+  "80880c8cf5d8bd9d351c17f84435bd2d": {
+   "besitzer": [
+    "E. Feurtet"
+   ],
+   "pferd": "Choupy Trezy",
+   "svg_override": "zeichnungen/vorlagen/80880c8cf5d8.svg",
+   "zeichnung": {
+    "koerper_grund": "#1B1B1A",
+    "koerper_muster": "v",
+    "koerper_zweit": "#FF652B",
+    "aermel_grund": "#1B1B1A",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#1B1B1A"
+   },
+   "pw_owner_id": "4091032"
+  },
+  "7a2cc7c817f04dfab095d19abb27f130": {
+   "besitzer": [
+    "Stall de Landtsheer/Belgien"
+   ],
+   "pferd": "Guns And Flowers",
+   "svg_override": "zeichnungen/vorlagen/7a2cc7c817f0.svg",
+   "zeichnung": {
+    "koerper_grund": "#99CCFF",
+    "koerper_muster": "scheibe",
+    "koerper_zweit": "#FF030A",
+    "aermel_grund": "#99CCFF",
+    "aermel_muster": "einfarbig",
+    "aermel_zweit": "#99CCFF"
+   }
+  },
+  "7519a35ab25052617ca07f146b1629fd": {
+   "besitzer": [
+    "C&J Racing/Tschechien"
+   ],
+   "pferd": "Baku",
+   "svg_override": "zeichnungen/vorlagen/7519a35ab250.svg"
   }
  }
 }
