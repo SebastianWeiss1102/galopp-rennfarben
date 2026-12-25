@@ -122,7 +122,8 @@
    "aermel_zweit": "#FFFFFF",
    "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
    "emblem_pruefen": true,
-   "svg_override": "zeichnungen/gn163-15.svg"
+   "svg_override": "zeichnungen/gn163-15.svg",
+   "bildabgleich": "Woodbine, TEC Racing – handschriftliches L nach Familienvorlage. US-Farben und Ärmelblöcke laut Rennkarte, US-Foto offen."
   },
   "Rivera Racing Stables LLC": {
    "koerper_grund": "#EA1C21",
@@ -189,7 +190,8 @@
    "aermel_zweit": "#143FB4",
    "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
    "emblem_pruefen": true,
-   "svg_override": "zeichnungen/gn163-35.svg"
+   "svg_override": "zeichnungen/gn163-35.svg",
+   "bildabgleich": "Caroline St. Beat, Kentucky Downs 05.09.2026 – durchgehende Rauten auf weißen Ärmeln. SB laut Rennkarte, im Foto verdeckt."
   },
   "Runnymoore Racing LLC": {
    "koerper_grund": "#F5C22A",
@@ -244,7 +246,8 @@
    "aermel_zweit": "#FFFFFF",
    "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
    "emblem_pruefen": true,
-   "svg_override": "zeichnungen/gn163-14.svg"
+   "svg_override": "zeichnungen/gn163-14.svg",
+   "bildabgleich": "Bold Endeavor, Parx 20.05.2026 – horizontales Brustschild. Grün laut Rennkarte, Schrift im Foto nicht lesbar."
   },
   "Amaty Racing Stables": {
    "koerper_grund": "#FFFFFF",
@@ -342,7 +345,8 @@
   "C&J Racing/Tschechien": {
    "svg_override": "zeichnungen/vorlagen/7519a35ab250.svg",
    "status": "DRAWN_FROM_RACE_TEMPLATE",
-   "emblem_pruefen": true
+   "emblem_pruefen": true,
+   "bildabgleich": "Jockey Club ČR 20631 – Pferdekopf, Schrift und schräge Ärmelbänder nach Verbandszeichnung. Foto offen."
   },
   "Marcel Hassler/Serbien": {
    "svg_override": "zeichnungen/gn163-zeerover.svg",
