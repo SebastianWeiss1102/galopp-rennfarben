@@ -1,0 +1,31 @@
+name: GaloppNews Rennfarben
+on:
+  schedule:
+    - cron: '4,14,24,34,44,54 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['werkzeug/galoppnews.py', '.github/workflows/galoppnews.yml']
+permissions:
+  contents: write
+concurrency: galoppnews-rennfarben
+jobs:
+  importieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            werkzeug
+            zeichnungen
+      - run: |
+          python3 werkzeug/galoppnews.py
+          git add -- rennfarben-vorlagen.json zeichnungen/vorlagen
+          if git diff --cached --quiet; then exit 0; fi
+          python3 werkzeug/pruefen.py
+          python3 werkzeug/test_korrekturen_20261023.py
+          git config user.name "Galopp-Rennfarben"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Neue Rennfarben aus der Auslandswertung übernehmen"
+          git push origin HEAD:main
