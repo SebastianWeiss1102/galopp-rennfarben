@@ -112,7 +112,7 @@
    "status": "PHOTO_PARTIAL",
    "emblem_pruefen": true,
    "svg_override": "zeichnungen/gn163-12.svg",
-   "bildabgleich": "Snide · Aqueduct 12.12.2025, NYRA https://www.youtube.com/watch?v=tGbjyNDQc9o&t=4584s. Große hellblaue Ärmelkaros und Rautenrahmen. LR laut Programm https://medya-cdn.tjk.org/haberftp/2025/batba21925.pdf#page=4. Exakte Typografie offen."
+   "bildabgleich": "Snide · Aqueduct 12.12.2025, NYRA https://www.youtube.com/watch?v=tGbjyNDQc9o&t=4584s. Große hellblaue Ärmelkaros und Rautenrahmen. LR laut Programm https://medya-cdn.tjk.org/haberftp/2025/batba21925.pdf#page=4. Exakte Typografie offen. All Class · Saratoga https://www.youtube.com/watch?v=8iSIv_8vyXQ&t=15575s · Aufrechtes R mit geradem Bein, Proportionen angenähert. LR zusätzlich bestätigt https://medya-cdn.tjk.org/haberftp/2024/aque71124.pdf#page=18."
   },
   "TEC Racing (Elliott S. Logan)": {
    "koerper_grund": "#1C40B4",
@@ -244,14 +244,14 @@
   "Madison Avenue Racing Stable, Inc. and Kernan, Jr., Morris E.": {
    "koerper_grund": "#1866B1",
    "koerper_muster": "einfarbig",
-   "koerper_zweit": "#1E4FBD",
+   "koerper_zweit": "#64CABB",
    "aermel_grund": "#1866B1",
    "aermel_muster": "drei_querstreifen",
    "aermel_zweit": "#FFFFFF",
    "status": "PHOTO_PARTIAL",
    "emblem_pruefen": true,
    "svg_override": "zeichnungen/gn163-14.svg",
-   "bildabgleich": "Parx · More Ransom https://www.youtube.com/watch?v=epAHQ2DlE4g&t=54s und Got Game https://www.youtube.com/watch?v=reqSaCoPzVE&t=25s. Hellgrünes Schild mit weißem Rand und MADISON, kleiner hochgestellter Zusatz als AV gelesen, Ende nicht restlos aufgelöst."
+   "bildabgleich": "Parx · More Ransom https://www.youtube.com/watch?v=epAHQ2DlE4g&t=54s und Got Game https://www.youtube.com/watch?v=reqSaCoPzVE&t=25s. Hellgrünes Schild mit weißem Rand und MADISON, kleiner hochgestellter Zusatz als AV gelesen, Ende nicht restlos aufgelöst. Who’s the King · Parx https://www.youtube.com/watch?v=yGDVWznK338&t=25s · Schildhöhe und Abstand zum Zusatz nach Frontansicht angepasst. Programm https://medya-cdn.tjk.org/haberftp/2024/parx13224.pdf#page=22 bestätigt grünes Straßenschild ohne Angabe der Abkürzung."
   },
   "Amaty Racing Stables": {
    "koerper_grund": "#FFFFFF",
