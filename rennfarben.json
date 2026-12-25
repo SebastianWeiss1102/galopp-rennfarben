@@ -315,12 +315,13 @@
    "koerper_muster": "rautenband",
    "koerper_zweit": "#FFFFFF",
    "aermel_grund": "#071D45",
-   "aermel_muster": "drei_aermelrauten",
+   "aermel_muster": "rautenband",
    "aermel_zweit": "#FFFFFF",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
-   "emblem_pruefen": true,
+   "status": "ARCHIV_VIDEO",
+   "emblem_pruefen": false,
    "svg_override": "zeichnungen/gn163-29.svg",
-   "bildabgleich": "Parx 17.09.2024 und 13.05.2025 bestätigen weiße Rautenbänder, Pferdekopf und Kleeblatt. Genaue Anordnung ohne Frontansicht offen."
+   "bildabgleich": "Parx, Minxhippsdontleye, Luis Rodriguez Castro, 00:35 bis 00:49. https://www.youtube.com/watch?v=UfzVuVTxhvU&t=41s",
+   "beschreibung_de": "Marineblau, weißes Rautenband auf Leib und Ärmeln, links auf der Brust weiß umrandetes Kleeblatt mit Pferdekopf."
   },
   "Henry S. Witt, Jr.": {
    "koerper_grund": "#FBE31B",
