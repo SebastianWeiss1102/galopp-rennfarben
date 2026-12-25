@@ -41033,6 +41033,60 @@
    "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
    "svg_override": "zeichnungen/koeln-20261011-stall-brabant-niederlande.svg",
    "beschreibung_de": "grün, rote Schultern, schwarze Ärmel, rote Kappe"
+  },
+  "37926144": {
+   "koerper_grund": "#36B94A",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FAEC1A",
+   "aermel_grund": "#36B94A",
+   "aermel_muster": "quer_gespalten",
+   "aermel_zweit": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/dg/37926144.svg",
+   "beschreibung_de": "grün, gelber Streifen, quer geteilte Ärmel, gelbe Kappe"
+  },
+  "39009415": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#C43CC4",
+   "aermel_grund": "#111111",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#C43CC4",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/dg/39009415.svg",
+   "beschreibung_de": "schwarz, rosa Logo, schwarze Ärmel, rosa Streifen, gevierteilte Kappe"
+  },
+  "25777827": {
+   "koerper_grund": "#4AA6F5",
+   "koerper_muster": "litzen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "rauten",
+   "aermel_zweit": "#4AA6F5",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/dg/25777827.svg",
+   "beschreibung_de": "blau, weiße Schnüre, blau-weiß gerautete Ärmel, blaue Kappe"
+  },
+  "38161340": {
+   "koerper_grund": "#2A86E8",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FAEC1A",
+   "aermel_grund": "#2A86E8",
+   "aermel_muster": "armringe",
+   "aermel_zweit": "#F78CD8",
+   "aermel_dritt": "#FAEC1A",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "svg_override": "zeichnungen/dg/38161340.svg",
+   "beschreibung_de": "blau, gelbe Schultern u. Aufschl., rosa Armringe, gelbe Kappe"
+  },
+  "16238606": {
+   "koerper_grund": "#1A2FB8",
+   "koerper_muster": "buchstabe_G",
+   "koerper_zweit": "#A8DAF8",
+   "aermel_grund": "#1A2FB8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_OFFICIAL_WORDING_AND_IMAGE",
+   "beschreibung_de": "dunkelblau, hellblaues G, gevierteilte Kappe"
   }
  }
 }
