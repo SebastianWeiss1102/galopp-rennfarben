@@ -530,7 +530,10 @@
  },
  "1209686": {
   "name": "Stall Marcassargues",
-  "status": "Farbbeleg offen"
+  "beleg": "Life’s Luck, German 1000 Guineas 1994, Düsseldorfer Reiter- und Rennverein. https://www.duesseldorf-galopp.de/con-rennbahn/german_1000_guineas.php · https://www.duesseldorf-galopp.de/bt-upload/erfolge/105/stall_marcassargues.png",
+  "rennen": [
+   "1132787"
+  ]
  },
  "1209711": {
   "name": "Stall Meerbusch",

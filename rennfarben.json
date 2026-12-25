@@ -105,14 +105,14 @@
   "Linda Rice": {
    "koerper_grund": "#FFFFFF",
    "koerper_muster": "raute_rahmen",
-   "koerper_zweit": "#1844BA",
+   "koerper_zweit": "#599FDA",
    "aermel_grund": "#FFFFFF",
-   "aermel_muster": "karo",
-   "aermel_zweit": "#1844BA",
-   "status": "DRAWN_FROM_RACE_CARD_DESCRIPTION",
+   "aermel_muster": "grosskaro",
+   "aermel_zweit": "#76B8ED",
+   "status": "PHOTO_PARTIAL",
    "emblem_pruefen": true,
    "svg_override": "zeichnungen/gn163-12.svg",
-   "bildabgleich": "Blaue LR-Initialen im Rautenrahmen, Ärmel blau-weiß geblockt. Aqueduct und Saratoga 20.08.2025. Buchstaben als Pfade, genaue Schrifttype offen."
+   "bildabgleich": "Snide · Aqueduct 12.12.2025, NYRA https://www.youtube.com/watch?v=tGbjyNDQc9o&t=4584s. Große hellblaue Ärmelkaros und Rautenrahmen. LR laut Programm https://medya-cdn.tjk.org/haberftp/2025/batba21925.pdf#page=4. Exakte Typografie offen."
   },
   "TEC Racing (Elliott S. Logan)": {
    "koerper_grund": "#1C40B4",
@@ -242,16 +242,16 @@
    "svg_override": "zeichnungen/gn163-3.svg"
   },
   "Madison Avenue Racing Stable, Inc. and Kernan, Jr., Morris E.": {
-   "koerper_grund": "#1E4FBD",
+   "koerper_grund": "#1866B1",
    "koerper_muster": "einfarbig",
    "koerper_zweit": "#1E4FBD",
-   "aermel_grund": "#1E4FBD",
+   "aermel_grund": "#1866B1",
    "aermel_muster": "drei_querstreifen",
    "aermel_zweit": "#FFFFFF",
    "status": "PHOTO_PARTIAL",
    "emblem_pruefen": true,
    "svg_override": "zeichnungen/gn163-14.svg",
-   "bildabgleich": "Jungle Glow, Colonial Downs 16.07.2026 – hellgrünes Schild und breite weiße Ringe. Schrift noch unsicher. Delaware Park 13.08.2025 bestätigt grünes Straßenschild und weiße Ärmelstreifen."
+   "bildabgleich": "Parx · More Ransom https://www.youtube.com/watch?v=epAHQ2DlE4g&t=54s und Got Game https://www.youtube.com/watch?v=reqSaCoPzVE&t=25s. Hellgrünes Schild mit weißem Rand und MADISON, kleiner hochgestellter Zusatz als AV gelesen, Ende nicht restlos aufgelöst."
   },
   "Amaty Racing Stables": {
    "koerper_grund": "#FFFFFF",
@@ -136571,6 +136571,21 @@
    "historisch": true,
    "status": "ARCHIV_FOTO",
    "bildabgleich": "Tao 1991 und Familienfarben Bechmann. https://galopsport.dk/memory-lane-da-familien-bechmann-vandt-dansk-svenskt-og-norsk-derby-samme-aar/"
+  },
+  "Stall Marcassargues": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#1E8A45",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#FA0017",
+   "beschreibung": "red, green v gross, red sleeves",
+   "status": "ARCHIV_RENNVEREIN",
+   "aliase": [],
+   "beschreibung_de": "Rot mit großem grünem V und roten Ärmeln.",
+   "dg_person_archiv": "1209686",
+   "historisch": true,
+   "bildabgleich": "Life’s Luck, German 1000 Guineas 1994, Düsseldorfer Reiter- und Rennverein. https://www.duesseldorf-galopp.de/con-rennbahn/german_1000_guineas.php · https://www.duesseldorf-galopp.de/bt-upload/erfolge/105/stall_marcassargues.png"
   }
  },
  "pferde": {
