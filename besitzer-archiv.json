@@ -276,7 +276,11 @@
  },
  "1205551": {
   "name": "Marion Gräfin von Stauffenberg u.Ursula Stoof",
-  "status": "Farbbeleg offen"
+  "beleg": "Dolour, Rudolf Oetker-Rennen 1996. https://www.stauffenberg-breeding-racing.com/racing-stable/racing-stable-1996/ und https://www.stauffenberg-breeding-racing.com/racing-stable/racing-stable-1997/",
+  "rennen": [
+   "1002245",
+   "1000402"
+  ]
  },
  "18892607": {
   "name": "Martin J.u.Lee A. Taylor/England",
@@ -642,7 +646,10 @@
  },
  "1210924": {
   "name": "Willy Bechmann",
-  "status": "Farbbeleg offen"
+  "beleg": "Tao 1991 und Familienfarben Bechmann. https://galopsport.dk/memory-lane-da-familien-bechmann-vandt-dansk-svenskt-og-norsk-derby-samme-aar/",
+  "rennen": [
+   "1142214"
+  ]
  },
  "17742842": {
   "name": "mm racing",

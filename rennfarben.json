@@ -136545,6 +136545,31 @@
    "historisch": true,
    "farbnummer_archiv": "17742928",
    "dg_person_archiv": "17742842"
+  },
+  "Marion Gräfin von Stauffenberg u.Ursula Stoof": {
+   "koerper_grund": "#F2E4C8",
+   "koerper_muster": "kreuzband_r_gf",
+   "koerper_zweit": "#A0103E",
+   "aermel_grund": "#F2E4C8",
+   "aermel_muster": "einfarbig",
+   "status": "ARCHIV_FOTO",
+   "beschreibung_de": "champagnerfarben, bordeauxrote Schärpe u. Kappe",
+   "svg_override": "zeichnungen/dg/1831878.svg",
+   "dg_person_archiv": "1205551",
+   "historisch": true,
+   "bildabgleich": "Dolour, Rudolf Oetker-Rennen 1996. https://www.stauffenberg-breeding-racing.com/racing-stable/racing-stable-1996/ und https://www.stauffenberg-breeding-racing.com/racing-stable/racing-stable-1997/"
+  },
+  "Willy Bechmann": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#CF182F",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "beschreibung_de": "weiß, rote Rauten, weiße Ärmel",
+   "dg_person_archiv": "1210924",
+   "historisch": true,
+   "status": "ARCHIV_FOTO",
+   "bildabgleich": "Tao 1991 und Familienfarben Bechmann. https://galopsport.dk/memory-lane-da-familien-bechmann-vandt-dansk-svenskt-og-norsk-derby-samme-aar/"
   }
  },
  "pferde": {
