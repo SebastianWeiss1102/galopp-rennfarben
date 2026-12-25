@@ -1,0 +1,652 @@
+{
+ "1200054": {
+  "name": "Albert Dehoust",
+  "rennfarbe": "2679138",
+  "rennen": "1123735"
+ },
+ "1200095": {
+  "name": "Alexander Pereira",
+  "rennfarbe": "1592049"
+ },
+ "31256268": {
+  "name": "Australian Bloodst.u.Stall Turffighter",
+  "rennfarbe": "20275156",
+  "beleg": "Weatherbys 2019 · Australian Bloodstock & Partner"
+ },
+ "23642618": {
+  "name": "Australian Bloodstock u.Narola Stables",
+  "rennfarbe": "20275156",
+  "beleg": "Weatherbys 2019 · Australian Bloodstock & Partner"
+ },
+ "13528230": {
+  "name": "Bernard Lorentz",
+  "rennfarbe": "14492558",
+  "rennen": "1247185"
+ },
+ "1203610": {
+  "name": "Bernd Werner Raber",
+  "rennfarbe": "2437133",
+  "rennen": "1183280"
+ },
+ "1200165": {
+  "name": "Bruce Hellier",
+  "rennfarbe": "1591363",
+  "rennen": "1213782"
+ },
+ "7138940": {
+  "name": "Bärbel Schreiner-Bohlen",
+  "rennfarbe": "11985174",
+  "rennen": "1239889"
+ },
+ "1779433": {
+  "name": "Carde Ostermann-Richter",
+  "rennfarbe": "4689611",
+  "rennen": "1246948"
+ },
+ "1200230": {
+  "name": "Carlo von Wedekind",
+  "rennfarbe": "1591369",
+  "rennen": "1122423"
+ },
+ "28633023": {
+  "name": "Christoph Holschbach u.Thomas Krauth",
+  "rennfarbe": "25485745"
+ },
+ "1428368": {
+  "name": "Clarissa Hiddemann",
+  "rennfarbe": "12678263",
+  "rennen": "1233035"
+ },
+ "1434690": {
+  "name": "Darley Stud Management Co.Ltd./England",
+  "rennfarbe": "10281610",
+  "rennen": "1277059"
+ },
+ "1914375": {
+  "name": "Darley Stud Management SNC/England",
+  "status": "Farbbeleg offen"
+ },
+ "1203804": {
+  "name": "Dieter Joswich",
+  "rennfarbe": "1592195",
+  "rennen": "1193487"
+ },
+ "1203769": {
+  "name": "Dietmar Dreier",
+  "status": "Farbbeleg offen"
+ },
+ "1200299": {
+  "name": "Dr. Alajos L. Szemes",
+  "rennfarbe": "2459241",
+  "rennen": "1132839"
+ },
+ "1204100": {
+  "name": "Eduard Staude",
+  "status": "Farbbeleg offen"
+ },
+ "1200810": {
+  "name": "Elisabeth Arras-Erben",
+  "rennfarbe": "2722291",
+  "rennen": "1142570"
+ },
+ "1200554": {
+  "name": "Friedhelm Sackers",
+  "rennfarbe": "2436878",
+  "rennen": "1123735"
+ },
+ "1203108": {
+  "name": "Gainsborough Stud Management Ltd.",
+  "rennfarbe": "1592700",
+  "rennen": "1134633"
+ },
+ "1435688": {
+  "name": "Georg Baron von Ullmann",
+  "rennfarbe": "2459117",
+  "rennen": "1182650"
+ },
+ "1201556": {
+  "name": "Gerhard Sindermann",
+  "rennfarbe": "1591692",
+  "rennen": "1121932"
+ },
+ "1201587": {
+  "name": "Gerhard von Finck",
+  "rennfarbe": "7645769",
+  "rennen": "1122400"
+ },
+ "1201608": {
+  "name": "Gestüt Birkenmoor",
+  "rennfarbe": "1591486",
+  "rennen": "1135811"
+ },
+ "19056682": {
+  "name": "Gestüt Burg Eberstein u.Teruya Yoshida",
+  "rennfarbe": "19056683",
+  "rennen": "1260056"
+ },
+ "1206455": {
+  "name": "Gestüt Charlottenhof",
+  "rennfarbe": "1594741",
+  "rennen": "1133496"
+ },
+ "1201627": {
+  "name": "Gestüt Erlengrund",
+  "rennfarbe": "1594743",
+  "rennen": "1131287"
+ },
+ "1201640": {
+  "name": "Gestüt Fährhof_old",
+  "rennfarbe": "2653301",
+  "rennen": "1364189"
+ },
+ "1201653": {
+  "name": "Gestüt Hof Heidendom",
+  "rennfarbe": "1591963",
+  "rennen": "1173876"
+ },
+ "1201675": {
+  "name": "Gestüt Lechtal",
+  "rennfarbe": "1594749",
+  "rennen": "1187556"
+ },
+ "1201695": {
+  "name": "Gestüt Olympia",
+  "rennfarbe": "1593748",
+  "rennen": "1215660"
+ },
+ "1201696": {
+  "name": "Gestüt Ostenhof",
+  "rennfarbe": "1594751",
+  "rennen": "1134470"
+ },
+ "1428639": {
+  "name": "Gestüt Rietberg",
+  "rennfarbe": "1591370",
+  "rennen": "1241564"
+ },
+ "1201715": {
+  "name": "Gestüt Rodewald",
+  "rennfarbe": "1591497",
+  "rennen": "1200772"
+ },
+ "1201737": {
+  "name": "Gestüt Wiedingen",
+  "rennfarbe": "1591503",
+  "rennen": "1163472"
+ },
+ "8620451": {
+  "name": "Giovanni Martone",
+  "rennfarbe": "8625943",
+  "rennen": "1215018"
+ },
+ "24746397": {
+  "name": "Green C.R.E.A.M. Racing",
+  "rennfarbe": "22549223",
+  "rennen": "1291026"
+ },
+ "4169841": {
+  "name": "Guido Werner Hermann Schmitt",
+  "rennfarbe": "6994978",
+  "rennen": "1195071"
+ },
+ "3240821": {
+  "name": "Harald Kronseder",
+  "rennfarbe": "3236497",
+  "rennen": "1195134"
+ },
+ "28997514": {
+  "name": "Hedge Baumgarten Holschbach",
+  "rennfarbe": "29089457",
+  "rennen": "1305893"
+ },
+ "1200644": {
+  "name": "Helmut von Finck",
+  "rennfarbe": "2607145",
+  "rennen": "1122146"
+ },
+ "1677989": {
+  "name": "Hildegard Focke",
+  "rennfarbe": "8278750",
+  "rennen": "1192713"
+ },
+ "1206625": {
+  "name": "Hubert Hasler u.Alexander Pereira",
+  "rennfarbe": "1592708",
+  "rennen": "1129868"
+ },
+ "1867482": {
+  "name": "Hyperion Breeding",
+  "rennfarbe": "1867761",
+  "rennen": "1216716"
+ },
+ "1207188": {
+  "name": "Jacques Lamote",
+  "rennfarbe": "1740574",
+  "rennen": "1183222"
+ },
+ "1207317": {
+  "name": "Jean-Francois Gribomont/Frankreich",
+  "rennfarbe": "1900490",
+  "rennen": "1277248"
+ },
+ "1207121": {
+  "name": "Joachim Erhardt u.Johanna Schönwälder",
+  "rennfarbe": "1592276",
+  "rennen": "1181397"
+ },
+ "1446724": {
+  "name": "Jürgen Frey",
+  "rennfarbe": "1740223",
+  "rennen": "1243342"
+ },
+ "1207561": {
+  "name": "Karlheinz Franz Spieß",
+  "rennfarbe": "1740301",
+  "rennen": "1122052"
+ },
+ "1868606": {
+  "name": "Karlheinz Spieß u.Joachim Wilde",
+  "rennfarbe": "1869787",
+  "rennen": "1181847"
+ },
+ "1205306": {
+  "name": "Katharina Kremer u.Renate Lang",
+  "rennfarbe": "1592250",
+  "rennen": "1124725"
+ },
+ "1207398": {
+  "name": "Klaus Bert",
+  "rennfarbe": "1591971",
+  "rennen": "1163424"
+ },
+ "25814025": {
+  "name": "Lebeau Racing",
+  "rennfarbe": "25815254",
+  "rennen": "1319991"
+ },
+ "1207669": {
+  "name": "Lucien W.J.van der Meulen/Niederlande",
+  "rennfarbe": "5390998",
+  "rennen": "1259150"
+ },
+ "1205450": {
+  "name": "Margot Herbert",
+  "rennfarbe": "1591448",
+  "rennen": "1123744"
+ },
+ "1205551": {
+  "name": "Marion Gräfin von Stauffenberg u.Ursula Stoof",
+  "status": "Farbbeleg offen"
+ },
+ "18892607": {
+  "name": "Martin J.u.Lee A. Taylor/England",
+  "rennfarbe": "18904593",
+  "rennen": "1249631"
+ },
+ "1432509": {
+  "name": "Matthias Barth",
+  "rennfarbe": "3039903",
+  "rennen": "1253589"
+ },
+ "1202418": {
+  "name": "Max Garbinski u.Oskar Meirowitz",
+  "rennfarbe": "1593434",
+  "rennen": "1122180"
+ },
+ "1203208": {
+  "name": "NP Bloodstock Ltd.",
+  "rennfarbe": "1592925",
+  "rennen": "1240874"
+ },
+ "4237844": {
+  "name": "Nikolaus Kaloudis u.Reinhard Ubber",
+  "rennfarbe": "4255943",
+  "rennen": "1184047"
+ },
+ "14439355": {
+  "name": "PT. STABLE",
+  "rennfarbe": "14439410",
+  "rennen": "1247227"
+ },
+ "1204295": {
+  "name": "Prince Fahd Salman/England",
+  "beleg": "1991 · Generous · Dunkelgrün"
+ },
+ "19733052": {
+  "name": "Ramzan Akhmadovich Kadyrov",
+  "rennfarbe": "19826704",
+  "rennen": "1259149"
+ },
+ "20106571": {
+  "name": "Ramzan Kadyrov/Tschechien",
+  "rennfarbe": "19826704",
+  "rennen": "1259149"
+ },
+ "1205590": {
+  "name": "Regula Fopp-Heller u.Rudolf Fopp",
+  "rennfarbe": "1591995",
+  "rennen": "1122146"
+ },
+ "1208391": {
+  "name": "Reinhold Lockmann",
+  "rennfarbe": "1593874",
+  "rennen": "1122564"
+ },
+ "18738456": {
+  "name": "Rennstall EIVISSA GmbH",
+  "rennfarbe": "18185523",
+  "rennen": "1272249"
+ },
+ "14201779": {
+  "name": "Rupert Plersch",
+  "rennfarbe": "14209036",
+  "rennen": "1253713"
+ },
+ "1434591": {
+  "name": "Rüdiger Wassibauer",
+  "rennfarbe": "1592120",
+  "rennen": "1122455"
+ },
+ "17300248": {
+  "name": "Scuderia Raber",
+  "rennfarbe": "17300274",
+  "rennen": "1270935"
+ },
+ "21814387": {
+  "name": "Sheikh Abdullah bin Khalifa Al Thani/Frankreich",
+  "rennfarbe": "25645232"
+ },
+ "1208636": {
+  "name": "Sheikh Mohammed al Maktoum/Frankreich",
+  "beleg": "Europa · Weinrot mit weißen Ärmeln"
+ },
+ "1205808": {
+  "name": "Sonja Wewering",
+  "rennfarbe": "1594599",
+  "rennen": "1127174"
+ },
+ "1820486": {
+  "name": "Stall Alpenland",
+  "rennfarbe": "1877618",
+  "rennen": "1181556"
+ },
+ "1208734": {
+  "name": "Stall Alpenland/Schweiz",
+  "rennfarbe": "1877618",
+  "rennen": "1247357"
+ },
+ "18090026": {
+  "name": "Stall Am Alten Flies",
+  "rennfarbe": "1594534",
+  "rennen": "1265422"
+ },
+ "1208817": {
+  "name": "Stall Avantage",
+  "rennfarbe": "2725794",
+  "rennen": "1155205"
+ },
+ "1208879": {
+  "name": "Stall Bienwald",
+  "rennfarbe": "2795615",
+  "rennen": "1132875"
+ },
+ "1208883": {
+  "name": "Stall Biovita",
+  "rennfarbe": "1897768",
+  "rennen": "1241372"
+ },
+ "1208896": {
+  "name": "Stall Blauer Reiter",
+  "rennfarbe": "1593407",
+  "rennen": "1154338"
+ },
+ "1208925": {
+  "name": "Stall Brandenburg",
+  "rennfarbe": "1592365",
+  "rennen": "1162434"
+ },
+ "15611746": {
+  "name": "Stall D'Angelo",
+  "rennfarbe": "15972095",
+  "rennen": "1266471"
+ },
+ "1209032": {
+  "name": "Stall DETAG",
+  "rennfarbe": "1592059",
+  "rennen": "1155411"
+ },
+ "3809869": {
+  "name": "Stall Emina",
+  "rennfarbe": "3809885",
+  "rennen": "1271652"
+ },
+ "1888476": {
+  "name": "Stall Florida",
+  "rennfarbe": "1888845",
+  "rennen": "1183972"
+ },
+ "1209271": {
+  "name": "Stall Granat",
+  "status": "Farbbeleg offen"
+ },
+ "2436033": {
+  "name": "Stall Haferkasten",
+  "rennfarbe": "2437359",
+  "rennen": "1181182"
+ },
+ "1209358": {
+  "name": "Stall Henrita/Schweiz",
+  "status": "Farbbeleg offen"
+ },
+ "1209400": {
+  "name": "Stall Hoppegarten",
+  "rennfarbe": "1591901",
+  "rennen": "1201731"
+ },
+ "1209426": {
+  "name": "Stall Imperator",
+  "rennfarbe": "1592265",
+  "rennen": "1184006"
+ },
+ "1209448": {
+  "name": "Stall JMB",
+  "rennfarbe": "1591967"
+ },
+ "1827504": {
+  "name": "Stall Jenny",
+  "rennfarbe": "1827507",
+  "rennen": "1252290"
+ },
+ "1209469": {
+  "name": "Stall Juka",
+  "rennfarbe": "2436829",
+  "rennen": "1259008"
+ },
+ "6040238": {
+  "name": "Stall Kings Brothers",
+  "rennfarbe": "6036060",
+  "rennen": "1233968"
+ },
+ "1209590": {
+  "name": "Stall Le Jardin",
+  "rennfarbe": "1594607",
+  "rennen": "1134512"
+ },
+ "11571113": {
+  "name": "Stall Lucky Stables International",
+  "rennfarbe": "11598481",
+  "rennen": "1232496"
+ },
+ "1209641": {
+  "name": "Stall Lustige Fünf",
+  "rennfarbe": "1592600",
+  "rennen": "1276164"
+ },
+ "2364487": {
+  "name": "Stall MAGRO",
+  "rennfarbe": "2364979",
+  "rennen": "1181811"
+ },
+ "1209662": {
+  "name": "Stall Mabrouk",
+  "rennfarbe": "1592083",
+  "rennen": "1153740"
+ },
+ "1209686": {
+  "name": "Stall Marcassargues",
+  "status": "Farbbeleg offen"
+ },
+ "1209711": {
+  "name": "Stall Meerbusch",
+  "rennfarbe": "1594125",
+  "rennen": "1254118"
+ },
+ "1209788": {
+  "name": "Stall Nercee",
+  "rennfarbe": "2722293",
+  "rennen": "1213520"
+ },
+ "1209789": {
+  "name": "Stall Nette",
+  "status": "Farbbeleg offen"
+ },
+ "1209811": {
+  "name": "Stall Nordpol",
+  "rennfarbe": "2607134",
+  "rennen": "1189559"
+ },
+ "6584001": {
+  "name": "Stall ORI",
+  "rennfarbe": "1594691",
+  "rennen": "1320025"
+ },
+ "1209860": {
+  "name": "Stall Ortelsburg",
+  "rennfarbe": "1592084",
+  "rennen": "1208133"
+ },
+ "1209998": {
+  "name": "Stall Reckendorf",
+  "rennfarbe": "1593554",
+  "rennen": "1309249"
+ },
+ "1210029": {
+  "name": "Stall Rheinwiese",
+  "rennfarbe": "2689260",
+  "rennen": "1137033"
+ },
+ "1210059": {
+  "name": "Stall Rosita",
+  "rennfarbe": "1592101",
+  "rennen": "1132638"
+ },
+ "5904758": {
+  "name": "Stall Schwindelfrei",
+  "rennfarbe": "5904860",
+  "rennen": "1240033"
+ },
+ "1210159": {
+  "name": "Stall Seseke",
+  "rennfarbe": "1591629",
+  "rennen": "1291817"
+ },
+ "1210160": {
+  "name": "Stall Sherpas",
+  "rennfarbe": "1591956",
+  "rennen": "1115952"
+ },
+ "1210206": {
+  "name": "Stall Sparenburg",
+  "rennfarbe": "1593557",
+  "rennen": "1232721"
+ },
+ "1210207": {
+  "name": "Stall Spartacus",
+  "rennfarbe": "2749413",
+  "rennen": "1149029"
+ },
+ "1210236": {
+  "name": "Stall Steigenberger",
+  "rennfarbe": "1591634",
+  "rennen": "1254255"
+ },
+ "9919198": {
+  "name": "Stall Tessie",
+  "rennfarbe": "4405631",
+  "rennen": "1207257"
+ },
+ "4450625": {
+  "name": "Stall Weissenstein",
+  "rennfarbe": "5166137",
+  "rennen": "1232505"
+ },
+ "1210461": {
+  "name": "Stall Wille",
+  "rennfarbe": "1594661",
+  "rennen": "1265958"
+ },
+ "4023435": {
+  "name": "Stall Zorbas",
+  "rennfarbe": "4044360",
+  "rennen": "1232709"
+ },
+ "27032056": {
+  "name": "Team Valor Internat.u.J.P.Zienkiewicz",
+  "rennfarbe": "27063212",
+  "rennen": "1301146"
+ },
+ "6849348": {
+  "name": "Turf Syndikat 2001",
+  "rennfarbe": "2561750",
+  "rennen": "1200843"
+ },
+ "13315113": {
+  "name": "Turf Syndikat 2006",
+  "rennfarbe": "1820113",
+  "rennen": "1214322"
+ },
+ "4505309": {
+  "name": "Turf Syndikat 99",
+  "rennfarbe": "1820113",
+  "rennen": "1183510"
+ },
+ "22704127": {
+  "name": "Valentin Bukhtoyarov u.Evgeny Kappushev",
+  "rennfarbe": "22637996",
+  "rennen": "1277240"
+ },
+ "1736298": {
+  "name": "Walter Hafen",
+  "rennfarbe": "1778775",
+  "rennen": "1143912"
+ },
+ "1784269": {
+  "name": "Walter Hafen u.Alexander Pereira",
+  "rennfarbe": "1784623",
+  "rennen": "1002884"
+ },
+ "32609514": {
+  "name": "Wanja Sören Oberhof u.Sebastian J.Weiss",
+  "rennfarbe": "17340957",
+  "rennen": "1341134"
+ },
+ "29915603": {
+  "name": "Westerberg/England",
+  "rennfarbe": "29950325",
+  "rennen": "1314687"
+ },
+ "1828523": {
+  "name": "Wiesenhof-Bloodstock",
+  "rennfarbe": "1921573",
+  "rennen": "1247898"
+ },
+ "1210924": {
+  "name": "Willy Bechmann",
+  "status": "Farbbeleg offen"
+ },
+ "17742842": {
+  "name": "mm racing",
+  "rennfarbe": "17742928",
+  "rennen": "1277084"
+ }
+}
