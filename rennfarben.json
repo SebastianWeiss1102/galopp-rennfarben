@@ -98024,14 +98024,18 @@
    "koerper_grund": "#304C50",
    "koerper_muster": "zickzackband",
    "koerper_zweit": "#FFFFFF",
-   "aermel_grund": "#304C50",
+   "aermel_grund": "#FFFFFF",
    "aermel_muster": "einfarbig",
-   "aermel_zweit": "#304C50",
-   "beschreibung": "navy, white zickzackband, navy sleeves",
+   "aermel_zweit": "#FFFFFF",
+   "beschreibung": "navy, white zickzackband, white sleeves, navy cap",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
     "Ibis Syndicate"
-   ]
+   ],
+   "kappe_grund": "#304C50",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#304C50",
+   "herkunft": "Offizielles HKJC-Seidenbild Brand K296 (racing.hkjc.com/racing/content/Images/RaceColor/K296.gif): dunkel teal-navy, weisses Zickzackband, weisse Aermel, navy Kappe; Renntagsfotos Hong Kong Derby 22.03.2026 (HKJC/Alex Evers, racingnews.co.nz) zeigen dieselben weissen Aermel (26.12.2026)"
   },
   "Vorlage K385.gif": {
    "koerper_grund": "#BE0101",
@@ -136696,6 +136700,21 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: Malibu Stakes 2026 Santa Anita (Ruler Of Law, Nr. 15), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Gainesway Stable & Andrew Rosen (Luster 2026)": {
+   "koerper_grund": "#35C49A",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#E3268F",
+   "aermel_grund": "#35C49A",
+   "aermel_muster": "diagonalstreifen",
+   "aermel_zweit": "#E3268F",
+   "kappe_grund": "#E3268F",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#E3268F",
+   "beschreibung": "emerald green, cerise sash, emerald green and cerise diagonal striped sleeves, cerise cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "King's Plate, Woodbine 15.08.2026 (Luster, John Velazquez, Nr. 1): zwei unabhaengige Renntagsfotos, Canadian Press/Frank Gunn (TSN) und Michael Burns/Woodbine (America's Best Racing), zeigen gruen mit Kirschrot-Schaerpe, gestreifte Aermel, Kirschrot-Kappe; die Seidenbilder von Sporting Life und Racing Post (braun, weisse Passe) wurden am Renntag nicht getragen (26.12.2026)"
   }
  },
  "pferde": {
