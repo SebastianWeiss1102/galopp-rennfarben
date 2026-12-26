@@ -29639,12 +29639,12 @@
    "status": "DRAWN_FROM_IMAGE"
   },
   "John P McManus": {
-   "koerper_grund": "#48825A",
+   "koerper_grund": "#0C9155",
    "koerper_muster": "querstreifen",
-   "koerper_zweit": "#E17545",
-   "aermel_grund": "#48825A",
+   "koerper_zweit": "#F96A15",
+   "aermel_grund": "#0C9155",
    "aermel_muster": "querstreifen",
-   "aermel_zweit": "#E17545",
+   "aermel_zweit": "#F96A15",
    "beschreibung": "green, orange querstreifen, green and orange querstreifen sleeves",
    "status": "DRAWN_FROM_IMAGE"
   },
