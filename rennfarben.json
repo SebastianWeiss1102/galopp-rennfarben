@@ -136715,6 +136715,667 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "King's Plate, Woodbine 15.08.2026 (Luster, John Velazquez, Nr. 1): zwei unabhaengige Renntagsfotos, Canadian Press/Frank Gunn (TSN) und Michael Burns/Woodbine (America's Best Racing), zeigen gruen mit Kirschrot-Schaerpe, gestreifte Aermel, Kirschrot-Kappe; die Seidenbilder von Sporting Life und Racing Post (braun, weisse Passe) wurden am Renntag nicht getragen (26.12.2026)"
+  },
+  "B. Sheerin": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#783232",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#783232",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, claret laengsstreifen; sleeves white, claret laengsstreifen"
+  },
+  "Barry Connell": {
+   "koerper_grund": "#F2E75A",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#1B2F4B",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, dark blue kreuzband r; sleeves yellow"
+  },
+  "Bronsan Racing": {
+   "koerper_grund": "#2F513C",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark green, white band; sleeves white"
+  },
+  "Buzzer Racing Syndicate": {
+   "koerper_grund": "#2B0A73",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#F8EA10",
+   "aermel_grund": "#2B0A73",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#F8EA10",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "purple, yellow epauletten; sleeves purple, yellow zwei armbaender"
+  },
+  "Cappucino Partnership": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "black, white rautenflaeche; sleeves yellow, white armbinde"
+  },
+  "Cheeky Pups Syndicate": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#38598A",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#F2E75A",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, yellow stern; sleeves royal blue, yellow unterarm"
+  },
+  "Colin Lynskey": {
+   "koerper_grund": "#7D0A10",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#0C9155",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "maroon, emerald green epauletten; sleeves white"
+  },
+  "Conor Kelly": {
+   "koerper_grund": "#E8101C",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#E8101C",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red, black stern; sleeves black, red unterarm"
+  },
+  "Conor McGlone": {
+   "koerper_grund": "#4A9060",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#4A9060",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "green, white acht sterne; sleeves green, white drei armsterne"
+  },
+  "David Bobbett": {
+   "koerper_grund": "#7B0F80",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "purple, black stern; sleeves black"
+  },
+  "EASYFIX": {
+   "koerper_grund": "#1B2F4B",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#8A3034",
+   "aermel_grund": "#1B2F4B",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark blue, claret grosskaro; sleeves dark blue"
+  },
+  "Final Reminder Syndicate": {
+   "koerper_grund": "#F2E75A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#B4D9E8",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#B4D9E8",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, light blue chevrons oben; sleeves yellow, light blue chevrons oben"
+  },
+  "Friendship Partnership": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#F4C8CC",
+   "aermel_grund": "#38598A",
+   "aermel_muster": "naht",
+   "aermel_zweit": "#F4C8CC",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, pink raute; sleeves royal blue, pink naht"
+  },
+  "Garristown Aintree Syndicate": {
+   "koerper_grund": "#B4D9E8",
+   "koerper_muster": "band",
+   "koerper_zweit": "#1B2F4B",
+   "aermel_grund": "#1B2F4B",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "light blue, dark blue band; sleeves dark blue"
+  },
+  "George Moore": {
+   "koerper_grund": "#2F513C",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark green, yellow grosskaro; sleeves white"
+  },
+  "Gerard Briody": {
+   "koerper_grund": "#07254A",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#FBF7DF",
+   "aermel_grund": "#07254A",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FBF7DF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark blue, cream acht punkte; sleeves dark blue, cream drei armpunkte"
+  },
+  "Gerard O'Leary": {
+   "koerper_grund": "#8067A2",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#8067A2",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "mauve; sleeves mauve"
+  },
+  "Gigginstown House Stud": {
+   "koerper_grund": "#7D0A10",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7D0A10",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "maroon, white stern; sleeves maroon, white armbinde"
+  },
+  "Go Nutz Racing Syndicate": {
+   "koerper_grund": "#E8101C",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#E8101C",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red; sleeves white, red unterarm"
+  },
+  "Goldman Racing Syndicate": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#38598A",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, white chevrons oben; sleeves royal blue, white drei armsterne"
+  },
+  "Graiglore Limited": {
+   "koerper_grund": "#0E5490",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#B4D9E8",
+   "aermel_grund": "#0E5490",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#B4D9E8",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, light blue chevrons oben; sleeves royal blue, light blue chevrons oben"
+  },
+  "Grancorof Syndicate": {
+   "koerper_grund": "#0E5490",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#F96A15",
+   "aermel_grund": "#0C9155",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, orange scheibe; sleeves emerald green"
+  },
+  "H O S Syndicate/OTI Racing": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F4C8CC",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, pink stern; sleeves white"
+  },
+  "Happy Gerries Syndicate": {
+   "koerper_grund": "#4A9060",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#2F513C",
+   "aermel_grund": "#DB4640",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "green, dark green acht punkte; sleeves red"
+  },
+  "High Spirits Racing Club": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#DB4640",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#F2E75A",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "black, red raute; sleeves black, yellow zwei armbaender"
+  },
+  "Hugo & Anne Kane": {
+   "koerper_grund": "#783232",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#B4D9E8",
+   "aermel_grund": "#B4D9E8",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#783232",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "claret, light blue stern; sleeves light blue, claret drei armsterne"
+  },
+  "It Gets Out Of Hand Syndicate": {
+   "koerper_grund": "#F8EA10",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#2B0A73",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#0E5490",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, purple quartiert; sleeves white, royal blue unterarm"
+  },
+  "J. Gibney": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#F4C8CC",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#F4C8CC",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "black, pink chevrons oben; sleeves black, pink armbinde"
+  },
+  "James Doran": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v",
+   "koerper_zweit": "#F8EA10",
+   "aermel_grund": "#0E5490",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#F8EA10",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, yellow v; sleeves royal blue, yellow chevrons oben"
+  },
+  "James F Dunne": {
+   "koerper_grund": "#403A72",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#9A9440",
+   "aermel_grund": "#403A72",
+   "aermel_muster": "naht",
+   "aermel_zweit": "#9A9440",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "purple, gold panelnaehte; sleeves purple, gold naht"
+  },
+  "James P Conway": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, white acht sterne; sleeves white"
+  },
+  "Jennifer Coyle & Brian P Whelan": {
+   "koerper_grund": "#2F513C",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark green, white v; sleeves white"
+  },
+  "John & Sabrina Daly": {
+   "koerper_grund": "#9B9B9B",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#E8101C",
+   "aermel_grund": "#9B9B9B",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "grey, red quartiert; sleeves grey"
+  },
+  "Jonathan Redmond": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "black, white stern; sleeves black"
+  },
+  "Joseph E Keeling": {
+   "koerper_grund": "#F2E75A",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#38598A",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, royal blue diabolo; sleeves yellow"
+  },
+  "Liam Queally": {
+   "koerper_grund": "#2F513C",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#A9D592",
+   "aermel_grund": "#A9D592",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark green, light green grosskaro; sleeves light green"
+  },
+  "Lucky In Life Syndicate": {
+   "koerper_grund": "#B4D9E8",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#B4D9E8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "light blue; sleeves light blue"
+  },
+  "Luke McMahon": {
+   "koerper_grund": "#403A72",
+   "koerper_muster": "v",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#403A72",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "purple, yellow v; sleeves purple"
+  },
+  "M. Anthony Murphy": {
+   "koerper_grund": "#1B2F4B",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#E27745",
+   "aermel_grund": "#B4D9E8",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#E27745",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark blue, orange epauletten; sleeves light blue, orange armbinde"
+  },
+  "M G Hogan & John Mahon": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#38598A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#38598A",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, royal blue acht sterne; sleeves white, royal blue armbinde"
+  },
+  "M. Stafford & Dan Kiely": {
+   "koerper_grund": "#F8EA10",
+   "koerper_muster": "kasten",
+   "koerper_zweit": "#E3A9A0",
+   "aermel_grund": "#F4C8CC",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, pink kasten; sleeves pink"
+  },
+  "Manifold & Fahy Partnership": {
+   "koerper_grund": "#0E5490",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F8EA10",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, yellow stern; sleeves white"
+  },
+  "Michael M O'Brien": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#38598A",
+   "aermel_grund": "#38598A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, royal blue acht sterne; sleeves royal blue"
+  },
+  "Michelle Doyle & Sean Barton": {
+   "koerper_grund": "#05452B",
+   "koerper_muster": "kasten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#05452B",
+   "aermel_muster": "naht",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark green, white kasten; sleeves dark green, white naht"
+  },
+  "Miss M A Masterson": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#2B9360",
+   "aermel_grund": "#2B9360",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, green rautenflaeche; sleeves green"
+  },
+  "Monabeg Investments Limited": {
+   "koerper_grund": "#07254A",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#F4C8CC",
+   "aermel_grund": "#07254A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark blue, pink epauletten; sleeves dark blue"
+  },
+  "Money For Jam Syndicate": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#38598A",
+   "aermel_grund": "#2F5E92",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "black, royal blue epauletten; sleeves royal blue"
+  },
+  "N D Kennelly": {
+   "koerper_grund": "#E27745",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#38598A",
+   "aermel_grund": "#E27745",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "orange, royal blue raute; sleeves orange"
+  },
+  "Niall Slevin & Cathal Slevin": {
+   "koerper_grund": "#E8101C",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#E8101C",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red, white stern; sleeves red, white zwei armbaender"
+  },
+  "Over The Sticks Syndicate": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#38598A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, yellow chevrons oben; sleeves royal blue"
+  },
+  "P. E. Collins": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "v",
+   "koerper_zweit": "#E8101C",
+   "aermel_grund": "#E8101C",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "black, red v; sleeves red"
+  },
+  "P. O'Rourke": {
+   "koerper_grund": "#30050F",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#F96A15",
+   "aermel_grund": "#30050F",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark maroon, orange scheibe; sleeves dark maroon"
+  },
+  "PIL Gallop": {
+   "koerper_grund": "#1B2F4B",
+   "koerper_muster": "kasten",
+   "koerper_zweit": "#DB4640",
+   "aermel_grund": "#DB4640",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark blue, red kasten; sleeves red"
+  },
+  "PNT Partnership": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#4A9060",
+   "aermel_grund": "#783232",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, green stern; sleeves claret"
+  },
+  "Patrick Hale": {
+   "koerper_grund": "#F2E75A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, black chevrons oben; sleeves yellow"
+  },
+  "Peter Lawlor": {
+   "koerper_grund": "#783232",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#783232",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "claret, white acht sterne; sleeves white, claret drei armsterne"
+  },
+  "Peter Trainor": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "querstreifen",
+   "koerper_zweit": "#4A9060",
+   "aermel_grund": "#4A9060",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, green querstreifen; sleeves green, white unterarm"
+  },
+  "R A Bartlett & J Carthy & Mrs Paul Shanahan": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#1B2F4B",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, dark blue rautenflaeche; sleeves white"
+  },
+  "Raymond McMahon": {
+   "koerper_grund": "#DB4640",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red, white kreuzbaender schmal; sleeves white"
+  },
+  "Robcour": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#F4C8CC",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "white, pink gespalten; sleeves black"
+  },
+  "S P O'Connor": {
+   "koerper_grund": "#F4C8CC",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#3E2E31",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#F4C8CC",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "pink; sleeves brown, pink unterarm"
+  },
+  "Sean & Bernardine Mulryan": {
+   "koerper_grund": "#1B2F4B",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#1B2F4B",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "dark blue, yellow streifen breit; sleeves dark blue"
+  },
+  "Sullivan Group Limited & P Crowley & Neill Hughes": {
+   "koerper_grund": "#E8101C",
+   "koerper_muster": "band",
+   "koerper_zweit": "#F4C8CC",
+   "aermel_grund": "#E8101C",
+   "aermel_muster": "band",
+   "aermel_zweit": "#F4C8CC",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red, pink band; sleeves red, pink band"
+  },
+  "Thomas Stafford": {
+   "koerper_grund": "#B4D9E8",
+   "koerper_muster": "kasten",
+   "koerper_zweit": "#07254A",
+   "aermel_grund": "#B4D9E8",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "light blue, dark blue kasten; sleeves light blue"
+  },
+  "Vincent Caldwell & Angela Shamoon & Mrs A Shamoon Ibgi": {
+   "koerper_grund": "#E27745",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#9B9B9B",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "orange; sleeves grey"
+  },
+  "Winning Chance Syndicate": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#38598A",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, white stern; sleeves white, royal blue drei armsterne"
+  },
+  "Mrs A M Daly": {
+   "koerper_grund": "#E27745",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#4A9060",
+   "aermel_grund": "#E27745",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "orange, green diabolo; sleeves orange"
+  },
+  "Mrs Derville Meade": {
+   "koerper_grund": "#F2E75A",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow; sleeves yellow"
+  },
+  "Mrs P Crampton & Oliver Crampton": {
+   "koerper_grund": "#38598A",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#38598A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "royal blue, yellow acht sterne; sleeves royal blue"
+  },
+  "Patricia Hogan": {
+   "koerper_grund": "#DB4640",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#B4D9E8",
+   "aermel_grund": "#DB4640",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red, light blue rautenflaeche; sleeves red"
+  },
+  "Mrs J Donnelly": {
+   "koerper_grund": "#F2E75A",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#F2E75A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "yellow, black grosskaro; sleeves yellow"
   }
  },
  "pferde": {
