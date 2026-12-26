@@ -137444,6 +137444,36 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "Sporting-Life-Seidenbild vom Renntag Prix de Diane 2026 (Diamond Necklace), Besitzer am Renntag Tabor/Smith/Magnier/Westerberg (26.12.2026)"
+  },
+  "Mrs John Magnier & Mrs Paul Shanahan (Even So 2020)": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#FEC8CB",
+   "kappe_grund": "#FEC8CB",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#FEC8CB",
+   "beschreibung": "pink, pink sleeves, pink cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Irish Oaks 2020 (Even So): Sporting-Life-Seidenbild vom Renntag rosa; Renntagsfoto Healy Racing (irishracing.com) mit Bildzeile 'Pink silks Colin Keane wins on Even So'; TDN: 'carried Susan Magnier's pink silks'; Rennvideo zeigt rosa Jacke (27.12.2026). Sky-Rennkarte 'Dark Blue' damit widerlegt"
+  },
+  "Gary Barber & St. Elias Stable (Military Time 2026)": {
+   "koerper_grund": "#1F6B55",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#1F6B55",
+   "aermel_grund": "#1F6B55",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FFFFFF",
+   "kappe_grund": "#1F6B55",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#1F6B55",
+   "beschreibung": "green, green sleeves, white armlets, green cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Prince of Wales Stakes 2026 (Military Time): Siegerfoto vom Renntag (Canadian Thoroughbred, Luke Edwards Media) zeigt Fraser Aebly in gruener Jacke mit weisser Armbinde und gruener Kappe mit weissem SE-Logo, also die Farben von St. Elias Stable; das Sporting-Life-Seidenbild (rosa, schwarzer Ring = Gary Barber) entspricht nicht dem Renntag (27.12.2026)"
   }
  },
  "pferde": {
