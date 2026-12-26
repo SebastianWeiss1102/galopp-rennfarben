@@ -1,5 +1,5 @@
 {
- "_stand": "2026-12-15",
+ "_stand": "2026-12-26",
  "_hinweis": "Die eine Trikot-Datenbank aller Galopp-Projekte. Je Besitzer die Zeichenangaben fuer trikot.py. Nichts von Hand ausserhalb dieses Repos pflegen.",
  "besitzer": {
   "Ms Julie White": {
@@ -136601,6 +136601,108 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "Sporting Life Ergebnis Hollywoodbets Cape Guineas, Kenilworth 16.12.2026 (Rain In France, L'Ormarins & Friends (Nom: Mrs G A Rupert)), Seidenbild vom Renntag https://www.sportinglife.com/images/silks/20261216ken144011.png; Zielfoto Sporting Post (Chase Liebenberg) zeigt dieselben Farben (25.12.2026)"
+  },
+  "Lnj Foxwoods And Nk Racing": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "chevrons",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#280070",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#FFFFFF",
+   "beschreibung": "purple, white chevrons, purple and white chevrons on sleeves, black cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: La Brea Stakes 2026 Santa Anita (Sneaky Good, Nr. 1), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Jr Ranch": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEFE00",
+   "beschreibung": "white, yellow V, white sleeves, yellow stars, white cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: La Brea Stakes 2026 Santa Anita (Mashallah, Nr. 5), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Julie Jensen": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#000000",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#000000",
+   "beschreibung": "purple, black diamond, purple sleeves, black diamonds, purple cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: La Brea Stakes 2026 Santa Anita (Kinzlee'scharisma, Nr. 6), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Richard Barton": {
+   "koerper_grund": "#FEE600",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#000000",
+   "aermel_muster": "einfarbig",
+   "beschreibung": "yellow, black sleeves, yellow cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: Malibu Stakes 2026 Santa Anita (Ocean Bear, Nr. 1), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Front Row Club Llc, Starlight Racing, Madaket Stables Llc, Stonestreet Stables Llc, Bashor Racing Llc, Determined Stables, Golconda Stable, Waves Edge Capital Llc And Donovan, Catherine": {
+   "koerper_grund": "#3FDFD0",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#3FDFD0",
+   "aermel_muster": "einfarbig",
+   "beschreibung": "turquoise, pink hoop, turquoise sleeves and cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: Malibu Stakes 2026 Santa Anita (Litmus Test, Nr. 3), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Ciuffetelli, Albert, Brennan, Stephanie S , Shining Stables, Llc, Bag Racing Stables And Braverman, Paul": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "quer_gespalten",
+   "aermel_zweit": "#00FE00",
+   "beschreibung": "dark green, white diamond, white sleeves, light green lower sleeves, dark green cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: Malibu Stakes 2026 Santa Anita (Bravaro, Nr. 5), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Monfort, Charles, America's Pastime Stables, Bloom Racing Stable Llc (jeffrey Bloom) And Barker, Edwin S": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#000000",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#FFFFFF",
+   "beschreibung": "purple, black and white chevrons on sleeves, purple cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: Malibu Stakes 2026 Santa Anita (Rockies Balboa, Nr. 10), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "C T R Stables Llc (calvert)": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "wappen",
+   "koerper_zweit": "#BFBFBF",
+   "aermel_grund": "#000000",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#FEE600",
+   "beschreibung": "red, grey shield, black and yellow hooped sleeves, red cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: Malibu Stakes 2026 Santa Anita (Ruler Of Law, Nr. 15), Sporting-Life-Seidenbild der Rennkarte"
+  },
+  "Little Red Feather Racing, Sterling Stables Llc And Naify, Marsha": {
+   "koerper_grund": "#00007F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#00007F",
+   "aermel_muster": "einfarbig",
+   "beschreibung": "navy blue, navy blue sleeves and cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "G1Stars Ergebnis-Waechter 26.12.2026: American Oaks 2026 Santa Anita (Darya, Nr. 10), Sporting-Life-Seidenbild der Rennkarte"
   }
  },
  "pferde": {
