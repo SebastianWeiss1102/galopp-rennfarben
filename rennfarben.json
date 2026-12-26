@@ -137366,7 +137366,10 @@
    "aermel_grund": "#DB4640",
    "aermel_muster": "einfarbig",
    "status": "DRAWN_FROM_IMAGE",
-   "beschreibung": "red, light blue rautenflaeche; sleeves red"
+   "beschreibung": "red, light blue rautenflaeche; sleeves red",
+   "aliase": [
+    "Ms Patricia Hogan"
+   ]
   },
   "Mrs J Donnelly": {
    "koerper_grund": "#F2E75A",
