@@ -15220,17 +15220,21 @@
    "aliase": []
   },
   "Drakenstein Stud": {
-   "koerper_grund": "#82A6D7",
+   "koerper_grund": "#3032C5",
    "koerper_muster": "quadrat_rahmen",
    "koerper_zweit": "#FFFFFF",
-   "aermel_grund": "#82A6D7",
+   "aermel_grund": "#3032C5",
    "aermel_muster": "einfarbig",
-   "aermel_zweit": "#82A6D7",
-   "beschreibung": "aqua, white quadrat rahmen, aqua sleeves",
+   "aermel_zweit": "#3032C5",
+   "beschreibung": "royal blue, white hollow box, royal blue sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
     "Kia Ora Stud"
-   ]
+   ],
+   "kappe_grund": "#3032C5",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#3032C5",
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag Cape Guineas 2023 (Snow Pilot): royalblau mit weissem Rahmen; Sporting Post: 'all Drakenstein-blue finish' (26.12.2026). Vorher aqua"
   },
   "Dream Team One Racing Stable": {
    "koerper_grund": "#FFFFFF",
@@ -54857,27 +54861,35 @@
    "status": "DRAWN_FROM_IMAGE"
   },
   "Sheikh Hamdan bin Mohammed Al Maktoum": {
-   "koerper_grund": "#CCCCCC",
-   "koerper_muster": "einfarbig",
-   "aermel_grund": "#CCCCCC",
+   "koerper_grund": "#AFD7E5",
+   "koerper_muster": "panelnaehte",
+   "aermel_grund": "#AFD7E5",
    "aermel_muster": "einfarbig",
-   "koerper_zweit": "#CCCCCC",
-   "aermel_zweit": "#CCCCCC",
-   "beschreibung": "silver, silver sleeves",
-   "status": "DRAWN_FROM_IMAGE"
+   "koerper_zweit": "#1E2F6B",
+   "aermel_zweit": "#AFD7E5",
+   "beschreibung": "light blue, navy panel seams, light blue sleeves and cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "kappe_grund": "#AFD7E5",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#AFD7E5",
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag: UAE Oaks 2023 (Mimi Kakushi) und 2026 (Labwah); Renntagsfoto UAE Oaks 2026 (Dubai Racing Club bei OBS) zeigt silbrig-hellblau mit dunkelblauen Naehten (26.12.2026). Vorher silber"
   },
   "Sheikh Hamdan Bin Mohammed Al Maktoum": {
-   "koerper_grund": "#CCCCCC",
-   "koerper_muster": "einfarbig",
-   "aermel_grund": "#CCCCCC",
+   "koerper_grund": "#AFD7E5",
+   "koerper_muster": "panelnaehte",
+   "aermel_grund": "#AFD7E5",
    "aermel_muster": "einfarbig",
-   "koerper_zweit": "#CCCCCC",
-   "aermel_zweit": "#CCCCCC",
-   "beschreibung": "silver, silver sleeves",
+   "koerper_zweit": "#1E2F6B",
+   "aermel_zweit": "#AFD7E5",
+   "beschreibung": "light blue, navy panel seams, light blue sleeves and cap",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [
     "Sheikh Hamdan bin Mohammed al Maktoum"
-   ]
+   ],
+   "kappe_grund": "#AFD7E5",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#AFD7E5",
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag: UAE Oaks 2023 (Mimi Kakushi) und 2026 (Labwah); Renntagsfoto UAE Oaks 2026 (Dubai Racing Club bei OBS) zeigt silbrig-hellblau mit dunkelblauen Naehten (26.12.2026). Vorher silber"
   },
   "Sheikh Hamed Dalmook Al Maktoum": {
    "koerper_grund": "#ADD7E6",
@@ -99174,15 +99186,19 @@
    "aliase": []
   },
   "Westerberg": {
-   "koerper_grund": "#D4280F",
+   "koerper_grund": "#7F0000",
    "koerper_muster": "band",
-   "koerper_zweit": "#A7CDEB",
-   "aermel_grund": "#A7CDEB",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
    "aermel_muster": "einfarbig",
-   "aermel_zweit": "#A7CDEB",
-   "beschreibung": "red, lightblue band, lightblue sleeves",
+   "aermel_zweit": "#084E86",
+   "beschreibung": "maroon, royal blue band, royal blue sleeves, quartered cap",
    "status": "DRAWN_FROM_IMAGE",
-   "aliase": []
+   "aliase": [],
+   "kappe_grund": "#7F0000",
+   "kappe_muster": "quartiert",
+   "kappe_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag: Preis der Diana 2020 (Miss Yoda), Irish Derby 2024 (Los Angeles), St Leger 2024 (Jan Brueghel) zeigen alle maroon mit royalblauem Band und Aermeln; ebenso alle Westerberg-Partnerschaften hier (26.12.2026). Vorher rot mit hellblauem Band"
   },
   "Westerberg & Mrs Magnier & M Tabor & D Smith": {
    "koerper_grund": "#7F0000",
@@ -111891,15 +111907,19 @@
    "herkunft": "Racing Post Ergebnis 2023-02-25 (Splashout Cape Derby, See It Again), Seidenbild 267208, Besitzer am Renntag (03.11.2026)"
   },
   "R M Sewgoolam": {
-   "koerper_grund": "#FAB23D",
-   "koerper_muster": "einfarbig",
-   "aermel_grund": "#FAB23D",
-   "aermel_muster": "unterarm",
-   "aermel_zweit": "#3F89D0",
-   "beschreibung": "gold, gold sleeves, blue forearms",
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "v",
+   "aermel_grund": "#032642",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#032642",
+   "beschreibung": "orange, navy V, navy sleeves, orange cap",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
-   "herkunft": "Racing Post Ergebnis 2024-12-14 (Hollywoodbets Cape Guineas, One Stripe), Seidenbild 236405, Besitzer am Renntag (03.11.2026)"
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag Cape Guineas 2024 (One Stripe): orange mit dunkelblauem V und Aermeln; The Citizen 17.12.2024: Sewgoolams 'orange and dark blue silks' (26.12.2026). Vorher gold mit blauen Unterarmen",
+   "koerper_zweit": "#032642",
+   "kappe_grund": "#FD6611",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#FD6611"
   },
   "Steven Chetty": {
    "koerper_grund": "#BDD2C7",
@@ -137379,6 +137399,66 @@
    "aermel_muster": "einfarbig",
    "status": "DRAWN_FROM_IMAGE",
    "beschreibung": "yellow, black grosskaro; sleeves yellow"
+  },
+  "Drakenstein Stud (2022)": {
+   "koerper_grund": "#3032C5",
+   "koerper_muster": "streifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#3032C5",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#3032C5",
+   "kappe_grund": "#3032C5",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#3032C5",
+   "beschreibung": "royal blue, white stripe, royal blue sleeves",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag: Gauteng Fillies Guineas, Gauteng Guineas, SA Fillies Classic, SA Oaks und Cape Guineas 2022 (Rain In Holland, Safe Passage, Charles Dickens) zeigen royalblau mit weissem Mittelstreifen (26.12.2026)"
+  },
+  "Yoshinari Yamamoto (Wonder Dean 2026)": {
+   "koerper_grund": "#F1CACC",
+   "koerper_muster": "rautenband",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F1CACC",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#FFFFFF",
+   "kappe_grund": "#F1CACC",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#F1CACC",
+   "beschreibung": "pink, white diamond band, pink sleeves with white diamonds, pink cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag UAE Derby 2026 (Wonder Dean); Renntagsfoto Dubai Racing Club/Liesl King (kentuckyderby.com) zeigt rosa Jacke und Aermel (26.12.2026)"
+  },
+  "Mrs John Magnier & Mrs Paul Shanahan (Even So 2020)": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#FEC8CB",
+   "kappe_grund": "#FEC8CB",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#FEC8CB",
+   "beschreibung": "pink, pink sleeves, pink cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag Irish Oaks 2020 (Even So), Besitzer am Renntag Mrs John Magnier & Mrs Paul Shanahan (26.12.2026)"
+  },
+  "Tabor/Smith/Magnier/Westerberg (Diamond Necklace 2026)": {
+   "koerper_grund": "#3D386D",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#3D386D",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#FFFFFF",
+   "kappe_grund": "#3D386D",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#3D386D",
+   "beschreibung": "dark purple-blue, white panel seams, purple-blue and white striped sleeves",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [],
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag Prix de Diane 2026 (Diamond Necklace), Besitzer am Renntag Tabor/Smith/Magnier/Westerberg (26.12.2026)"
   }
  },
  "pferde": {
