@@ -42668,14 +42668,14 @@
    "aliase": []
   },
   "Mrs Audrey Turley": {
-   "koerper_grund": "#FEFE00",
+   "koerper_grund": "#3E2E31",
    "koerper_muster": "quartiert",
-   "aermel_grund": "#FEFE00",
-   "aermel_muster": "quer_gespalten",
-   "koerper_zweit": "#33000D",
-   "aermel_zweit": "#32000D",
-   "beschreibung": "yellow, black quartiert, yellow and black quer gespalten sleeves",
+   "koerper_zweit": "#F2E75A",
+   "aermel_grund": "#3E2E31",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#F2E75A",
    "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "brown and yellow quartered; sleeves brown, yellow lower half",
    "aliase": []
   },
   "Mrs B V Sangster & Mrs John Magnier": {
@@ -50343,14 +50343,14 @@
    "aliase": []
   },
   "Ray Grehan": {
-   "koerper_grund": "#7F0000",
-   "koerper_muster": "naht",
-   "koerper_zweit": "#FFFFFF",
-   "aermel_grund": "#7F0000",
-   "aermel_muster": "laengsstreifen",
+   "koerper_grund": "#783232",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#E8E2E2",
+   "aermel_grund": "#783232",
+   "aermel_muster": "aermelstreifen_paar",
    "aermel_zweit": "#FFFFFF",
-   "beschreibung": "maroon, white naht, maroon and white laengsstreifen sleeves",
    "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "maroon, white seams; sleeves maroon, white stripes",
    "aliase": []
   },
   "Raydelz Stable": {
@@ -137263,13 +137263,13 @@
   },
   "Peter Trainor": {
    "koerper_grund": "#FFFFFF",
-   "koerper_muster": "querstreifen",
+   "koerper_muster": "drei_baender",
    "koerper_zweit": "#4A9060",
    "aermel_grund": "#4A9060",
    "aermel_muster": "unterarm",
    "aermel_zweit": "#FFFFFF",
    "status": "DRAWN_FROM_IMAGE",
-   "beschreibung": "white, green querstreifen; sleeves green, white unterarm"
+   "beschreibung": "white, three green hoops; sleeves green, white lower half"
   },
   "R A Bartlett & J Carthy & Mrs Paul Shanahan": {
    "koerper_grund": "#FFFFFF",
@@ -137474,6 +137474,16 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "Prince of Wales Stakes 2026 (Military Time): Siegerfoto vom Renntag (Canadian Thoroughbred, Luke Edwards Media) zeigt Fraser Aebly in gruener Jacke mit weisser Armbinde und gruener Kappe mit weissem SE-Logo, also die Farben von St. Elias Stable; das Sporting-Life-Seidenbild (rosa, schwarzer Ring = Gary Barber) entspricht nicht dem Renntag (27.12.2026)"
+  },
+  "Dan Kiely": {
+   "koerper_grund": "#DB4640",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F4C8CC",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#DB4640",
+   "status": "DRAWN_FROM_IMAGE",
+   "beschreibung": "red, white stars; sleeves pink, red stars"
   }
  },
  "pferde": {
