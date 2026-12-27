@@ -113,6 +113,13 @@ def muster(art, teil, grund, zweit, dritt=None):
             for i,yy in enumerate([20,38,56,74,92]):
                 for xx in ([34,67] if i%2==0 else [50.5]):
                     aus.append(_stern(xx,yy,10.6,z))
+    elif art == "aermelnaehte":                    # seams: feine Linie nah an beiden Raendern des Aermels (28.12.2026)
+        if teil != "koerper":
+            for x0, x1 in ((16.4, 4.6), (24.0, 13.8)):
+                aus.append("<path d='M%.1f,17 L%.1f,102' stroke='%s' stroke-width='1.7' fill='none'/>" % (101 - x0 if teil == "arm_r" else x0, 101 - x1 if teil == "arm_r" else x1, z))
+    elif art == "aermel_verschieden":              # halved, sleeves reversed: linker Aermel Grundfarbe, rechter Zweitfarbe (28.12.2026)
+        if teil == "arm_r":
+            aus.append(_rect(x - 2, y - 6, b + 4, h + 12, z))
     elif art == "aermelstreifen_paar":
         for xx in [17.6,24.3]:
             coords=[(xx-1.6,16),(xx+1.6,16),(xx-10,104),(xx-13.2,104)]
@@ -496,6 +503,10 @@ def muster(art, teil, grund, zweit, dritt=None):
             r = b * (0.13 if art.endswith("ro") else 0.11)
             for cx, cy in lage:
                 aus.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s'/>" % (x + b * cx, y + h * cy, r, z))
+    elif art == "drei_scheiben_gross":             # drei grosse Scheiben von rechts oben nach links unten (28.12.2026)
+        if teil == "koerper":
+            for cx, cy in ((0.74, 0.24), (0.49, 0.5), (0.24, 0.76)):
+                aus.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s'/>" % (x + b * cx, y + h * cy, b * 0.18, z))
     elif art == "diabolo":                         # Sanduhr: Dreiecke oben und unten
         cx = 14.5 if teil == "arm_l" else 86.5 if teil == "arm_r" else x + b / 2.0
         ym = y + h * 0.5
