@@ -138566,6 +138566,625 @@
    "aermel_muster": "drei_armsterne",
    "aermel_zweit": "#90EE90",
    "status": "DRAWN_FROM_IMAGE"
+  },
+  "Aloga Stables Limited & Darragh Kenny": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "lange_epauletten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Always Optimists Syndicate": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#90EE90",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Alymer Stud": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FD6611",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Anna Stokes": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "quer_gespalten",
+   "aermel_zweit": "#FA0017",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ardyk Ltd": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#084E86",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Arkenvale Limited": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Barry Logan": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#7F7F7F",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Byrnes Bloodstock Limited": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#004529",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C O'Loan": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#1A1A1A",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "CDL Racing Limited": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEFE00",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Clady Bar Syndicate": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#1A1A1A",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "D Casey": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#004529",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#FEFE00",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "David L'Estrange": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#008D53",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Dean Gordon": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#33000D",
+   "aermel_grund": "#F4F4D0",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#33000D",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Declan O'Keeffe": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FEFE00",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Derek Kierans": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#1A1A1A",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Diamond Racing Syndicate": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#FA0017",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Donncha Duggan": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#FA0017",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Edward Cawley": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#7F0000",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#008D53",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Edward Hartnett": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Envirogreen Housing Services Ltd": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#008D53",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "F A McNulty": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#280070",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Francis Mangan": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "G McGurgan": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Homely Equines Ltd": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "band",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#032642",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J J Leckey": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J J Leckey/Donal P Keane/Business As Usual Syndicate": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "James M Flaherty": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FA0017",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "James W Power": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Jodmart Construction Ltd": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John A O'Meara": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John C Byrne": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#008D53",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John Devane Plant Services Ltd": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John J Brennan & David Flynn": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#280070",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John O'Shea & JD Partnership": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John P Bowe": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John P Bowe & Michael J Bowe": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Kate Costello & Brothers Syndicate": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Keep The Faith Bloodstock Limited": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "quer_gespalten",
+   "aermel_zweit": "#032642",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Keepthehighballslow Syndicate": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Kevin McNamee & Manorplace Limited & Vincent Casey & Frank G Doran": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Liam Hackett": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M K Flannery": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Malcolm C Denmark": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Martin F Murphy & F Harty": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FA0017",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Matt Fitzgerald": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "v",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "McGlone Brothers Partnership": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Michael J McDonagh": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Michael Joyce & T G Kelly & Michael G McDermott & Pat Doyle": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "saltire",
+   "aermel_zweit": "#F4F4D0",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Micheal Healy": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#7F0000",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#7F0000",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Molly Willis & Paul Willis": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#032642",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#ADD7E6",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs H O'Toole": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#7F0000",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Mary Tyner": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs T S Gunn": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ms G C Murphy": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Oliver Barden": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Out of the Wind Into the Sun Syndicate": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Patrick McInerney": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Prof Caroline Tisdall": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#F4F4D0",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "R A Browne": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Racing Royalty Syndicate": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Rory F Larkin": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ros Na Farraige Syndicate": {
+   "koerper_grund": "#80669F",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#80669F",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Sean Joseph Allen": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Starting Fifteen Partnership": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "lange_epauletten",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#084E86",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "T J Doran": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FA0017",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Tadhg Moynihan": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Tim O'Driscoll & Barry Connell": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#90EE90",
+   "aermel_grund": "#90EE90",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Up The Bog Road Syndicate": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "W Deacon": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#00FE00",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Whacker's Clan Syndicate": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "lange_epauletten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#FFFFFF",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "William Horgan": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Young Mans Game Syndicate": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEFE00",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
@@ -138625,6 +139244,23 @@
    "herkunft": "Fantasy Galopp, Leopardstown 28.12.2026: Vorlage weicht vom Eintrag des gleichnamigen Besitzers ab",
    "koerper_zweit": "#FFFFFF",
    "aermel_zweit": "#FFFFFF"
+  },
+  "Sa Fureur": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Fantasy Galopp, Limerick 28.12.2026: Vorlage weicht vom Eintrag des Besitzers ab"
+  },
+  "Rokathir": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Fantasy Galopp, Limerick 28.12.2026: Vorlage weicht vom Eintrag des Besitzers ab"
   }
  }
 }
