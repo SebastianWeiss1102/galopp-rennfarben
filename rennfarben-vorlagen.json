@@ -4377,6 +4377,17 @@
    ],
    "pferd": "Baku",
    "svg_override": "zeichnungen/vorlagen/7519a35ab250.svg"
+  },
+  "64b55180edb6fd3ad55da129dde775b5": {
+   "besitzer": [
+    "Ecurie Denise"
+   ],
+   "pferd": "Matignon Leon",
+   "renntag": "2026-12-28",
+   "automatisch": true,
+   "sha256": "4e17805d000c29eecf0da258f7caf660079384b63d7237ba7e38221bc6bb6d6c",
+   "pw_owner_id": "2374198",
+   "svg_override": "zeichnungen/vorlagen/64b55180edb6fd3ad55da129dde775b5.svg"
   }
  }
 }
