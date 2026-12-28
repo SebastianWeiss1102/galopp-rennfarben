@@ -4388,6 +4388,61 @@
    "sha256": "4e17805d000c29eecf0da258f7caf660079384b63d7237ba7e38221bc6bb6d6c",
    "pw_owner_id": "2374198",
    "svg_override": "zeichnungen/vorlagen/64b55180edb6fd3ad55da129dde775b5.svg"
+  },
+  "e6e2beb806246bddc99667f572a652dc": {
+   "besitzer": [
+    "La Bloodstock"
+   ],
+   "pferd": "Best Looking",
+   "renntag": "2026-12-29",
+   "automatisch": true,
+   "sha256": "e0aaacd1b6d1a54e143df5aaaaa6d368bcf7b27835dbab4fb4ee28408daa8937",
+   "pw_owner_id": "3887643",
+   "svg_override": "zeichnungen/vorlagen/e6e2beb806246bddc99667f572a652dc.svg"
+  },
+  "faf012e5f7956f5adea6e12e201c78d3": {
+   "besitzer": [
+    "Scuderia Aichner Srl"
+   ],
+   "pferd": "Belle Etincelle",
+   "renntag": "2026-12-29",
+   "automatisch": true,
+   "sha256": "4af61c3fc3c24fdaaef4c51e46bd094d3d96492d2083c24300715145a0982248",
+   "pw_owner_id": "6215",
+   "svg_override": "zeichnungen/vorlagen/faf012e5f7956f5adea6e12e201c78d3.svg"
+  },
+  "a4751cd7a068f8e20e8b45496848fde8": {
+   "besitzer": [
+    "Ecurie Mg Boudot"
+   ],
+   "pferd": "Shazam",
+   "renntag": "2026-12-29",
+   "automatisch": true,
+   "sha256": "a16b00e6aadbc3f24b4a7c29e132f9d66d71d1ffe422c6d1daa3798cb05122ad",
+   "pw_owner_id": "4401251",
+   "svg_override": "zeichnungen/vorlagen/a4751cd7a068f8e20e8b45496848fde8.svg"
+  },
+  "747c0c941e4dbb90f8cf01c6202ed4fe": {
+   "besitzer": [
+    "A. Aurillon"
+   ],
+   "pferd": "Califano",
+   "renntag": "2026-12-29",
+   "automatisch": true,
+   "sha256": "db0fadf8d944df501d365b00fa2278aae4f6e80b6dadd71dcda1599248a1c038",
+   "pw_owner_id": "4272070",
+   "svg_override": "zeichnungen/vorlagen/747c0c941e4dbb90f8cf01c6202ed4fe.svg"
+  },
+  "21494eab84164d2c9fb11e433a2094f3": {
+   "besitzer": [
+    "E. Loungar"
+   ],
+   "pferd": "Elenka",
+   "renntag": "2026-12-29",
+   "automatisch": true,
+   "sha256": "9815ac50dc1554d917f61cad554f488c81c26544496fe2891f2cceb7f9e71c45",
+   "pw_owner_id": "599771",
+   "svg_override": "zeichnungen/vorlagen/21494eab84164d2c9fb11e433a2094f3.svg"
   }
  }
 }
