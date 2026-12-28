@@ -139185,6 +139185,24 @@
    "aermel_muster": "drei_armsterne",
    "aermel_zweit": "#FEFE00",
    "status": "DRAWN_FROM_IMAGE"
+  },
+  "Georgia E. Hofmann": {
+   "koerper_grund": "#F5CE30",
+   "koerper_muster": "harlekin",
+   "koerper_zweit": "#1F3F9E",
+   "aermel_grund": "#F5CE30",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#F5CE30",
+   "kappe_grund": "#F5CE30",
+   "kappe_muster": "einfarbig",
+   "kappe_zweit": "#F5CE30",
+   "beschreibung": "yellow and royal blue diamonds, yellow sleeves, yellow cap",
+   "status": "DRAWN_FROM_IMAGE",
+   "aliase": [
+    "Georgia Hofmann",
+    "Wycombe House Stud"
+   ],
+   "herkunft": "Renntagsfoto Coaching Club American Oaks 1993 (Sky Beauty, Mike Smith), Bob Coglianese/NYRA, americasbestracing.net (SkyBeautyHeroCcaOaksCoglianese.jpg): gelb-royalblau gerautete Jacke, gelbe Aermel, gelbe Kappe (28.12.2026)"
   }
  },
  "pferde": {
