@@ -4443,6 +4443,17 @@
    "sha256": "9815ac50dc1554d917f61cad554f488c81c26544496fe2891f2cceb7f9e71c45",
    "pw_owner_id": "599771",
    "svg_override": "zeichnungen/vorlagen/21494eab84164d2c9fb11e433a2094f3.svg"
+  },
+  "a918cd135531f90f068ed09cbb352c30": {
+   "besitzer": [
+    "C. C. Boutin"
+   ],
+   "pferd": "Itaewon",
+   "renntag": "2026-12-29",
+   "automatisch": true,
+   "sha256": "bdad3a8c9426c5134dc9d81afa9ab0aa9666bcf0de411d2d7593c776944ffe9b",
+   "pw_owner_id": "1449919",
+   "svg_override": "zeichnungen/vorlagen/a918cd135531f90f068ed09cbb352c30.svg"
   }
  }
 }
