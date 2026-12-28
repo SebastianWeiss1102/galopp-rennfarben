@@ -139232,7 +139232,7 @@
    "beschreibung": "pink, pink sleeves and cap",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
-   "herkunft": "Sporting-Life-Seidenbild vom Renntag Derby 2019 (Anthony Van Dyck): rosa (28.12.2026)"
+   "herkunft": "Sporting-Life-Seidenbild vom Renntag Derby 2019 (Anthony Van Dyck): rosa (28.12.2026); offizielle Godolphin-Rennkarte Derby 01.06.2019 (143821b.svg) ebenfalls rosa"
   },
   "Michael Dubb, Monomoy Stables, Elkstone Group & Bethlehem Stables (Monomoy Girl Kentucky Oaks 2018)": {
    "koerper_grund": "#7EF8D2",
@@ -139248,21 +139248,6 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "Sporting-Life-Seidenbild vom Renntag Kentucky Oaks 2018 (Monomoy Girl): mintgruen, rosa Rauten an den Aermeln (28.12.2026)"
-  },
-  "Stuart Grant, Michael Dubb & Monomoy Stables (Monomoy Girl Acorn 2018)": {
-   "koerper_grund": "#F8F800",
-   "koerper_muster": "einfarbig",
-   "koerper_zweit": "#F8F800",
-   "aermel_grund": "#F8F800",
-   "aermel_muster": "manschetten",
-   "aermel_zweit": "#F8C8C8",
-   "kappe_grund": "#F8C8C8",
-   "kappe_muster": "einfarbig",
-   "kappe_zweit": "#F8C8C8",
-   "beschreibung": "yellow, pink cuffs, pink cap (emblem not drawn)",
-   "status": "DRAWN_FROM_IMAGE",
-   "aliase": [],
-   "herkunft": "Sporting-Life-Seidenbild vom Renntag Acorn Stakes 2018 (Monomoy Girl): gelb mit Emblem, rosa Manschetten, rosa Kappe; Emblem nicht gezeichnet (28.12.2026)"
   },
   "Jaber Abdullah (Poetic Dream 2017)": {
    "koerper_grund": "#084880",
