@@ -134129,7 +134129,13 @@
    "herkunft": "ClassicWinners 14.12.2026: geprüfte Zeichnung aus dem Projekt übernommen"
   },
   "Ecurie Antonio Caro & Gerard Augustin-Normand": {
-   "beschreibung": "",
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "aermel_zweit": "#FFFFFF",
+   "beschreibung": "white, white sleeves",
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "svg_override": "zeichnungen/classicwinners/trikots-ecurie-antonio-caro-gerard-augustin-normand.svg",
