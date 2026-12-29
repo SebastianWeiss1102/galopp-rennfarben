@@ -139284,6 +139284,625 @@
    "status": "DRAWN_FROM_IMAGE",
    "aliase": [],
    "herkunft": "Renntagsfoto NZ Derby 07.03.2026 (Road To Paris, George Rooke, Startnummer 3), Kenton Wright/Race Images auf loveracing.nz (ROAD-TO-PARIS-KENTON-WRIGHT-RACE-IMAGES.jpg): royalblau-hellblau kariert mit gelben Linien, karierte Kappe mit gelbem Bommel (28.12.2026)"
+  },
+  "Baker, Ford, Hill & Northover": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Barbery, Mason And Banks": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ben Lund Racing Club": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Brocade Racing": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Brooks, Stewart & Vogt": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Clancy, Colthart, Spurway & Wells-burr": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#032642",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Dennis Driscoll & Partner": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Dorset Dames": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Firepool Racing I": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Foxhunters In Mind": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Friends Of Sylvie": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Frost, Galvin, Gregory & Oliver": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "GDM Partnership": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Goodall & Warwick-rogers": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Graeme Moore, Kate & Andrew Brooks": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Haley Securities Ltd": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Jimmy & Susie Wenman": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Kevan Leggett, Susan & John Waterworth": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "band",
+   "koerper_zweit": "#7F0000",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#7F0000",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Lewis Nettley Racing": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "McNeill Family & Mr Ian Dale": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Michael Rembaum & Michael Tuckey": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#004529",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Miss J Hosgood": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr & Mrs Norman": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#032642",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Alexander McGregor": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Browns Boys": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Dan Skelton": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#280070",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr G Firmager": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#90EE90",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr I M Lewis": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr J P Romans": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "rautenband",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr J Winfield": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Jack Hann": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr James Drummond": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr James Wilson": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr M R Chapman": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Nick Shutts": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr P J Hobbs": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr R G Whitehead": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Ron Watts": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "band",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Ryan G Chapman": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr T Boon, Mr C Budge & Mr W Dodd": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Willem Van Der Horst": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Janet Davies": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#004529",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs K M Pink": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Kate Kenyon & Mr James Wilson": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Lindy Ohare": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs R J Skan": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "saltire",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Rosemary Gasson": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ms G Howell": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ms Jane Southall": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#FBF7DF",
+   "aermel_grund": "#032642",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#FBF7DF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Nick Case & Richard Light": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Olbg Racing (pass The Buck)": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Owners Group 120": {
+   "koerper_grund": "#80669F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#80669F",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ringstone Stud And Farm": {
+   "koerper_grund": "#7F7F7F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#7F7F7F",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Savvy Stellar Syndicate": {
+   "koerper_grund": "#80669F",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#80669F",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Spice Up Your Life": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Sue Howell": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Brooks & Stewart Families": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Cheeky Pups": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Chris Honour Racing Club": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Vintners": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Wayward Pilgrims": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Treasure Hunters": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Trixothetrade Partnership": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "rautenband",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Troika Racing": {
+   "koerper_grund": "#7F7F7F",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#7F7F7F",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "West Buckland Bloodstock Ltd": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
@@ -139360,6 +139979,24 @@
    "aermel_grund": "#ADD7E6",
    "aermel_muster": "einfarbig",
    "herkunft": "Fantasy Galopp, Limerick 28.12.2026: Vorlage weicht vom Eintrag des Besitzers ab"
+  },
+  "Havefunontherun": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#032642",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Fantasy Galopp, Taunton 30.12.2026: Vorlage weicht vom Eintrag des Besitzers ab"
+  },
+  "Super Saint": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#280070",
+   "herkunft": "Fantasy Galopp, Taunton 30.12.2026: Vorlage weicht vom Eintrag des Besitzers ab"
   }
  }
 }
