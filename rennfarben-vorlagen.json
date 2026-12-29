@@ -4454,6 +4454,17 @@
    "sha256": "bdad3a8c9426c5134dc9d81afa9ab0aa9666bcf0de411d2d7593c776944ffe9b",
    "pw_owner_id": "1449919",
    "svg_override": "zeichnungen/vorlagen/a918cd135531f90f068ed09cbb352c30.svg"
+  },
+  "a84caefad172e557f9c2f34c5fd004b1": {
+   "besitzer": [
+    "G. Schmidt"
+   ],
+   "pferd": "Strike",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "15511a3142f4b4655e2045ce399418a20db8322433649d9c27eea4b4ef818150",
+   "pw_owner_id": "990797",
+   "svg_override": "zeichnungen/vorlagen/a84caefad172e557f9c2f34c5fd004b1.svg"
   }
  }
 }
