@@ -139903,6 +139903,664 @@
    "aermel_muster": "einfarbig",
    "herkunft": "Sporting-Life-Seidenbild Taunton 30.12.2026 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE"
+  },
+  "A Jesus / P Poncelet": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "A Weyrauch / F Janorschke": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "weltkugel_ringe",
+   "koerper_zweit": "#0A1A70",
+   "koerper_dritt": "#4650C8",
+   "aermel_grund": "#0A1A70",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "A. Falk": {
+   "koerper_grund": "#FDAAFB",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#9BDC38",
+   "aermel_grund": "#FDAAFB",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FEF200",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "A. Heyne": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "giraffe",
+   "koerper_zweit": "#2F9139",
+   "aermel_grund": "#114A18",
+   "aermel_muster": "schraeg_geteilt_band",
+   "aermel_zweit": "#2F9139",
+   "aermel_dritt": "#FFFFFF",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "A. Lacour": {
+   "koerper_grund": "#FEF200",
+   "koerper_muster": "sternbesatz_gross",
+   "koerper_zweit": "#2F9139",
+   "aermel_grund": "#FEF200",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "A. Thierry/Ec Laurent Querou": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#FEF200",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "B. Beruben": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "sternbesatz_gross",
+   "koerper_zweit": "#D4A463",
+   "aermel_grund": "#D4A463",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "B. Jacques": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#0A1A70",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#0A1A70",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Barande Barbe": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#9CCBFA",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#0A1A70",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Capocasale": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#F5141E",
+   "aermel_grund": "#2F9139",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Head": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#0A1A70",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Mouly": {
+   "koerper_grund": "#938A8A",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FDAAFB",
+   "aermel_grund": "#FDAAFB",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Poupard": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#9CCBFA",
+   "aermel_grund": "#9CCBFA",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Vaitilingon/Haras De Cisai": {
+   "koerper_grund": "#F5141E",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEF200",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C. Zass": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#114A18",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Cga Budgett": {
+   "koerper_grund": "#FDAAFB",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#938A8A",
+   "aermel_grund": "#938A8A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Chamallouis Sarl": {
+   "koerper_grund": "#9CCBFA",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#9CCBFA",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "D. Artu": {
+   "koerper_grund": "#FE662B",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#2F9139",
+   "aermel_grund": "#FE662B",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#2F9139",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "D. Chaussonniere": {
+   "koerper_grund": "#114A18",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#938A8A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "D. Cunnington Jr": {
+   "koerper_grund": "#9BDC38",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#9BDC38",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "D. De Waele": {
+   "koerper_grund": "#FEF200",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#2F9139",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#2F9139",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "D. Guindon/M Hovelacque": {
+   "koerper_grund": "#FE662B",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#0A1A70",
+   "aermel_grund": "#FE662B",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Domaine Du Fenoir": {
+   "koerper_grund": "#114A18",
+   "koerper_muster": "band",
+   "koerper_zweit": "#8A3030",
+   "aermel_grund": "#8A3030",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ec M. Doineau/M Le Berre": {
+   "koerper_grund": "#8A3030",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#D4A463",
+   "aermel_grund": "#D4A463",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ecurie Du Sud": {
+   "koerper_grund": "#FE662B",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#1438E0",
+   "aermel_grund": "#FE662B",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ecurie Robba": {
+   "koerper_grund": "#D4A463",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#8A3030",
+   "aermel_grund": "#8A3030",
+   "aermel_muster": "raute",
+   "aermel_zweit": "#D4A463",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "kragen_grund": "#8A3030"
+  },
+  "Ecurie Trident Racing": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#0A1A70",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "F. Bellemere": {
+   "koerper_grund": "#9CCBFA",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FE662B",
+   "aermel_grund": "#9CCBFA",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FE662B",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "G. D' Arexy": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#8A3030",
+   "aermel_grund": "#8A3030",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "G. Gadbled": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FDAAFB",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#FDAAFB",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "G. Marmorat/A. Fouassier": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#D4A463",
+   "aermel_grund": "#0A1A70",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "G. Schmidt": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "sternbesatz_gross",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "H. Hayoun": {
+   "koerper_grund": "#114A18",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FE662B",
+   "aermel_grund": "#FE662B",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "H. Mennessier Martinez": {
+   "koerper_grund": "#FDAAFB",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#9BDC38",
+   "aermel_grund": "#FDAAFB",
+   "aermel_muster": "raute",
+   "aermel_zweit": "#9BDC38",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Haras De Beauvoir": {
+   "koerper_grund": "#2F9139",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Haras Des Sablonnets": {
+   "koerper_grund": "#CDCDCD",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#CDCDCD",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J. Bourgeais": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#9384BC",
+   "aermel_grund": "#9384BC",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J. Le Stang": {
+   "koerper_grund": "#660099",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#D4A463",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#660099",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J. Mahiques": {
+   "koerper_grund": "#8A3030",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#FE662B",
+   "aermel_grund": "#FE662B",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J. Mc Nally": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J. N. Temam": {
+   "koerper_grund": "#660099",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FE662B",
+   "aermel_grund": "#660099",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "J. P. Menville/Ecurie Galaxy Ii": {
+   "koerper_grund": "#FE662B",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Jl Guillerm": {
+   "koerper_grund": "#FEF200",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#2F9139",
+   "aermel_grund": "#FEF200",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Jpmd Racing/Lebrun Racing/Annet": {
+   "koerper_grund": "#D4A463",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FDAAFB",
+   "aermel_grund": "#D4A463",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Jv Toux": {
+   "koerper_grund": "#660099",
+   "koerper_muster": "kasten",
+   "koerper_zweit": "#FDAAFB",
+   "aermel_grund": "#660099",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FDAAFB",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "L. Guilloux": {
+   "koerper_grund": "#F5141E",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#1438E0",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "L. Sarova": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#1438E0",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#1438E0",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ladritta Srl/A Botti": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FE662B",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEF200",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Lugdunum Racing 3": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M. E. Kisber/A Botti": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "scheibe_ring",
+   "koerper_zweit": "#FFFFFF",
+   "koerper_dritt": "#F5141E",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M. Jan": {
+   "koerper_grund": "#F5141E",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M. Labeur": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FDAAFB",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FDAAFB",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M. Lebas": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#F5141E",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "chevrons_oben",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M. M. Rulec": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#F5141E",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "M. Serre": {
+   "koerper_grund": "#9CCBFA",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#0A1A70",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mc Sweeney": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#F5141E",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "P. Montauban Van Swijndregt": {
+   "koerper_grund": "#8E0057",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#8E0057",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ph Desbois": {
+   "koerper_grund": "#2F9139",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FEF200",
+   "aermel_grund": "#2F9139",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "R. Philippon": {
+   "koerper_grund": "#9BDC38",
+   "koerper_muster": "zwei_streifen_breit",
+   "koerper_zweit": "#114A18",
+   "aermel_grund": "#114A18",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "R. Shepard": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#2F9139",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#2F9139",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "R. Zielinski": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FEF200",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#0A1A70",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Rob Rob Collet": {
+   "koerper_grund": "#FEF200",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FEF200",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "S. Aknin": {
+   "koerper_grund": "#660099",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#FEF200",
+   "aermel_grund": "#660099",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "S. Molks": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "hundekopf",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "unterarm_winkel",
+   "aermel_zweit": "#0A1A70",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Sarl Groupe Kr": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "sternbesatz_gross",
+   "koerper_zweit": "#D4A463",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#D4A463",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Sc Thierry Pigeon": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Scea Haras Des Poiriers": {
+   "koerper_grund": "#9CCBFA",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#9CCBFA",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Sl Born": {
+   "koerper_grund": "#F5141E",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#FE662B",
+   "aermel_grund": "#F5141E",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Stall 13": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#F5141E",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#F5141E",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "T. Ravier/Ec Bonardel/P Filliat": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#FE662B",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Gentleman'S Stable": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#114A18",
+   "aermel_grund": "#0A1A70",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
@@ -139997,6 +140655,115 @@
    "aermel_muster": "armbinde",
    "aermel_zweit": "#280070",
    "herkunft": "Fantasy Galopp, Taunton 30.12.2026: Vorlage weicht vom Eintrag des Besitzers ab"
+  },
+  "Miss Retro": {
+   "koerper_grund": "#D4A463",
+   "koerper_muster": "diabolo_schaerpe",
+   "koerper_zweit": "#8A3030",
+   "koerper_dritt": "#FFFFFF",
+   "aermel_grund": "#8A3030",
+   "aermel_muster": "raute",
+   "aermel_zweit": "#D4A463",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "kragen_grund": "#8A3030"
+  },
+  "Olympic Goal": {
+   "koerper_grund": "#FEF200",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#114A18",
+   "aermel_grund": "#FEF200",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Fast Raaj": {
+   "koerper_grund": "#8A3030",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#8A3030",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Sun Rocket": {
+   "koerper_grund": "#0A1A70",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#0A1A70",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#F5141E",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "The Little Swan": {
+   "koerper_grund": "#8E0057",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#9CCBFA",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Sakura Belle": {
+   "koerper_grund": "#CDCDCD",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#0A1A70",
+   "aermel_grund": "#CDCDCD",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#0A1A70",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Tutto Bene": {
+   "koerper_grund": "#1438E0",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#1438E0",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Mia Julia": {
+   "koerper_grund": "#FDAAFB",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#660099",
+   "aermel_grund": "#938A8A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Bluff": {
+   "koerper_grund": "#FE662B",
+   "koerper_muster": "zwei_streifen_breit",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Beetlejuice": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#F5141E",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Dorianello": {
+   "koerper_grund": "#FDAAFB",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#660099",
+   "aermel_grund": "#938A8A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)"
+  },
+  "Goway": {
+   "koerper_grund": "#938A8A",
+   "koerper_zweit": "#8E0057",
+   "aermel_grund": "#938A8A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#8E0057",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "koerper_muster": "streifen_breit"
+  },
+  "Cedrus": {
+   "koerper_grund": "#938A8A",
+   "koerper_zweit": "#8E0057",
+   "aermel_grund": "#938A8A",
+   "aermel_muster": "armbinde",
+   "aermel_zweit": "#8E0057",
+   "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
+   "koerper_muster": "streifen_breit_schaerpe",
+   "koerper_dritt": "#FEF200"
   }
  }
 }

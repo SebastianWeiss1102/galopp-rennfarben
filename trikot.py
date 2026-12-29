@@ -741,6 +741,37 @@ def muster(art, teil, grund, zweit, dritt=None):
             for i, fa in enumerate(("#E3202A", "#F47B20", "#F6E21B", "#1E9A3C", "#1F55A8", "#6A1B9A")):
                 aus.append("<path d='M%.1f,%.1f A40,40 0 0 1 %.1f,%.1f' stroke='%s' stroke-width='3.2' fill='none'/>" % (x + 8 + i * 3, y + h * 0.75, x + b + 4, y + 18 + i * 3, fa))
 
+    if art == "weltkugel_ringe":                 # zwei Ringe, davor eine Weltkugel mit Gitternetz (29.12.2026, Yes Or No)
+        if teil == "koerper":
+            cx, cy = x + b / 2.0, y + h * 0.45
+            for pos in (0.40, 0.68):
+                aus.append(_rect(x, y + h * pos, b, h * 0.08, z))
+            aus.append("<circle cx='%.1f' cy='%.1f' r='16' fill='%s'/>" % (cx, cy, dritt or z))
+            aus.append("<g fill='none' stroke='%s' stroke-width='0.9'><ellipse cx='%.1f' cy='%.1f' rx='7' ry='16'/><path d='M%.1f,%.1f h32 M%.1f,%.1f v32 M%.1f,%.1f h27 M%.1f,%.1f h27'/></g>" % (grund, cx, cy, cx - 16, cy, cx, cy - 16, cx - 13.5, cy - 8, cx - 13.5, cy + 8))
+    if art == "giraffe":                         # sitzende Giraffe, vereinfacht (29.12.2026, Hermes Wood)
+        if teil == "koerper":
+            aus.append("<path d='M33,66 L35,58 Q37,53 44,53 L51,53 L54,26 L53,22 L56,23 L57,20 L59,23 L67,26 L66,29 L60,30 L58,54 Q58,63 51,64 L50,69 L35,69 Z' fill='%s'/>" % z)
+    if art == "hundekopf":                       # Kopf eines Schaeferhunds nach links (29.12.2026, Boticelli)
+        if teil == "koerper":
+            aus.append("<path d='M31,63 L41,53 L44,37 L50,46 L55,45 L60,34 L64,50 L69,68 L58,80 L53,71 L46,70 L42,72 L34,70 Z' fill='%s'/>" % z)
+    if art == "scheibe_ring":                    # runde Plakette: Ring in Zweitfarbe, Mitte in Drittfarbe (29.12.2026, Colonel's Bling)
+        if teil == "koerper":
+            aus.append("<circle cx='%.1f' cy='%.1f' r='17' fill='%s'/><circle cx='%.1f' cy='%.1f' r='10.5' fill='%s'/>" % (x + b / 2.0, y + h * 0.45, z, x + b / 2.0, y + h * 0.45, dritt or z))
+    if art == "schraeg_geteilt_band":            # Aermel oben Grund, unten Zweitfarbe, dazwischen schraeger Streifen in Drittfarbe (29.12.2026)
+        aus.append(_poly([(x - 2, y + h * 0.62), (x + b + 2, y + h * 0.40), (x + b + 2, y + h + 2), (x - 2, y + h + 2)], z))
+        aus.append(_poly([(x - 2, y + h * 0.56), (x + b + 2, y + h * 0.34), (x + b + 2, y + h * 0.48), (x - 2, y + h * 0.70)], dritt or z))
+    if art == "unterarm_winkel":                 # Unterarm in Zweitfarbe, darueber ein Winkel (29.12.2026, Boticelli)
+        aus.append(_rect(x, y + h * 0.58, b, h * 0.44, z))
+        aus.append(_poly([(x, y + h * 0.42), (x + b / 2.0, y + h * 0.36), (x + b, y + h * 0.42), (x + b, y + h * 0.48), (x + b / 2.0, y + h * 0.42), (x, y + h * 0.48)], z))
+    if art == "diabolo_schaerpe":                # Sanduhr mit Schaerpe in Drittfarbe, linke Schulter zur rechten Huefte (29.12.2026, Miss Retro)
+        ym, cx = y + h * 0.5, x + b / 2.0
+        aus.append(_poly([(x - 2, y - 2), (x + b + 2, y - 2), (cx, ym)], z))
+        aus.append(_poly([(x - 2, y + h + 2), (x + b + 2, y + h + 2), (cx, ym)], z))
+        aus.append(_poly([(x - 2, y + 18), (x + 12, y + 3), (x + b + 2, y + h - 12), (x + b - 12, y + h + 3)], dritt or z))
+    if art == "streifen_breit_schaerpe":         # breiter Mittelstreifen mit Schaerpe in Drittfarbe (29.12.2026, E. Bernhardt)
+        aus.append(_rect(x + b * 0.34, y, b * 0.32, h, z))
+        aus.append(_poly([(x - 2, y + 18), (x + 12, y + 3), (x + b + 2, y + h - 12), (x + b - 12, y + h + 3)], dritt or z))
+
     return "".join(aus)
 
 
