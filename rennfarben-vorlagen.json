@@ -4465,6 +4465,83 @@
    "sha256": "15511a3142f4b4655e2045ce399418a20db8322433649d9c27eea4b4ef818150",
    "pw_owner_id": "990797",
    "svg_override": "zeichnungen/vorlagen/a84caefad172e557f9c2f34c5fd004b1.svg"
+  },
+  "51b919f5a475647e6d17dc01e36c966e": {
+   "besitzer": [
+    "Adelresort"
+   ],
+   "pferd": "Small Fires",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "c2b9fccd5d72ba79b578ce078174d1515b634593012cc542980764a9e1866d7c",
+   "pw_owner_id": "1132023",
+   "svg_override": "zeichnungen/vorlagen/51b919f5a475647e6d17dc01e36c966e.svg"
+  },
+  "64eed1aca6b7dbbc26f771bad694d8b4": {
+   "besitzer": [
+    "Pietsch Caroline"
+   ],
+   "pferd": "Sapristi",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "512ab125530a6aa5911d00644150cb36fb84eb17c05e60f7f24190adcc954116",
+   "pw_owner_id": "3968489",
+   "svg_override": "zeichnungen/vorlagen/64eed1aca6b7dbbc26f771bad694d8b4.svg"
+  },
+  "98645633aad5b44c01afee9f649502bf": {
+   "besitzer": [
+    "Raber Bernd"
+   ],
+   "pferd": "Takeo",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "2ca5a50709ba524bdd3fa8bf694d081276d0f7489579f03a3247e88f2fbdab56",
+   "pw_owner_id": "4474899",
+   "svg_override": "zeichnungen/vorlagen/98645633aad5b44c01afee9f649502bf.svg"
+  },
+  "2b8e8fd9db742030a74a0cc3765635cc": {
+   "besitzer": [
+    "Rennstall Schwarzer Maurer"
+   ],
+   "pferd": "Little Sam",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "23ec251fc2621846f1c6f36a918989300768fb17b2846e390deb42f1045a2e1d",
+   "pw_owner_id": "3786930",
+   "svg_override": "zeichnungen/vorlagen/2b8e8fd9db742030a74a0cc3765635cc.svg"
+  },
+  "3673d60cfdf9572c60592ed8fc46154f": {
+   "besitzer": [
+    "Gestut Haus Hahn"
+   ],
+   "pferd": "Wahrsager",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "aba199fdde1298587bb2495aabd4e5f7280affc1b40c5df0d9502b0799e4b0fb",
+   "pw_owner_id": "4200401",
+   "svg_override": "zeichnungen/vorlagen/3673d60cfdf9572c60592ed8fc46154f.svg"
+  },
+  "32146a1b5889ae6e0100a8e78ea8f88a": {
+   "besitzer": [
+    "Rennstall Blue Bellis"
+   ],
+   "pferd": "Belisaire",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "86975854580429502dc0223092f3edb944e47369c62bae6f247e024c04b932f2",
+   "pw_owner_id": "639880",
+   "svg_override": "zeichnungen/vorlagen/32146a1b5889ae6e0100a8e78ea8f88a.svg"
+  },
+  "ee3399410e4379425df9aac4190e3e0f": {
+   "besitzer": [
+    "Ecurie Crocodile"
+   ],
+   "pferd": "Zelina",
+   "renntag": "2026-12-30",
+   "automatisch": true,
+   "sha256": "7c10a4228bec0025b321cea9b63381dc7a53adf6beb354df46dfb32b4ed3a502",
+   "pw_owner_id": "3087039",
+   "svg_override": "zeichnungen/vorlagen/ee3399410e4379425df9aac4190e3e0f.svg"
   }
  }
 }
