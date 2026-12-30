@@ -140561,6 +140561,801 @@
    "aermel_muster": "einfarbig",
    "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE"
+  },
+  "A J Wall & Briton International": {
+   "koerper_grund": "#7F7F7F",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Allen & Monica Powley": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Anthony R Hunt & Joe & Sharon Tumilty": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Burns, P & M Morrall, Stokes & Wicks": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "C Bennett W Bennett And J Buckley": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#7F7F7F",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Christian Williams Racing Club": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Church Farm Racing": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "David Leon & James Devine": {
+   "koerper_grund": "#7F7F7F",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#032642",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Dl Adams, Ja Adams & G McPherson": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#032642",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Eventmasters Racing": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Exors Of The Late Brian Davies": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Fellowship Of The Rose Partnership 2": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ferguson, Geoghegan, Mason, McNeill": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Fgd Limited": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Fiona Alderson": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#280070",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#80669F",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Foxtrot Racing Bryan Mayoh Jon Beese": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Friends Of Ebony Horse Club": {
+   "koerper_grund": "#32000D",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Fwittery Racing": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Gemmell, Major & Brown": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Geri And The Pacemakers": {
+   "koerper_grund": "#32000D",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#32000D",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Gl Racing": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "band",
+   "koerper_zweit": "#90EE90",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Gold Cup Racing Club": {
+   "koerper_grund": "#90EE90",
+   "koerper_muster": "acht_punkte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#90EE90",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Here We Go Again": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Iddesleigh Racing Syndicate": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "scheibe",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Jopla Racing": {
+   "koerper_grund": "#90EE90",
+   "koerper_muster": "rautenflaeche",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#90EE90",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Katy Price Racing": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#032642",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Kingston Stud": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#032642",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Knowle Racing Stables Limited": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "L Cross, S Cross & J Fitzpatrick": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Lost In The Summer Wine": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Miss A B Hyde": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Miss R J Smith-maxwell": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Andrew F Sawyer": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Charlie & Mrs Julia Wilks": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#032642",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr D G Cram": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#80669F",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr D Pipe": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr David Kellett": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Iain Francis": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#280070",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr J McIver": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr J Tredwell": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Malcolm Olden": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Marcus Jordan": {
+   "koerper_grund": "#32000D",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#32000D",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Mark Rimell": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Mervyn Jones": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#032642",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Paul Waldron": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#032642",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr R Fanshawe": {
+   "koerper_grund": "#BC0032",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFF97F",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "kragen_grund": "#FFF97F"
+  },
+  "Mr Rupert Anton": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr S Mondair": {
+   "koerper_grund": "#90EE90",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr T G Leslie": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#7F7F7F",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr W Sissen": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs D Robinson Mrs&Mrs Livesey-van Dor": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Ellen Bate": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#032642",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs H E Rees": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs J Way": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Joy Maund-powell": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#280070",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs K Exall": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs P And Miss S Bailey": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#032642",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs S Bullock": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#90EE90",
+   "aermel_grund": "#90EE90",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Nick & Bo Wilson": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "band",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#032642",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Noel Fehily Racing Syndicate - Ski Lod": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Not One But Two": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Opd Group Limited": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Outlaws Racing": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Pant Y Gerdinen Equine Ltd": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Pant Y Gerdinen Equine Ltd And Partner": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Rathkenny Rogues": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#032642",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Richard Johnson Racing- Emiko": {
+   "koerper_grund": "#FFE600",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFE600",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Rocking Horse Racing": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Stockley And  Partners": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#032642",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The B Lucky Partnership": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Encore Partnership Ix": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#032642",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Fortune Hunters": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Jm Syndicate": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Laura Horsfall Racing Club": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Paradise Mob": {
+   "koerper_grund": "#7F7F7F",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Rocky Horrors": {
+   "koerper_grund": "#7F7F7F",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Sales Never Sleep Syndicate": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Stepping Stones Syndicate Iii": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Unspeakable Twelve": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Venetia Williams Racehorse Syndicate V": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#280070",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Welfordgolf Syndicate": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Winterfields Farm Ltd & Mr David Scott": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Young At Heart": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "aermelstreifen_paar",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
@@ -140764,6 +141559,27 @@
    "herkunft": "Vorlage Deauville 30.12.2026 (Fantasy Galopp)",
    "koerper_muster": "streifen_breit_schaerpe",
    "koerper_dritt": "#FEF200"
+  },
+  "Maxios Des Champs": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "McNeill Family & Stone Family"
+  },
+  "Sugar Road": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Ben Hughes"
   }
  }
 }
