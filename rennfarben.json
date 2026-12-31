@@ -141356,6 +141356,501 @@
    "aermel_zweit": "#084E86",
    "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE"
+  },
+  "Aisling Byrne & Brendan Cocoman": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Angel's Share": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Coates-smith Racing Lp": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#280070",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Dr Paul Kelly": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#032642",
+   "aermel_grund": "#032642",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Drinkwater Family & Cheltenham Boys": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Exors Of The Late Lady Cobham": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Folkham Stud Syndicate 2": {
+   "koerper_grund": "#F4F4D0",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#004529",
+   "aermel_grund": "#F4F4D0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Freshers Week Syndicate": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#004529",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Goodfellow And Lawson": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#280070",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Gun Dog Gin Limited": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#032642",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Hemmings Racing": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "quartiert",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Hercules Partnership": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Hine Law Racing Limited": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Holt, Macnabb, Robinson & Jeffrey": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "James Standen Racing - City Chief": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#7F7F7F",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Kennet Valley Syndicates Xii": {
+   "koerper_grund": "#00007F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#00007F",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Lady Dulverton": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mal Bloodstock Ltd": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Marbro Contracts,s Philpotts,dr Robins": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#280070",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#280070",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Matt & Sally Burford": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "McLeish And Partners": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "diabolo",
+   "koerper_zweit": "#7F0000",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "McNeill Family & Exors Of Late N Farre": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_baender",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mf Partnership": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Michael Davies And Peter Davies": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mighty Acorn Stables": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr & Mrs William Rucker": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Adrian Gillman": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Adrian Paterson": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Alan Harte": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr D Leverett": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#80669F",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr David Brace": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "kreuzbaender_schmal",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr G Treacy": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#032642",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr I G Thompson": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#032642",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr J Perriss": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Mickey Bowen": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr N A Twiston-Davies": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Oliver Ryan": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "dreieck_unten",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Robert Waley-Cohen": {
+   "koerper_grund": "#33000D",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Stephen Bough": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Diana L Whateley": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "band",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#032642",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs Kate Farmiloe & Upton House Stud": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs R M Serrell": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#FD6611",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Oakman Racing Club": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Palatinate Thoroughbred Racing Limited": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#280070",
+   "aermel_muster": "drei_armpunkte",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Paul Bowtell & Jonathan Shinton": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#032642",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#80669F",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Tell Your Friends": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Bellamy Partnership": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "band",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Cool Customers": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#280070",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Late Lady Cobham & Dauntsey Park": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "grosskaro",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Mustard": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#F4F4D0",
+   "aermel_grund": "#F4F4D0",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Oakley Partnership": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "kreuzband_r",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Youneverknow": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
@@ -141580,6 +142075,26 @@
    "herkunft": "Sporting-Life-Seidenbild Warwick 31.12.2026 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE",
    "besitzer": "Ben Hughes"
+  },
+  "Horantzau D'airy": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "drei_verbundene_rauten",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#280070",
+   "aermel_muster": "diabolo",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mr Jim Gill"
+  },
+  "Vendor": {
+   "koerper_grund": "#280070",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Paul Hancock"
   }
  }
 }

@@ -360,6 +360,9 @@ def muster(art, teil, grund, zweit, dritt=None):
     elif art == "dreieck":                         # triangle (Spitze oben)
         cx, cy = x + b / 2.0, y + h * 0.45
         aus.append(_poly([(cx, cy - 18), (cx + 17, cy + 13), (cx - 17, cy + 13)], z))
+    elif art == "dreieck_unten":                   # inverted triangle (Spitze unten)
+        cx, cy = x + b / 2.0, y + h * 0.45
+        aus.append(_poly([(cx, cy + 18), (cx + 19, cy - 12), (cx - 19, cy - 12)], z))
     elif art == "ring":                            # hollow disc
         aus.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='none' stroke='%s' stroke-width='3.2'/>" % (
             x + b / 2.0, y + h * 0.45, b * 0.27, z))
