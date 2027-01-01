@@ -4542,6 +4542,17 @@
    "sha256": "7c10a4228bec0025b321cea9b63381dc7a53adf6beb354df46dfb32b4ed3a502",
    "pw_owner_id": "3087039",
    "svg_override": "zeichnungen/vorlagen/ee3399410e4379425df9aac4190e3e0f.svg"
+  },
+  "e99af3f9fec0257669f41be5c8e7a110": {
+   "besitzer": [
+    "M. Motschmann"
+   ],
+   "pferd": "Bourbon Moon",
+   "renntag": "2027-01-02",
+   "automatisch": true,
+   "sha256": "5018b9d2534e4c5da9eeafe246ce081a873458723c54e73c230b286dc0aa37a1",
+   "pw_owner_id": "1403243",
+   "svg_override": "zeichnungen/vorlagen/e99af3f9fec0257669f41be5c8e7a110.svg"
   }
  }
 }
