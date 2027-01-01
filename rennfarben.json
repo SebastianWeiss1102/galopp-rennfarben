@@ -142095,6 +142095,129 @@
    "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE",
    "besitzer": "Paul Hancock"
+  },
+  "Alsebaran": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "flammen",
+   "koerper_zweit": "#EE1C25",
+   "aermel_grund": "#EE1C25",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Heinz D.Jarling"
+  },
+  "Miss Eagle": {
+   "koerper_grund": "#F78CD8",
+   "koerper_muster": "querstreifen",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#F78CD8",
+   "aermel_muster": "querstreifen",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Irene Neu"
+  },
+  "Powerstown": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "trillerpfeife",
+   "koerper_zweit": "#8C8C8C",
+   "aermel_grund": "#F0C818",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "R.Schulze u.T.Tönnies"
+  },
+  "Asalet": {
+   "koerper_grund": "#E8D3A0",
+   "koerper_muster": "loewenzeichen",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#111111",
+   "aermel_muster": "sterne",
+   "aermel_zweit": "#E8D3A0",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Serdal Dagci"
+  },
+  "Okiedokie": {
+   "koerper_grund": "#111111",
+   "koerper_muster": "wappen_schraeg",
+   "koerper_zweit": "#B4B4B4",
+   "aermel_grund": "#111111",
+   "aermel_muster": "armbinde_drei",
+   "aermel_zweit": "#B4B4B4",
+   "koerper_dritt": "#EE1C25",
+   "aermel_dritt": "#EE1C25",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Advokat"
+  },
+  "Tommorah": {
+   "koerper_grund": "#FF7A1E",
+   "koerper_muster": "schraeg_geteilt_schaerpe",
+   "koerper_zweit": "#2A86E8",
+   "aermel_grund": "#FF7A1E",
+   "aermel_muster": "aermel_halb_aussen",
+   "aermel_zweit": "#2A86E8",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Blue Sky"
+  },
+  "James Boy": {
+   "koerper_grund": "#FF7A1E",
+   "koerper_muster": "schraeg_geteilt_schaerpe",
+   "koerper_zweit": "#2A86E8",
+   "aermel_grund": "#FF7A1E",
+   "aermel_muster": "aermel_halb_aussen",
+   "aermel_zweit": "#2A86E8",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Blue Sky"
+  },
+  "Sergei's Boy": {
+   "koerper_grund": "#FF7A1E",
+   "koerper_muster": "schraeg_geteilt_schaerpe",
+   "koerper_zweit": "#2A86E8",
+   "aermel_grund": "#FF7A1E",
+   "aermel_muster": "aermel_halb_aussen",
+   "aermel_zweit": "#2A86E8",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Blue Sky"
+  },
+  "Deichgraf": {
+   "koerper_grund": "#00332F",
+   "koerper_muster": "krone",
+   "koerper_zweit": "#D8B800",
+   "aermel_grund": "#00332F",
+   "aermel_muster": "aermelstreifen",
+   "aermel_zweit": "#D8B800",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Golden Horse Racing"
+  },
+  "Jacquemontii": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "kreuzband_r2",
+   "koerper_zweit": "#111111",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "aermelstreifen_zwei",
+   "aermel_zweit": "#111111",
+   "koerper_dritt": "#F0C818",
+   "aermel_dritt": "#F0C818",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Turfparty"
+  },
+  "With Annie Luck": {
+   "koerper_grund": "#DADADA",
+   "koerper_muster": "hufeisen_rose",
+   "koerper_zweit": "#77776A",
+   "aermel_grund": "#F78CD8",
+   "aermel_muster": "einfarbig",
+   "koerper_dritt": "#F0509B",
+   "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Stall Hibiskus"
   }
  }
 }

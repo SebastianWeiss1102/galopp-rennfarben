@@ -775,6 +775,30 @@ def muster(art, teil, grund, zweit, dritt=None):
         aus.append(_rect(x + b * 0.34, y, b * 0.32, h, z))
         aus.append(_poly([(x - 2, y + 18), (x + 12, y + 3), (x + b + 2, y + h - 12), (x + b - 12, y + h + 3)], dritt or z))
 
+    # Dortmund 03.01.2027, nach den amtlichen Abbildungen von Deutscher Galopp
+    if art == "flammen" and teil == "koerper":   # Flamme auf der Brust
+        aus.append("<path d='M36,68 Q31,64 34,57 Q35,52 39,49 Q39,54 42,55 Q40,46 46,41 Q46,46 48,47 Q48,38 52,32 Q53,40 56,45 Q58,43 58,39 Q62,46 61,53 Q64,51 64,48 Q69,55 67,62 Q66,67 63,69 Q57,71 50,68 Q43,71 36,68 Z' fill='%s'/>" % z)
+    if art == "trillerpfeife" and teil == "koerper":   # Pfeife als Umriss
+        aus.append("<g fill='none' stroke='%s' stroke-width='2' stroke-linejoin='round'><path d='M36,42 L60,38 L62,46 L55,48 A11,11 0 1 1 38,53 Z'/><circle cx='47' cy='57' r='4.5'/></g>" % z)
+    if art == "loewenzeichen" and teil == "koerper":   # geschwungenes Sternzeichen
+        aus.append("<path d='M44,55 a4.5,4.5 0 1 1 1,-5 Q40,36 50,35 Q61,36 56,49 Q51,62 55,66 Q58,68 61,64' fill='none' stroke='%s' stroke-width='3.2' stroke-linecap='round'/>" % z)
+    if art == "wappen_schraeg" and teil == "koerper":  # Schild: oben zweit, schraeges Band dritt, unten blau
+        aus.append("<path d='M37,38 H63 V58 L50,69 L37,58 Z' fill='%s'/><path d='M37,38 L63,50 V60 L37,48 Z' fill='%s'/><path d='M37,48 L63,60 V58 L50,69 L37,58 Z' fill='#2A86E8'/>" % (z, d3))
+    if art == "armbinde_drei":                   # drei schmale Ringe: zweit, dritt, blau
+        for i, f in enumerate((z, d3, "#2A86E8")):
+            aus.append(_rect(x, y + h * (0.36 + i * 0.075), b, h * 0.077, f))
+    if art == "schraeg_geteilt_schaerpe":        # unten links zweit, darueber ein schmaler Streifen in zweit
+        aus.append(_poly([(x - 2, y + 14), (x + b + 2, y + h - 6), (x + b + 2, y + h + 4), (x - 2, y + h + 4)], z))
+        aus.append(_poly([(x + 2, y - 2), (x + b + 4, y + h - 24), (x + b + 4, y + h - 17), (x - 4, y + 1)], z))
+    if art == "aermel_halb_aussen" and teil != "koerper":  # aeussere Aermelhaelfte zweit
+        aus.append("<path d='M%s Z' fill='%s'/>" % ("19,14 L5.5,104 L-4,104 L-4,14" if teil == "arm_l" else "82,14 L95.5,104 L105,104 L105,14", z))
+    if art == "aermelstreifen_zwei" and teil != "koerper":  # zwei Streifen nebeneinander: aussen zweit, innen dritt
+        for dx, f in ((-1.5, z), (1.5, d3)):
+            l = teil == "arm_l"
+            aus.append("<path d='M%.1f,21 L%.1f,99' stroke='%s' stroke-width='3' fill='none'/>" % (19.8 + dx if l else 81.2 - dx, 7.8 + dx if l else 93.2 - dx, f))
+    if art == "hufeisen_rose" and teil == "koerper":   # Hufeisen mit Rose darin
+        aus.append("<path d='M41,38 Q34,66 50,67 Q66,66 59,38' fill='none' stroke='%s' stroke-width='5'/><circle cx='50' cy='50' r='7' fill='%s'/><circle cx='54' cy='41' r='2.6' fill='#0E7A2C'/>" % (z, d3))
+
     return "".join(aus)
 
 
