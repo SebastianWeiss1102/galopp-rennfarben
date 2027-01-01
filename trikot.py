@@ -799,6 +799,12 @@ def muster(art, teil, grund, zweit, dritt=None):
     if art == "hufeisen_rose" and teil == "koerper":   # Hufeisen mit Rose darin
         aus.append("<path d='M41,38 Q34,66 50,67 Q66,66 59,38' fill='none' stroke='%s' stroke-width='5'/><circle cx='50' cy='50' r='7' fill='%s'/><circle cx='54' cy='41' r='2.6' fill='#0E7A2C'/>" % (z, d3))
 
+    if art == "lilie_gross" and teil == "koerper":   # grosse Lilie (02.01.2027, Berkeley Racing)
+        aus.append("<g fill='%s'><path d='M50,28 Q59,39 54,56 H46 Q41,39 50,28 Z'/><path d='M45,57 Q44,44 36,43 Q28,44 29,52 Q31,58 36,55 Q35,50 39,51 Q42,53 41,57 Z'/><path d='M55,57 Q56,44 64,43 Q72,44 71,52 Q69,58 64,55 Q65,50 61,51 Q58,53 59,57 Z'/><path d='M38,57.5 H62 V61 H38 Z'/><path d='M46,61.5 H54 Q54,68 50,74 Q46,68 46,61.5 Z'/><path d='M44,61.5 Q43,67 37,66 Q39,64 39,61.5 Z'/><path d='M56,61.5 Q57,67 63,66 Q61,64 61,61.5 Z'/></g>" % z)
+
+    if art == "kreuz_kurz" and teil == "koerper":   # breites Kreuz auf der Brust, oben und unten frei (02.01.2027, Kingsclere)
+        aus.append(_rect(42, 28, 17, 54, z) + _rect(26, 46.5, 49, 17, z))
+
     return "".join(aus)
 
 

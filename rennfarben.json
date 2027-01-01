@@ -141851,6 +141851,306 @@
    "aermel_zweit": "#1A1A1A",
    "herkunft": "Sporting-Life-Seidenbild Cheltenham 01.01.2027 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE"
+  },
+  "Asgard Thoroughbred Racing I & Partner": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Berkeley Racing": {
+   "koerper_grund": "#F9C00F",
+   "koerper_muster": "lilie_gross",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#F9C00F",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Booth, Steed & Bengough": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#7F7F7F",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#7F7F7F",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Daniel MacAuliffe & Anoj Don": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#ADD7E6",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Dove Valley Holdings Ltd": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "raute",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#084E86",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Fine Clarets Racing, Tp Watson & C Woo": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#084E86",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Hot To Trot Racing 2 & Mr J Fill": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "zwei_streifen",
+   "koerper_zweit": "#F4F4D0",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "John Wallinger & Partner": {
+   "koerper_grund": "#7FFFD4",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#280070",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#7FFFD4",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Keith, David & Stephen Trowbridge": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Middleham Park Racing Cxvii": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Middleham Park Racing XI": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Middleham Park Racing Xxviii & Partner": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Chris Housego": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#80669F",
+   "aermel_grund": "#80669F",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr D Morgan": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "gespalten",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Ian Williams": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr M A R Blencowe": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "manschetten",
+   "aermel_zweit": "#F9C00F",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Naser Buresli": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#280070",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Spencer Coomes & Partner": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mr Sultan Ali": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#032642",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Mrs J H Heslop": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "chevrons_oben",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#032642",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Owners Group 140": {
+   "koerper_grund": "#80669F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#80669F",
+   "aermel_muster": "chevrons",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "P C F Racing Ltd": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "acht_sterne",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "zwei_armbaender",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Patrick B Doyle (construction) Ltd": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "aermelnaehte",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Peter Crate And Gallagher Bloodstock L": {
+   "koerper_grund": "#FA0017",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#7F7F7F",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Pritchard Chesneaux Littmoden": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#FA0017",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Recycled Products Limited": {
+   "koerper_grund": "#90EE90",
+   "koerper_muster": "stern",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#004529",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Ryan, Waterhouse & Partner": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Stoneleigh Racing Lll": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "karo",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Broadway Actors": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FA0017",
+   "aermel_grund": "#FA0017",
+   "aermel_muster": "drei_aermelrauten",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "The Horse Watchers 9": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FD6611",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Tim And Wayne's World": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
+  },
+  "Tony Farmer": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE"
   }
  },
  "pferde": {
@@ -142218,6 +142518,196 @@
    "herkunft": "Amtliche Abbildung Deutscher Galopp, Dortmund 03.01.2027 (Fantasy Galopp)",
    "status": "DRAWN_FROM_IMAGE",
    "besitzer": "Stall Hibiskus"
+  },
+  "Zooella": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Chasemore Farm"
+  },
+  "Partisan Hero": {
+   "koerper_grund": "#008D53",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#008D53",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#1A1A1A",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "D Lowe & S Hoyland"
+  },
+  "McMurray": {
+   "koerper_grund": "#FEFE00",
+   "koerper_muster": "drei_scheiben_gross",
+   "koerper_zweit": "#1A1A1A",
+   "aermel_grund": "#FEFE00",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Exors Of The Late Sheikh Mohammed Obai"
+  },
+  "Archer's Grace": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Fred Archer Racing - Wheel Of Fortune"
+  },
+  "Agamemnon": {
+   "koerper_grund": "#FD6611",
+   "koerper_muster": "epauletten",
+   "koerper_zweit": "#FEC8CB",
+   "aermel_grund": "#FD6611",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Jastar Capital Limited"
+  },
+  "Queen Of Christmas": {
+   "koerper_grund": "#084E86",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mr Jaber Abdullah"
+  },
+  "Night Moon": {
+   "koerper_grund": "#ADD7E6",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#90EE90",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mr K C Freeman"
+  },
+  "King's Charter": {
+   "koerper_grund": "#7F0000",
+   "koerper_muster": "panelnaehte",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#7F0000",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FFFFFF",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mr Mohammed Al Suboosi"
+  },
+  "Handle With Care": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "lothringerkreuz",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mr Paul Hunt"
+  },
+  "Dowman": {
+   "koerper_grund": "#032642",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#032642",
+   "aermel_muster": "drei_armsterne",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mr R P Jones"
+  },
+  "Mitbaahy": {
+   "koerper_grund": "#FEC8CB",
+   "koerper_muster": "v_gross",
+   "koerper_zweit": "#008D53",
+   "aermel_grund": "#FEC8CB",
+   "aermel_muster": "unterarm",
+   "aermel_zweit": "#008D53",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Mrs Fitri Hay"
+  },
+  "War Hawk": {
+   "koerper_grund": "#004529",
+   "koerper_muster": "laengsstreifen",
+   "koerper_zweit": "#FEFE00",
+   "aermel_grund": "#004529",
+   "aermel_muster": "laengsstreifen",
+   "aermel_zweit": "#FEFE00",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Rabbah Racing"
+  },
+  "Hayate": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#FFFFFF",
+   "aermel_grund": "#FFFFFF",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Sanshisuimei Co , Ltd"
+  },
+  "Roi De Coeur": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "streifen_breit",
+   "koerper_zweit": "#ADD7E6",
+   "aermel_grund": "#ADD7E6",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Scuderia la Tesa Limited"
+  },
+  "Boatswain": {
+   "koerper_grund": "#C0C0C0",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#C0C0C0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Sheikh Hamdan Bin Mohammed Al Maktoum"
+  },
+  "Manxman": {
+   "koerper_grund": "#C0C0C0",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#C0C0C0",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Sheikh Hamdan Bin Mohammed Al Maktoum"
+  },
+  "Room Service": {
+   "koerper_grund": "#F9C00F",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#F9C00F",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "The Room Service Girls"
+  },
+  "Valvano": {
+   "koerper_grund": "#FFFFFF",
+   "koerper_muster": "einfarbig",
+   "aermel_grund": "#084E86",
+   "aermel_muster": "oberarmband",
+   "aermel_zweit": "#FEC8CB",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Valmont"
+  },
+  "Level Look": {
+   "koerper_grund": "#1A1A1A",
+   "koerper_muster": "kreuz_kurz",
+   "koerper_zweit": "#FEE600",
+   "aermel_grund": "#1A1A1A",
+   "aermel_muster": "einfarbig",
+   "herkunft": "Sporting-Life-Seidenbild Lingfield 02.01.2027 (Fantasy Galopp)",
+   "status": "DRAWN_FROM_IMAGE",
+   "besitzer": "Kingsclere Racing Club"
   }
  }
 }
